@@ -1,0 +1,166 @@
+import { useMemo, useState } from 'react'
+import { useForm } from 'react-hook-form'
+import { zodResolver } from '@hookform/resolvers/zod'
+import { AnimatePresence, motion } from 'framer-motion'
+import { ArrowRight, Check, Loader2, AlertTriangle, RotateCcw } from 'lucide-react'
+import { useTranslation } from 'next-i18next/pages'
+import { createContactSchema, type ContactInput } from '@lib/validations'
+import { cn } from '@utils/cn'
+
+type Status = 'idle' | 'submitting' | 'success' | 'error'
+
+const Field = ({ label, hint, error, children }: { label: string; hint?: string; error?: string; children: React.ReactNode }) => (
+  <label className="block">
+    <div className="mb-1.5 flex items-center justify-between">
+      <span className="mono text-[0.66rem] uppercase tracking-[0.16em] text-ink-3">{label}</span>
+      {hint && <span className="mono text-[0.6rem] text-ink-4">{hint}</span>}
+    </div>
+    {children}
+    <AnimatePresence>
+      {error && (
+        <motion.p initial={{ opacity: 0, y: -4 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} className="mt-1.5 text-xs text-red-300/90">
+          {error}
+        </motion.p>
+      )}
+    </AnimatePresence>
+  </label>
+)
+
+export const ContactForm = () => {
+  const { t } = useTranslation('common')
+  const [status, setStatus] = useState<Status>('idle')
+  const [serverError, setServerError] = useState('')
+
+  const opportunityTypes = t('form.opportunityTypes', { returnObjects: true }) as { value: string; label: string }[]
+
+  const schema = useMemo(
+    () =>
+      createContactSchema({
+        name: t('form.errors.name'),
+        email: t('form.errors.email'),
+        emailRequired: t('form.errors.emailRequired'),
+        opportunity: t('form.errors.opportunity'),
+        message: t('form.errors.message'),
+      }),
+    [t]
+  )
+
+  const {
+    register,
+    handleSubmit,
+    reset,
+    formState: { errors },
+  } = useForm<ContactInput>({
+    resolver: zodResolver(schema),
+    defaultValues: { opportunity: 'full_time', website: '' },
+    mode: 'onBlur',
+  })
+
+  const onSubmit = async (values: ContactInput) => {
+    setStatus('submitting')
+    setServerError('')
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(values),
+      })
+      const data = (await res.json().catch(() => ({}))) as { ok?: boolean; error?: string }
+      if (!res.ok || !data.ok) {
+        setServerError(data.error || t('form.errors.generic'))
+        setStatus('error')
+        return
+      }
+      setStatus('success')
+      reset()
+    } catch {
+      setServerError(t('form.errors.network'))
+      setStatus('error')
+    }
+  }
+
+  if (status === 'success') {
+    return (
+      <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} className="flex h-full min-h-[26rem] flex-col items-center justify-center p-8 text-center">
+        <span className="grid h-14 w-14 place-items-center rounded-2xl border border-mint/30 bg-mint/10 text-mint">
+          <Check className="h-6 w-6" />
+        </span>
+        <h3 className="mt-6 text-xl font-medium text-ink">{t('form.sentTitle')}</h3>
+        <p className="mt-2 max-w-sm text-sm leading-relaxed text-ink-2">{t('form.sentBody')}</p>
+        <button type="button" onClick={() => setStatus('idle')} className="mt-6 inline-flex items-center gap-2 rounded-xl border border-line px-4 py-2 text-sm text-ink-2 transition-colors hover:text-ink">
+          <RotateCcw className="h-3.5 w-3.5" />
+          {t('form.sendAnother')}
+        </button>
+      </motion.div>
+    )
+  }
+
+  return (
+    <form onSubmit={handleSubmit(onSubmit)} noValidate className="p-6 sm:p-8">
+      <div className="grid gap-4 sm:grid-cols-2">
+        <Field label={t('form.name')} error={errors.name?.message}>
+          <input {...register('name')} type="text" autoComplete="name" placeholder={t('form.namePlaceholder')} className="input" />
+        </Field>
+        <Field label={t('form.email')} error={errors.email?.message}>
+          <input {...register('email')} type="email" autoComplete="email" placeholder={t('form.emailPlaceholder')} className="input" />
+        </Field>
+        <Field label={t('form.company')} hint={t('form.companyHint')} error={errors.company?.message}>
+          <input {...register('company')} type="text" autoComplete="organization" placeholder={t('form.companyPlaceholder')} className="input" />
+        </Field>
+        <Field label={t('form.opportunity')} error={errors.opportunity?.message}>
+          <div className="relative">
+            <select {...register('opportunity')} className="input appearance-none pr-9">
+              {opportunityTypes.map((o) => (
+                <option key={o.value} value={o.value} className="bg-bg-2 text-ink">
+                  {o.label}
+                </option>
+              ))}
+            </select>
+            <span className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-ink-3">▾</span>
+          </div>
+        </Field>
+      </div>
+
+      <div className="mt-4">
+        <Field label={t('form.message')} error={errors.message?.message}>
+          <textarea {...register('message')} rows={5} placeholder={t('form.messagePlaceholder')} className="input resize-none" />
+        </Field>
+      </div>
+
+      <div aria-hidden="true" className="absolute left-[-9999px] top-[-9999px]">
+        <label>
+          Do not fill this out
+          <input {...register('website')} type="text" tabIndex={-1} autoComplete="off" />
+        </label>
+      </div>
+
+      <AnimatePresence>
+        {status === 'error' && serverError && (
+          <motion.div initial={{ opacity: 0, height: 0 }} animate={{ opacity: 1, height: 'auto' }} exit={{ opacity: 0, height: 0 }} className="mt-4 flex items-start gap-2.5 rounded-xl border border-red-500/25 bg-red-500/10 px-4 py-3 text-sm text-red-200">
+            <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0" />
+            <span>{serverError}</span>
+          </motion.div>
+        )}
+      </AnimatePresence>
+
+      <div className="mt-6 flex flex-col-reverse items-stretch gap-4 sm:flex-row sm:items-center sm:justify-between">
+        <p className="mono text-[0.68rem] leading-relaxed text-ink-4">{t('form.note')}</p>
+        <button type="submit" disabled={status === 'submitting'} className="group relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-xl bg-ink px-6 py-3 text-sm font-semibold text-bg transition-all active:scale-[0.98] disabled:opacity-70">
+          {status === 'submitting' ? (
+            <>
+              <Loader2 className="h-4 w-4 animate-spin" />
+              {t('form.sending')}
+            </>
+          ) : (
+            <>
+              <span aria-hidden className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/60 to-transparent transition-transform duration-700 group-hover:translate-x-full" />
+              {t('form.send')}
+              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+            </>
+          )}
+        </button>
+      </div>
+    </form>
+  )
+}
+ContactForm.displayName = 'ContactForm'
