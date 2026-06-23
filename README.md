@@ -41,12 +41,12 @@ pnpm start
 
 ## Environment variables
 
-| Variable               | Required | Description                                                                                          |
-| ---------------------- | -------- | ---------------------------------------------------------------------------------------------------- |
+| Variable               | Required | Description                                                                                                                                                     |
+| ---------------------- | -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `RESEND_API_KEY`       | for mail | Resend API key. Without it the contact form returns a friendly "not configured" message; the rest of the site works. Server-only — never exposed to the client. |
-| `CONTACT_TO_EMAIL`     | no       | Where submissions are delivered. Defaults to `al.priadchenko@gmail.com`.                             |
-| `CONTACT_FROM_EMAIL`   | no       | Verified sender. Defaults to `Portfolio <onboarding@resend.dev>` (Resend test mode, no domain needed). |
-| `NEXT_PUBLIC_SITE_URL` | no       | Absolute site URL for SEO metadata / canonical / OG.                                                 |
+| `CONTACT_TO_EMAIL`     | no       | Where submissions are delivered. Defaults to `al.priadchenko@gmail.com`.                                                                                        |
+| `CONTACT_FROM_EMAIL`   | no       | Verified sender. Defaults to `Portfolio <onboarding@resend.dev>` (Resend test mode, no domain needed).                                                          |
+| `NEXT_PUBLIC_SITE_URL` | no       | Absolute site URL for SEO metadata / canonical / OG.                                                                                                            |
 
 ### Setting up Resend
 
@@ -99,8 +99,8 @@ lib/
 
 ## Design notes
 
-- **Palette** — true blacks (`#030303`–`#0b0b0d`), white ink, with a single cold cyan accent
-  (`#6fe7ff`) plus rare ultraviolet / mint micro-accents. Restraint over rainbow gradients.
+- **Palette** — semantic `--color-bg*` and `--color-ink*` scales with one cold
+  `--color-accent`, plus rare iris/mint micro-accents. Restraint over rainbow gradients.
 - **Type** — large clean Geist display ↔ small Geist Mono technical metadata, with Instrument
   Serif italic for editorial accent words.
 - **Motion** — one orchestrated hero load, scroll reveals, a timeline rail that fills with

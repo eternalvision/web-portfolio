@@ -1,7 +1,7 @@
-import Document, { Html, Head, Main, NextScript } from 'next/document'
-import type { DocumentContext } from 'next/document'
+import Document, { Html, Head, Main, NextScript, type DocumentContext } from 'next/document'
 import Script from 'next/script'
 import { getConfig } from '@lib/config'
+import { themeColors } from '@constants/theme.generated'
 
 const cfg = getConfig()
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://alexander-priadchenko.dev'
@@ -19,8 +19,17 @@ const jsonLd = {
       url: siteUrl,
       image: `${siteUrl}/alexander-photo.jpg`,
       address: { '@type': 'PostalAddress', addressLocality: 'Prague', addressCountry: 'CZ' },
-      sameAs: [cfg.socials.github, cfg.socials.linkedin],
-      knowsAbout: ['React', 'TypeScript', 'Frontend Architecture', 'Fintech', 'Crypto', 'Monorepos', 'CI/CD', 'DevOps'],
+      sameAs: [cfg.socials.github, cfg.socials.linkedin, cfg.socials.telegram, cfg.socials.spotify],
+      knowsAbout: [
+        'React',
+        'TypeScript',
+        'Frontend Architecture',
+        'Fintech',
+        'Crypto',
+        'Monorepos',
+        'CI/CD',
+        'DevOps',
+      ],
     },
     {
       '@type': 'WebSite',
@@ -45,12 +54,17 @@ export default class MyDocument extends Document<{ locale?: string }> {
       <Html lang={locale} suppressHydrationWarning>
         <Head>
           <Script id="config" src="/config.js" strategy="beforeInteractive" />
-          <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
+          <script
+            dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }}
+          />
           <link rel="icon" type="image/svg+xml" href="/icon.svg" />
-          <meta name="theme-color" content="#030303" />
+          <meta name="theme-color" content={themeColors.bg} />
           <meta name="color-scheme" content="dark" />
           <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
-          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+          />
         </Head>
         <body>
           <Main />

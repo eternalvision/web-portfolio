@@ -12,172 +12,182 @@
   "hero": {
     "badge": "Otevřený seniorním rolím",
     "eyebrow": "Senior Frontend / Platform Engineer",
-    "headline": ["Frontendová architektura pro", "produkty, které si nemohou dovolit", "působit"],
-    "headlineAccent": "křehce.",
-    "subhead": "Hands-on technický lídr a senior frontend / platform engineer. 7+ let napříč Reactem, TypeScriptem, fintechem a kryptem — od migrací Reactu a design systémů po CI/CD, monitoring a release operations.",
+    "headline": [
+      "Frontendová architektura pro",
+      "produkty, které musí",
+      "zůstat"
+    ],
+    "headlineAccent": "spolehlivé.",
+    "subhead": "Hands-on technický lídr a senior frontend / platform engineer s více než 7 lety zkušeností v Reactu, TypeScriptu, fintechu a kryptu. Pracuji napříč frontendovou architekturou, design systémy, CI/CD, monitoringem a produkčním provozem.",
     "ctaContact": "Kontaktujte mě",
     "ctaExperience": "Zobrazit zkušenosti",
     "ctaResume": "Stáhnout životopis",
-    "basedIn": "Sídlí v",
+    "basedIn": "Působím v",
     "operator": "operator",
     "available": "K dispozici",
     "focusLabel": "Zaměření",
     "focusValue": "Frontend · Platforma",
-    "metaTags": ["React", "TypeScript", "Fintech", "Krypto", "Odpovědnost za produkci"]
+    "metaTags": [
+      "React",
+      "TypeScript",
+      "Fintech",
+      "Krypto",
+      "Produkční odpovědnost"
+    ]
   },
   "work": {
-    "eyebrow": "Co přináším",
-    "title": "Nejen obrazovky. Produktové plochy s",
-    "titleAccent": "odpovědností",
-    "description": "Moje práce stojí mezi rozhraním, architekturou a realitou produkce — od migrací Reactu a sdílených UI systémů po CI/CD, monitoring a release workflow.",
+    "eyebrow": "Čemu se věnuji",
+    "title": "Frontend s",
+    "titleAccent": "reálnou odpovědností",
+    "description": "Pracuji na pomezí uživatelského rozhraní, architektury a produkčního provozu - od migrací Reactu a sdílených UI systémů po CI/CD, monitoring a release workflow.",
     "items": [
       {
         "title": "Frontend platform engineering",
-        "body": "Migrace React 15 → React 19, pnpm / Turborepo monorepa, sdílené UI balíčky, state management a design systémy postavené tak, aby zůstaly udržovatelné s růstem produktu."
+        "body": "Migrace Reactu, monorepa postavená na pnpm a Turborepu, sdílené UI balíčky, state management a design systémy navržené pro dlouhodobou údržbu."
       },
       {
-        "title": "Fintech & krypto produktové UX",
-        "body": "Rozhraní pro burzu, peněženku, platby, affiliate a ops — plochy, kde se malá chyba v UX nenápadně promění ve skutečné finanční riziko."
+        "title": "Fintech a krypto produkty",
+        "body": "Rozhraní pro burzu, peněženku, platby, affiliate a interní operace, kde srozumitelnost, konzistence a spolehlivost přímo ovlivňují uživatele i peníze."
       },
       {
-        "title": "Odpovědnost za produkci",
-        "body": "CI/CD, Docker, Traefik, Nginx, monitoring a release workflow. Vrstva kolem rozhraní je součástí rozhraní."
+        "title": "Produkční odpovědnost",
+        "body": "CI/CD, Docker, Traefik, Nginx, monitoring a release workflow. Nasazení a infrastrukturu beru jako součást produktu, ne jako problém někoho jiného."
       },
       {
         "title": "Technické vedení",
-        "body": "Hands-on architektura, code review, rozdělení úkolů a mentoring — zvyšování kvality inženýrství, aniž bych mizel v poradách."
+        "body": "Hands-on architektura, code review, rozdělení práce a mentoring se zaměřením na vyšší kvalitu bez zbytečného zpomalování týmu."
       }
     ]
   },
   "experience": {
-    "eyebrow": "Trajektorie",
-    "title": "Kde jsem",
-    "titleAccent": "dodával",
-    "description": "Více než sedm let napříč fintechem, kryptem, SaaS a inženýrským vzděláváním — nejčastěji jako člověk, který převzal odpovědnost za frontend, když to nikdo jiný neudělal.",
-    "highlights": "Hlavní body",
+    "eyebrow": "Zkušenosti",
+    "title": "Na čem jsem",
+    "titleAccent": "pracoval",
+    "description": "Více než sedm let zkušeností ve fintechu, kryptu, SaaS a technickém vzdělávání, často v rolích, kde jsem měl odpovědnost za frontend i systémy kolem něj.",
+    "highlights": "Hlavní zkušenosti",
     "fullHistory": "Celá historie",
-    "flagship": "Vlajková loď",
+    "flagship": "Hlavní role",
     "earlier": "{{count}} dřívějších rolí",
     "roles": [
       {
         "title": "Frontend Team Lead / Senior Frontend Engineer",
         "summary": [
-          "Hands-on vedení tříčlenného týmu — architektura, code review, rozdělení úkolů a rozhodnutí o infrastruktuře.",
-          "Navrhl jsem React 19 / Vite 8 pnpm monorepo: mobile-first SPA, back-office administraci a sdílenou knihovnu @taf/ui publikovanou do privátního GitLab npm registru."
+          "Vedl jsem tříčlenný tým a zároveň zůstal aktivní v architektuře, code review, rozdělení úkolů a rozhodování o infrastruktuře.",
+          "Navrhl jsem pnpm monorepo postavené na Reactu 19 a Vite 8 s mobile-first SPA, back-office administrací a sdílenou knihovnou @taf/ui publikovanou do privátního GitLab npm registru."
         ]
       },
       {
         "title": "Technical Lead / Senior Frontend Platform Engineer",
         "summary": [
-          "Jediný frontend engineer na živém krypto / fintech produktu — rozhraní pro burzu, peněženku, platby, affiliate a ops. Vlastnil jsem architekturu, API kontrakty, state, build a deployment.",
-          "Migroval jsem živou burzu z React 15 → React 19 a přestrukturoval ji do pnpm / Turborepo platformy se sdílenými UI a app-kit balíčky."
+          "Působil jsem jako jediný frontend engineer na živém krypto a fintech produktu zahrnujícím burzu, peněženku, platby, affiliate a interní operace. Měl jsem odpovědnost za architekturu, API kontrakty, stav aplikace, build a deployment.",
+          "Migroval jsem živou burzu z Reactu 15 na React 19 a přestavěl ji na platformu založenou na pnpm a Turborepu se sdílenými UI a app-kit balíčky."
         ]
       },
       {
         "title": "Platform & Release Infrastructure Engineer",
         "summary": [
-          "Vlastnil jsem Docker / Traefik multi-host deployment, release skripty, cache nástroje, infrastrukturu wallet-daemona a frontend hosting napříč plochami burzy, landing page, peněženky a WordPressu — přes SSH / Tailscale / Teleport."
+          "Spravoval jsem Docker a Traefik multi-host deploymenty, release skripty, cache nástroje, infrastrukturu wallet daemona a frontend hosting pro burzu, landing page, peněženku a WordPress přes SSH, Tailscale a Teleport."
         ]
       },
       {
         "title": "Android Application Engineer",
         "summary": [
-          "Kotlin / Jetpack Compose: bezpečné podepisování pomocí Android Keystore + ECDSA, biometrické UX, persistence přes Room / DataStore, síťová vrstva OkHttp a schvalovací flow přes WorkManager."
+          "Vyvinul jsem aplikaci v Kotlinu a Jetpack Compose s Android Keystore a ECDSA podpisy, biometrickým schvalováním, persistencí přes Room a DataStore, síťovou vrstvou OkHttp a background workflow přes WorkManager."
         ]
       },
       {
         "title": "Infrastructure Team Lead / Acting CTO",
         "summary": [
-          "Vedl jsem strategii infrastruktury pro fintech platební platformu — Linux / PostgreSQL / Nginx / systemd, Keycloak + Camunda IAM, SIEM / Wazuh, runbooky pro zálohování a DR a governance produkce."
+          "Vedl jsem infrastrukturu fintech platební platformy včetně Linuxu, PostgreSQL, Nginx, systemd, Keycloak, Camunda IAM, SIEM, Wazuh, zálohování, disaster recovery a pravidel pro produkční provoz."
         ]
       },
       {
         "title": "Frontend Engineering Educator & Mentor",
         "summary": [
-          "Provedl jsem 18+ skupin studentů JavaScriptem, Reactem, HTML/CSS, frontendovou architekturou, debuggingem a uvažováním zaměřeným na dodávku."
+          "Vedl jsem více než 18 skupin studentů v JavaScriptu, Reactu, HTML, CSS, frontendové architektuře, debugování a praktickém vývoji."
         ]
       },
       {
         "title": "Frontend Engineer / Next.js Developer",
         "summary": [
-          "Dodal jsem produkční firemní web v Next.js — znovupoužitelné sekce, SEO metadata, responzivní layout a doladění připravené na spuštění."
+          "Dodal jsem produkční firemní web v Next.js se znovupoužitelnými sekcemi, SEO metadaty, responzivním layoutem a finální přípravou před spuštěním."
         ]
       },
       {
         "title": "Webflow Developer / Layout Designer",
         "summary": [
-          "Stavěl jsem responzivní marketingové stránky a obsahové sekce ve Webflow a dodával rychlé úpravy pro klienty."
+          "Vytvářel jsem responzivní marketingové stránky a obsahové sekce ve Webflow a rychle dodával klientské úpravy."
         ]
       },
       {
         "title": "Full-Stack Web Developer",
         "summary": [
-          "Plnohodnotná platforma pro úklidové služby — rozhraní podle rolí (zákazník / pracovník / admin), správa objednávek v reálném čase, vícejazyčná podpora a integrované platby."
+          "Vyvinul jsem platformu pro úklidové služby s rozhraními podle rolí pro zákazníky, pracovníky a administrátory, správou objednávek v reálném čase, vícejazyčnou podporou a platbami."
         ]
       },
       {
         "title": "Backend Engineering Educator & Course Author",
         "summary": [
-          "Vytvořil a vyučoval jsem praktický kurz Node.js — Express, PostgreSQL, MongoDB, autentizace, sockety, emailové workflow a nasazení do cloudu."
+          "Vytvořil a vyučoval jsem praktický kurz Node.js zaměřený na Express, PostgreSQL, MongoDB, autentizaci, sockety, emailové workflow a cloud deployment."
         ]
       },
       {
         "title": "Full-Stack Web Developer",
         "summary": [
-          "Platforma pro správu pracovní síly a mezd — React + Node / Express + MongoDB, JWT autentizace, role admin/uživatel, vícejazyčné UI a integrace externích API."
+          "Vyvinul jsem platformu pro správu pracovníků a mezd v Reactu, Node.js, Expressu a MongoDB s JWT autentizací, uživatelskými rolemi, vícejazyčným rozhraním a integracemi externích API."
         ]
       }
     ]
   },
   "caseStudies": {
-    "eyebrow": "Vybraná práce",
-    "title": "Tři systémy, které jsem přestavěl pod",
-    "titleAccent": "tlakem",
-    "description": "Krátké příběhy z produkce — kde se frontend, platforma a bezpečnost překrývaly a někdo musel vzít odpovědnost za celou cestu.",
-    "whatItTook": "Co to obnášelo",
+    "eyebrow": "Vybrané projekty",
+    "title": "Tři projekty s",
+    "titleAccent": "reálnou odpovědností",
+    "description": "Příklady práce, kde byly frontend, infrastruktura a bezpečnost úzce propojené a bylo potřeba mít jednoho jasného vlastníka celé oblasti.",
+    "whatItTook": "Co bylo potřeba",
     "items": [
       {
-        "kicker": "Legacy → Platforma",
-        "title": "Migrace živé krypto burzy z React 15 na React 19",
-        "lede": "Deset let stará burza, stále obchodující, přestavěná pod uživateli.",
-        "body": "Jako jediný frontend engineer na živém krypto/fintech produktu jsem vzal burzu běžící na React 15 a přesunul ji na React 19 — a poté celý systém přestrukturoval do pnpm / Turborepo platformy se sdílenými UI a app-kit balíčky. Práce zahrnovala plochy burzy, peněženky, plateb, affiliate a ops, s API kontrakty, state a buildem vlastněnými od začátku do konce.",
+        "kicker": "Legacy na platformu",
+        "title": "Migrace živé krypto burzy z Reactu 15 na React 19",
+        "lede": "Přestavba živé burzy bez odstavení produktu.",
+        "body": "Jako jediný frontend engineer na živém krypto a fintech produktu jsem migroval burzu z Reactu 15 na React 19 a následně ji přestavěl na platformu založenou na pnpm a Turborepu se sdílenými UI a app-kit balíčky. Práce zahrnovala burzu, peněženku, platby, affiliate a interní operace včetně API kontraktů, state managementu, buildu a deploymentu.",
         "did": [
-          "Inkrementální migrace React 15 → 19 na systému, který nesměl jít offline",
-          "Přestrukturování do pnpm / Turborepo se sdílenými UI + app-kit balíčky",
+          "Postupná migrace z Reactu 15 na React 19 bez odstavení systému",
+          "Přestavba na pnpm a Turborepo se sdílenými UI a app-kit balíčky",
           "Odpovědnost za architekturu, API kontrakty, state management, build a deployment"
         ]
       },
       {
         "kicker": "Za hranicí prohlížeče",
-        "title": "Odpovědnost za release infrastrukturu, nejen za rozhraní",
-        "lede": "Frontend nekončí u bundlu — končí v produkci.",
-        "body": "Vedle produktové práce jsem vlastnil release vrstvu: Docker / Traefik multi-host deployment, release skripty, cache nástroje, infrastrukturu wallet-daemona a frontend hosting napříč plochami burzy, landing page, peněženky a WordPressu — provozované přes SSH, Tailscale a Teleport. V paralelní fintech zakázce jsem vedl strategii infrastruktury jako acting CTO: Linux, PostgreSQL, Nginx, Keycloak + Camunda IAM, SIEM / Wazuh a DR runbooky.",
+        "title": "Odpovědnost za release vrstvu i frontend",
+        "lede": "Frontendová práce nekončí ve chvíli, kdy vznikne bundle.",
+        "body": "Vedle produktového vývoje jsem spravoval také release vrstvu: Docker a Traefik multi-host deploymenty, release skripty, cache nástroje, infrastrukturu wallet daemona a frontend hosting pro burzu, landing page, peněženku a WordPress. V dalším fintech projektu jsem vedl infrastrukturu zahrnující Linux, PostgreSQL, Nginx, Keycloak, Camunda IAM, SIEM, Wazuh a disaster recovery.",
         "did": [
-          "Docker / Traefik multi-host deployment a skriptování releasů",
-          "Frontend hosting + cache nástroje napříč čtyřmi produkčními plochami",
-          "Bezpečný provoz přes SSH / Tailscale / Teleport"
+          "Docker a Traefik multi-host deploymenty a automatizace releasů",
+          "Frontend hosting a cache nástroje pro čtyři produkční produkty",
+          "Bezpečný provoz přes SSH, Tailscale a Teleport"
         ]
       },
       {
         "kicker": "Bezpečné mobilní podepisování",
         "title": "Nativní schvalovací aplikace pro podepisování transakcí",
-        "lede": "Když ťuknutí autorizuje peníze, bezpečnostní model musí být přesný.",
-        "body": "Postavil jsem aplikaci v Kotlin / Jetpack Compose pro bezpečné podepisování transakcí: klíče generované a držené v Android Keystore, ECDSA podpisy, UX zabezpečené biometrií, persistence přes Room / DataStore, síťová vrstva OkHttp a schvalovací flow řízené WorkManagerem. Rozhraní je malé — model hrozeb za ním ne.",
+        "lede": "Malé rozhraní postavené nad přísným bezpečnostním modelem.",
+        "body": "Vyvinul jsem aplikaci v Kotlinu a Jetpack Compose pro bezpečné podepisování transakcí. Klíče se generují a ukládají v Android Keystore, podpisy používají ECDSA, schvalování je chráněné biometrií, data se ukládají přes Room a DataStore, síťová komunikace běží přes OkHttp a background workflow zajišťuje WorkManager.",
         "did": [
-          "Hardwarově podporované úložiště klíčů v Android Keystore + ECDSA podepisování",
-          "Schvalovací UX zabezpečené biometrií s persistencí přes Room / DataStore",
-          "Schvalovací flow přes WorkManager nad síťovou vrstvou OkHttp"
+          "Hardwarově chráněné uložení klíčů v Android Keystore a ECDSA podpisy",
+          "Biometrické schvalování s persistencí přes Room a DataStore",
+          "Background schvalovací workflow přes WorkManager a síťovou vrstvu OkHttp"
         ]
       }
     ]
   },
   "skills": {
-    "eyebrow": "Mapa systémů",
-    "title": "Stack propojený do funkční",
-    "titleAccent": "produkce",
-    "description": "Není to sbírka nástrojů — jsou seskupené tak, jak je skutečně používám: od rozhraní dolů k infrastruktuře, bezpečnosti a mobilu.",
+    "eyebrow": "Dovednosti",
+    "title": "Stack připravený pro",
+    "titleAccent": "produkci",
+    "description": "Technologie jsou rozdělené podle toho, jak je používám v reálných systémech - od frontendu a API po infrastrukturu, bezpečnost, testování a mobilní vývoj.",
     "technologies": "Technologie",
-    "clusters": "Skupiny",
+    "clusters": "Oblasti",
     "clusterLabels": [
       "React / TypeScript",
       "State & Data",
@@ -191,26 +201,41 @@
       "Bezpečnost / IAM / Observabilita",
       "Testování / QA",
       "Platby & SaaS",
-      "Android / Mobil",
+      "Android / Mobilní vývoj",
       "i18n / Analytika",
       "Designové nástroje"
     ]
   },
   "approach": {
-    "eyebrow": "Inženýrské naladění",
-    "title": "Klidná realizace ve složitých",
+    "eyebrow": "Jak pracuji",
+    "title": "Jasná rozhodnutí ve složitých",
     "titleAccent": "systémech",
     "paragraphs": [
-      "Nejlépe pracuji tam, kde jsou systémy složité, odpovědnost je nejasná a produkt potřebuje někoho, kdo dokáže vnést strukturu. Preferuji přímou komunikaci, praktická rozhodnutí a jasnou odpovědnost před procesem pro proces samotný.",
-      "Pohybuji se s přehledem mezi produktovým UX, frontendovou architekturou, API kontrakty, deployment workflow a uvažováním na úrovni incidentů — a raději nástroje propojím do funkčního produkčního systému, než abych je jen sbíral. Estetika je stejná jako práce: minimalistická, tmavá, přesná, strukturovaná."
+      "Nejlépe pracuji v produktech, kde je systém už složitý, odpovědnost není jasně rozdělená a tým potřebuje někoho, kdo do práce vnese strukturu. Dávám přednost přímé komunikaci, praktickým rozhodnutím a jasné odpovědnosti před zbytečným procesem.",
+      "Pohybuji se mezi produktovým UX, frontendovou architekturou, API kontrakty, deployment workflow a řešením incidentů. Důležitější než samotné nástroje je pro mě to, aby celý systém fungoval jako celek."
     ],
-    "quote": "Nejužitečnější jsem, když se systém už hýbe, už je složitý a potřebuje někoho, kdo vnese strukturu, aniž by zpomalil dodávku.",
+    "quote": "Největší přínos mám ve chvíli, kdy produkt už běží, systém je složitý a tým potřebuje více struktury bez ztráty tempa.",
     "principles": [
-      { "title": "Struktura místo chaosu", "body": "Nejužitečnější jsem tam, kde se systém už hýbe, už je složitý a potřebuje někoho, kdo vnese pořádek, aniž by zpomalil dodávku." },
-      { "title": "Odpovědnost za celou cestu", "body": "Od komponenty přes API kontrakt po deployment a incident. Záleží mi na celé cestě od kódu k uživateli, ne jen na obrazovce." },
-      { "title": "Nejdřív dodat, pak stabilizovat", "body": "Stavím rozhraní, která přežijí skutečné uživatele, skutečné releasy a skutečné incidenty — a pak je dál zpevňuji za provozu." },
-      { "title": "Trvanlivé místo chytrého", "body": "Preferuji systémy, které jsou srozumitelné, udržovatelné a postavené pro reálné použití, před dekorativní složitostí." },
-      { "title": "Přímá komunikace", "body": "Praktická rozhodnutí, jasná odpovědnost, upřímný status. Klidná realizace ve složitých systémech vítězí nad šumem." }
+      {
+        "title": "Vnést strukturu",
+        "body": "Největší přínos mám tam, kde je systém složitý a potřebuje jasnější hranice, odpovědnost a směr bez zpomalování vývoje."
+      },
+      {
+        "title": "Odpovědnost za celý proces",
+        "body": "Sleduji celou cestu od komponenty a API kontraktu přes deployment a monitoring až po výslednou zkušenost uživatele."
+      },
+      {
+        "title": "Dodat a dál zlepšovat",
+        "body": "Preferuji dodat funkční řešení, sledovat jeho chování v produkci a průběžně ho zlepšovat."
+      },
+      {
+        "title": "Udržovat systém srozumitelný",
+        "body": "Dávám přednost udržitelným systémům s jasnou logikou před složitostí, která jen působí působivě."
+      },
+      {
+        "title": "Komunikovat přímo",
+        "body": "Jasná rozhodnutí, upřímný stav a viditelná odpovědnost obvykle vyřeší víc než další vrstva procesů."
+      }
     ],
     "credentials": {
       "education": "Vzdělání",
@@ -218,27 +243,54 @@
       "certifications": "Certifikace"
     },
     "educationItems": [
-      { "degree": "Magisterský titul", "field": "Automatizace a počítačově integrované technologie (specializace 151)" },
-      { "degree": "Bakalářský titul", "field": "Automatizace a počítačově integrované technologie (specializace 151)" }
+      {
+        "degree": "Magisterský titul",
+        "field": "Automatizace a počítačově integrované technologie (specializace 151)"
+      },
+      {
+        "degree": "Bakalářský titul",
+        "field": "Automatizace a počítačově integrované technologie (specializace 151)"
+      }
     ],
     "certItems": [
-      { "title": "Full Stack Developer" },
-      { "title": "Front-End Developer" },
-      { "title": "CINEMA 4D" }
+      {
+        "title": "Full Stack Developer"
+      },
+      {
+        "title": "Front-End Developer"
+      },
+      {
+        "title": "CINEMA 4D"
+      }
     ],
-    "languageNames": ["Ruština", "Ukrajinština", "Angličtina", "Čeština"],
-    "languageLevels": ["Rodilý mluvčí / Bilingvní", "Rodilý mluvčí / Bilingvní", "Profesionální pracovní", "Omezená pracovní"]
+    "languageNames": [
+      "Ruština",
+      "Ukrajinština",
+      "Angličtina",
+      "Čeština"
+    ],
+    "languageLevels": [
+      "Rodilý mluvčí / bilingvní",
+      "Rodilý mluvčí / bilingvní",
+      "Pracovní znalost",
+      "Základní pracovní znalost"
+    ]
   },
   "stats": {
-    "labels": ["Let v produkci", "Migrace Reactu, za provozu", "Mentorovaných skupin", "Odpovědnost za frontend"]
+    "labels": [
+      "Let v produkci",
+      "Migrace Reactu, za provozu",
+      "Mentorovaných skupin",
+      "Odpovědnost za frontend"
+    ]
   },
   "contact": {
     "eyebrow": "Kontakt",
-    "title": "Pojďme postavit něco, co",
-    "titleAccent": "vydrží",
-    "description": "K dispozici pro seniorní role ve frontendu, na platformě a v technickém vedení. Řekněte mi o tom systému — čím spletitější, tím lépe.",
-    "availability": "K dispozici pro seniorní role frontend / platform / technical lead",
-    "directIntro": "Raději přeskočíte formulář? Napište mi přímo — čtu všechno a odpovídám osobně.",
+    "title": "Pojďme probrat",
+    "titleAccent": "váš produkt",
+    "description": "Jsem otevřený seniorním frontendovým, platformním a technical lead rolím. Napište mi, co stavíte, co dnes nefunguje a kde potřebujete převzít odpovědnost.",
+    "availability": "K dispozici pro seniorní frontendové, platformní a technical lead role",
+    "directIntro": "Preferujete email? Napište mi přímo a odpovím osobně.",
     "channels": {
       "email": "Email",
       "phone": "Telefon",
@@ -252,7 +304,7 @@
     "email": "Email",
     "company": "Společnost",
     "companyHint": "nepovinné",
-    "opportunity": "Příležitost",
+    "opportunity": "Typ spolupráce",
     "message": "Zpráva",
     "namePlaceholder": "Jan Novák",
     "emailPlaceholder": "jan@firma.cz",
@@ -260,38 +312,53 @@
     "messagePlaceholder": "Co stavíte a kde bych mohl pomoci?",
     "send": "Odeslat zprávu",
     "sending": "Odesílání…",
-    "note": "Šifrováno při přenosu · odpovědi obvykle do 48 h",
-    "sentTitle": "Zpráva odeslána",
-    "sentBody": "Děkuji za vaši zprávu — dorazila mi do schránky. Brzy se vám ozvu.",
-    "sendAnother": "Odeslat další",
+    "note": "Šifrováno při přenosu · obvykle odpovídám do 48 hodin",
+    "sentTitle": "Zpráva byla odeslána",
+    "sentBody": "Děkuji za zprávu. Dorazila mi do schránky a brzy se vám ozvu.",
+    "sendAnother": "Odeslat další zprávu",
     "opportunityTypes": [
-      { "value": "full_time", "label": "Role na plný úvazek" },
-      { "value": "contract", "label": "Kontrakt / Freelance" },
-      { "value": "tech_lead", "label": "Technické vedení" },
-      { "value": "consulting", "label": "Konzultace / Poradenství" },
-      { "value": "other", "label": "Jiné" }
+      {
+        "value": "full_time",
+        "label": "Práce na plný úvazek"
+      },
+      {
+        "value": "contract",
+        "label": "Kontrakt / Freelance"
+      },
+      {
+        "value": "tech_lead",
+        "label": "Technical lead role"
+      },
+      {
+        "value": "consulting",
+        "label": "Konzultace / Poradenství"
+      },
+      {
+        "value": "other",
+        "label": "Jiné"
+      }
     ],
     "errors": {
       "name": "Zadejte prosím své jméno.",
-      "email": "Tohle nevypadá jako platný email.",
-      "emailRequired": "Email je povinný.",
-      "opportunity": "Vyberte druh příležitosti.",
-      "message": "Trochu více detailů, prosím (10+ znaků).",
+      "email": "Zadejte platnou emailovou adresu.",
+      "emailRequired": "Emailová adresa je povinná.",
+      "opportunity": "Vyberte prosím typ spolupráce.",
+      "message": "Doplňte prosím více informací, alespoň 10 znaků.",
       "generic": "Něco se pokazilo. Zkuste to prosím znovu.",
-      "network": "Chyba sítě. Napište mi prosím přímo emailem.",
-      "notConfigured": "Emailová služba zatím není nakonfigurována."
+      "network": "Došlo k chybě sítě. Kontaktujte mě prosím emailem.",
+      "notConfigured": "Emailová služba zatím není nakonfigurovaná."
     }
   },
   "footer": {
-    "tagline": "Stavím frontendové platformy, fintech rozhraní a produkční systémy, které vydrží pod tlakem.",
+    "tagline": "Stavím frontendové platformy, fintech produkty a produkční systémy, které zůstávají spolehlivé i při růstu.",
     "navigate": "Navigace",
-    "direct": "Přímo",
+    "direct": "Kontakt",
     "resume": "Životopis (PDF)",
     "backToTop": "Zpět nahoru",
-    "rights": "postaveno v Next.js, navrženo ve tmě."
+    "rights": "Vytvořeno v Next.js."
   },
   "seo": {
-    "title": "Alexander Priadchenko — Senior Frontend Platform Engineer",
-    "description": "Hands-on technický lídr a senior frontend / platform engineer zaměřený na React, TypeScript, fintech, krypto, monorepa, odpovědnost za produkci a DevOps."
+    "title": "Alexander Priadchenko - Senior Frontend Platform Engineer",
+    "description": "Senior frontend a platform engineer se zaměřením na React, TypeScript, fintech, krypto, monorepa, CI/CD a produkční systémy."
   }
 }

@@ -14,15 +14,29 @@ export const LinkedinMark = (props: SVGProps<SVGSVGElement>) => (
 )
 LinkedinMark.displayName = 'LinkedinMark'
 
+export const SpotifyMark = (props: SVGProps<SVGSVGElement>) => (
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" {...props}>
+    <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0Zm5.5 17.3c-.22.36-.68.47-1.03.25-2.82-1.72-6.37-2.11-10.55-1.16-.4.09-.8-.16-.89-.56-.09-.4.16-.8.56-.89 4.57-1.04 8.5-.59 11.66 1.34.36.22.47.68.25 1.02Zm1.47-3.27c-.28.45-.87.59-1.32.31-3.23-1.98-8.15-2.56-11.97-1.4-.5.15-1.04-.13-1.19-.63-.15-.5.13-1.03.63-1.19 4.37-1.32 9.79-.68 13.5 1.6.45.27.59.86.31 1.31Zm.13-3.4C16.73 8.31 10.7 8.1 7.21 9.16c-.6.18-1.24-.16-1.42-.76-.18-.6.16-1.24.76-1.42 4.01-1.22 10.67-.98 14.88 1.52.54.32.72 1.02.4 1.56-.32.54-1.02.72-1.56.4Z" />
+  </svg>
+)
+SpotifyMark.displayName = 'SpotifyMark'
+
+export const TelegramMark = (props: SVGProps<SVGSVGElement>) => (
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" {...props}>
+    <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42Z" />
+  </svg>
+)
+TelegramMark.displayName = 'TelegramMark'
+
 export const Monogram = (props: SVGProps<SVGSVGElement>) => (
   <svg viewBox="0 0 32 32" fill="none" aria-hidden="true" {...props}>
     <rect x="0.75" y="0.75" width="30.5" height="30.5" rx="9" stroke="currentColor" strokeOpacity="0.22" />
     <text
       x="16"
-      y="16.6"
+      y="17.4"
       textAnchor="middle"
       dominantBaseline="central"
-      style={{ font: '600 12.5px var(--font-geist-sans, ui-sans-serif, sans-serif)', letterSpacing: '-0.04em', fill: 'currentColor' }}
+      style={{ font: 'italic 400 17px var(--font-instrument-serif, Georgia, serif)', fill: 'currentColor' }}
     >
       AP
     </text>

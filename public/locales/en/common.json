@@ -12,9 +12,13 @@
   "hero": {
     "badge": "Open to senior roles",
     "eyebrow": "Senior Frontend / Platform Engineer",
-    "headline": ["Frontend architecture for", "products that can't afford", "to feel"],
-    "headlineAccent": "fragile.",
-    "subhead": "Hands-on technical lead and senior frontend / platform engineer. 7+ years across React, TypeScript, fintech and crypto — from React migrations and design systems to CI/CD, monitoring and release operations.",
+    "headline": [
+      "Frontend architecture for",
+      "products that need",
+      "to stay"
+    ],
+    "headlineAccent": "reliable.",
+    "subhead": "Hands-on technical lead and senior frontend / platform engineer with 7+ years of experience in React, TypeScript, fintech and crypto. I work across frontend architecture, design systems, CI/CD, monitoring and production delivery.",
     "ctaContact": "Contact me",
     "ctaExperience": "View experience",
     "ctaResume": "Download résumé",
@@ -23,37 +27,43 @@
     "available": "Available",
     "focusLabel": "Focus",
     "focusValue": "Frontend · Platform",
-    "metaTags": ["React", "TypeScript", "Fintech", "Crypto", "Production ownership"]
+    "metaTags": [
+      "React",
+      "TypeScript",
+      "Fintech",
+      "Crypto",
+      "Production ownership"
+    ]
   },
   "work": {
-    "eyebrow": "What I bring",
-    "title": "Not just screens. Product surfaces with",
-    "titleAccent": "ownership",
-    "description": "My work sits between interface, architecture and production reality — from React migrations and shared UI systems to CI/CD, monitoring and release workflows.",
+    "eyebrow": "What I do",
+    "title": "Frontend work with",
+    "titleAccent": "real ownership",
+    "description": "I work across interface, architecture and production delivery - from React migrations and shared UI systems to CI/CD, monitoring and release workflows.",
     "items": [
       {
         "title": "Frontend platform engineering",
-        "body": "React 15 → React 19 migrations, pnpm / Turborepo monorepos, shared UI packages, state management and design systems built to stay maintainable as the product grows."
+        "body": "React migrations, pnpm and Turborepo monorepos, shared UI packages, state management and design systems built for long-term maintenance."
       },
       {
-        "title": "Fintech & crypto product UX",
-        "body": "Exchange, wallet, payments, affiliate and ops interfaces — surfaces where a small UX mistake quietly becomes real money risk."
+        "title": "Fintech and crypto products",
+        "body": "Exchange, wallet, payment, affiliate and operations interfaces where clarity, consistency and reliability directly affect users and money."
       },
       {
         "title": "Production ownership",
-        "body": "CI/CD, Docker, Traefik, Nginx, monitoring and release workflows. The layer around the interface is part of the interface."
+        "body": "CI/CD, Docker, Traefik, Nginx, monitoring and release workflows. I treat delivery and infrastructure as part of the product, not as someone else's problem."
       },
       {
         "title": "Technical leadership",
-        "body": "Hands-on architecture, code review, task breakdown and mentoring — raising engineering quality without disappearing into meetings."
+        "body": "Hands-on architecture, code review, task breakdown and mentoring, with a focus on improving quality without slowing the team down."
       }
     ]
   },
   "experience": {
-    "eyebrow": "Trajectory",
-    "title": "Where I've",
-    "titleAccent": "shipped",
-    "description": "Seven-plus years across fintech, crypto, SaaS and engineering education — most often as the person who owned the frontend when no one else did.",
+    "eyebrow": "Experience",
+    "title": "What I've",
+    "titleAccent": "built",
+    "description": "More than seven years across fintech, crypto, SaaS and engineering education, often in roles where I owned the frontend and the systems around it.",
     "highlights": "Highlights",
     "fullHistory": "Full history",
     "flagship": "Flagship",
@@ -62,122 +72,122 @@
       {
         "title": "Frontend Team Lead / Senior Frontend Engineer",
         "summary": [
-          "Leading a 3-person team hands-on — architecture, code review, task breakdown and infrastructure decisions.",
-          "Architected a React 19 / Vite 8 pnpm monorepo: mobile-first SPA, back-office admin and a shared @taf/ui library published to a private GitLab npm registry."
+          "Led a three-person team while staying hands-on with architecture, code review, task breakdown and infrastructure decisions.",
+          "Designed a React 19 and Vite 8 pnpm monorepo with a mobile-first SPA, back-office admin and a shared @taf/ui library published through a private GitLab npm registry."
         ]
       },
       {
         "title": "Technical Lead / Senior Frontend Platform Engineer",
         "summary": [
-          "Sole frontend engineer on a live crypto / fintech product — exchange, wallet, payments, affiliate and ops UIs. Owned architecture, API contracts, state, build and deployment.",
-          "Migrated the live exchange from React 15 → React 19 and restructured it into a pnpm / Turborepo platform with shared UI and app-kit packages."
+          "Worked as the sole frontend engineer on a live crypto and fintech product covering exchange, wallet, payments, affiliate and operations interfaces. Owned architecture, API contracts, state, build and deployment.",
+          "Migrated the live exchange from React 15 to React 19 and restructured it into a pnpm and Turborepo platform with shared UI and app-kit packages."
         ]
       },
       {
         "title": "Platform & Release Infrastructure Engineer",
         "summary": [
-          "Owned Docker / Traefik multi-host deployment, release scripts, cache tooling, wallet-daemon infrastructure and frontend hosting across exchange, landing, wallet and WordPress surfaces — over SSH / Tailscale / Teleport."
+          "Managed Docker and Traefik multi-host deployments, release scripts, cache tooling, wallet-daemon infrastructure and frontend hosting across exchange, landing, wallet and WordPress products using SSH, Tailscale and Teleport."
         ]
       },
       {
         "title": "Android Application Engineer",
         "summary": [
-          "Kotlin / Jetpack Compose: secure signing with Android Keystore + ECDSA, biometric UX, Room / DataStore persistence, an OkHttp network layer and WorkManager approval flows."
+          "Built a Kotlin and Jetpack Compose application with Android Keystore and ECDSA signing, biometric approval flows, Room and DataStore persistence, OkHttp networking and WorkManager-based background processing."
         ]
       },
       {
         "title": "Infrastructure Team Lead / Acting CTO",
         "summary": [
-          "Led infrastructure strategy for a fintech payment platform — Linux / PostgreSQL / Nginx / systemd, Keycloak + Camunda IAM, SIEM / Wazuh, backup & DR runbooks and production governance."
+          "Led infrastructure work for a fintech payment platform, including Linux, PostgreSQL, Nginx, systemd, Keycloak, Camunda IAM, SIEM, Wazuh, backup and disaster recovery processes and production governance."
         ]
       },
       {
         "title": "Frontend Engineering Educator & Mentor",
         "summary": [
-          "Mentored 18+ cohorts through JavaScript, React, HTML/CSS, frontend architecture, debugging and delivery-oriented thinking."
+          "Mentored more than 18 cohorts in JavaScript, React, HTML, CSS, frontend architecture, debugging and practical software delivery."
         ]
       },
       {
         "title": "Frontend Engineer / Next.js Developer",
         "summary": [
-          "Delivered a production Next.js corporate site — reusable sections, SEO metadata, responsive layout and launch-ready polish."
+          "Delivered a production Next.js corporate website with reusable sections, SEO metadata, responsive layouts and final launch preparation."
         ]
       },
       {
         "title": "Webflow Developer / Layout Designer",
         "summary": [
-          "Built responsive marketing pages and content sections in Webflow and shipped fast client-facing updates."
+          "Built responsive marketing pages and content sections in Webflow and delivered fast client-facing updates."
         ]
       },
       {
         "title": "Full-Stack Web Developer",
         "summary": [
-          "Full-cycle cleaning-services platform — role-based UIs (customer / worker / admin), real-time order management, multilingual support and integrated payments."
+          "Built a full-cycle cleaning services platform with role-based interfaces for customers, workers and administrators, real-time order management, multilingual support and payments."
         ]
       },
       {
         "title": "Backend Engineering Educator & Course Author",
         "summary": [
-          "Created and taught a practical Node.js course — Express, PostgreSQL, MongoDB, auth, sockets, email workflows and cloud deployment."
+          "Created and taught a practical Node.js course covering Express, PostgreSQL, MongoDB, authentication, sockets, email workflows and cloud deployment."
         ]
       },
       {
         "title": "Full-Stack Web Developer",
         "summary": [
-          "Workforce and payroll platform — React + Node / Express + MongoDB, JWT auth, admin/user roles, multilingual UI and external API integrations."
+          "Built a workforce and payroll platform using React, Node.js, Express and MongoDB with JWT authentication, admin and user roles, multilingual support and external API integrations."
         ]
       }
     ]
   },
   "caseStudies": {
     "eyebrow": "Selected work",
-    "title": "Three systems I rebuilt under",
-    "titleAccent": "pressure",
-    "description": "Short stories from production — where frontend, platform and security overlapped and someone had to own the whole path.",
-    "whatItTook": "What it took",
+    "title": "Three projects with",
+    "titleAccent": "real responsibility",
+    "description": "Examples of work where frontend, infrastructure and security were connected and needed one clear owner.",
+    "whatItTook": "What was involved",
     "items": [
       {
-        "kicker": "Legacy → Platform",
+        "kicker": "Legacy to platform",
         "title": "Migrating a live crypto exchange from React 15 to React 19",
-        "lede": "A decade-old exchange, still trading, rebuilt underneath the users.",
-        "body": "As the sole frontend engineer on a live crypto/fintech product, I took an exchange running on React 15 and moved it to React 19 — then restructured the whole thing into a pnpm / Turborepo platform with shared UI and app-kit packages. The work spanned exchange, wallet, payments, affiliate and ops surfaces, with the API contracts, state and build owned end to end.",
+        "lede": "A live exchange rebuilt without taking the product offline.",
+        "body": "As the sole frontend engineer on a live crypto and fintech product, I migrated the exchange from React 15 to React 19 and restructured it into a pnpm and Turborepo platform with shared UI and app-kit packages. The work covered exchange, wallet, payments, affiliate and operations interfaces, including API contracts, state management, build and deployment.",
         "did": [
-          "Incremental React 15 → 19 migration on a system that could not go dark",
-          "pnpm / Turborepo restructure with shared UI + app-kit packages",
-          "Owned architecture, API contracts, state management, build and deployment"
+          "Incremental React 15 to React 19 migration without taking the system offline",
+          "pnpm and Turborepo restructuring with shared UI and app-kit packages",
+          "Ownership of architecture, API contracts, state management, build and deployment"
         ]
       },
       {
         "kicker": "Beyond the browser",
-        "title": "Owning release infrastructure, not just the interface",
-        "lede": "The frontend doesn't end at the bundle — it ends in production.",
-        "body": "Alongside the product work I owned the release layer: Docker / Traefik multi-host deployments, release scripts, cache tooling, wallet-daemon infrastructure and frontend hosting across exchange, landing, wallet and WordPress surfaces — operated over SSH, Tailscale and Teleport. In a parallel fintech engagement I led infrastructure strategy as acting CTO: Linux, PostgreSQL, Nginx, Keycloak + Camunda IAM, SIEM / Wazuh and DR runbooks.",
+        "title": "Owning the release layer as well as the frontend",
+        "lede": "Frontend work does not stop when the bundle is built.",
+        "body": "Alongside product development, I managed the release layer: Docker and Traefik multi-host deployments, release scripts, cache tooling, wallet-daemon infrastructure and frontend hosting across exchange, landing, wallet and WordPress products. I also led infrastructure strategy in a separate fintech project, covering Linux, PostgreSQL, Nginx, Keycloak, Camunda IAM, SIEM, Wazuh and disaster recovery processes.",
         "did": [
-          "Docker / Traefik multi-host deployment and release scripting",
-          "Frontend hosting + cache tooling across four production surfaces",
-          "Secure operations over SSH / Tailscale / Teleport"
+          "Docker and Traefik multi-host deployments and release automation",
+          "Frontend hosting and cache tooling across four production products",
+          "Secure operations through SSH, Tailscale and Teleport"
         ]
       },
       {
         "kicker": "Secure mobile signing",
         "title": "A native approval app for transaction signing",
-        "lede": "When a tap authorises money, the security model has to be exact.",
-        "body": "Built a Kotlin / Jetpack Compose application for secure transaction signing: keys generated and held in the Android Keystore, ECDSA signatures, biometric-gated UX, Room / DataStore persistence, an OkHttp network layer and WorkManager-driven approval flows. The interface is small — the threat model behind it isn't.",
+        "lede": "A small interface backed by a strict security model.",
+        "body": "Built a Kotlin and Jetpack Compose application for secure transaction signing. Keys are generated and stored in the Android Keystore, signatures use ECDSA, approvals are protected by biometrics, data is stored with Room and DataStore, networking runs through OkHttp and background approval flows are handled with WorkManager.",
         "did": [
-          "Hardware-backed key storage in the Android Keystore + ECDSA signing",
-          "Biometric-gated approval UX with Room / DataStore persistence",
-          "WorkManager approval flows over an OkHttp network layer"
+          "Hardware-backed key storage in the Android Keystore with ECDSA signing",
+          "Biometric approval flows with Room and DataStore persistence",
+          "WorkManager-based approval processing over an OkHttp network layer"
         ]
       }
     ]
   },
   "skills": {
-    "eyebrow": "Systems map",
-    "title": "A stack connected into working",
+    "eyebrow": "Skills",
+    "title": "A stack built for",
     "titleAccent": "production",
-    "description": "Not a tool collection — these are grouped the way I actually use them: from interface down to infrastructure, security and mobile.",
+    "description": "These tools are grouped by how I use them in real systems - from frontend and APIs to infrastructure, security, testing and mobile.",
     "technologies": "Technologies",
-    "clusters": "Clusters",
+    "clusters": "Areas",
     "clusterLabels": [
       "React / TypeScript",
       "State & Data",
@@ -197,20 +207,35 @@
     ]
   },
   "approach": {
-    "eyebrow": "Engineering temperament",
-    "title": "Calm execution in complex",
+    "eyebrow": "How I work",
+    "title": "Clear decisions in complex",
     "titleAccent": "systems",
     "paragraphs": [
-      "I work best where systems are complex, ownership is unclear and the product needs someone who can bring structure. I prefer direct communication, practical decisions and clear responsibility over process for its own sake.",
-      "I'm comfortable moving between product UX, frontend architecture, API contracts, deployment workflows and incident-level thinking — and I'd rather connect tools into a working production system than collect them. The aesthetic is the same as the work: minimal, dark, precise, structured."
+      "I work best in products where the system is already complex, ownership is unclear and the team needs someone to bring structure. I prefer direct communication, practical decisions and clear responsibility over unnecessary process.",
+      "I am comfortable moving between product UX, frontend architecture, API contracts, deployment workflows and incident response. I care more about connecting the whole system than collecting isolated tools."
     ],
-    "quote": "I'm most useful when the system is already moving, already complex, and needs someone to bring structure without slowing delivery.",
+    "quote": "I am most useful when the product is already moving, the system is complex and the team needs structure without losing delivery speed.",
     "principles": [
-      { "title": "Structure over chaos", "body": "I'm most useful where the system is already moving, already complex, and needs someone to bring order without slowing delivery." },
-      { "title": "Own the full path", "body": "From component to API contract to deployment and incident. I care about the whole path from code to user, not just the screen." },
-      { "title": "Ship, then stabilise", "body": "Build interfaces that survive real users, real releases and real incidents — then keep hardening them in place." },
-      { "title": "Durable over clever", "body": "I prefer systems that are understandable, maintainable and built for real use over decorative complexity." },
-      { "title": "Direct communication", "body": "Practical decisions, clear ownership, honest status. Calm execution in complex systems beats noise." }
+      {
+        "title": "Bring structure",
+        "body": "I am most useful when a system is already complex and needs clearer boundaries, ownership and direction without slowing delivery."
+      },
+      {
+        "title": "Own the full path",
+        "body": "I look at the full path from component and API contract to deployment, monitoring and the final user experience."
+      },
+      {
+        "title": "Deliver and improve",
+        "body": "I prefer shipping useful work, measuring how it behaves in production and improving it continuously."
+      },
+      {
+        "title": "Keep systems understandable",
+        "body": "I value maintainable systems with clear logic over complexity that only looks impressive."
+      },
+      {
+        "title": "Communicate directly",
+        "body": "Clear decisions, honest status and visible ownership usually solve more problems than extra process."
+      }
     ],
     "credentials": {
       "education": "Education",
@@ -218,27 +243,54 @@
       "certifications": "Certifications"
     },
     "educationItems": [
-      { "degree": "Master's degree", "field": "Automation and Computer-Integrated Technologies (specialty 151)" },
-      { "degree": "Bachelor's degree", "field": "Automation and Computer-Integrated Technologies (specialty 151)" }
+      {
+        "degree": "Master's degree",
+        "field": "Automation and Computer-Integrated Technologies (specialty 151)"
+      },
+      {
+        "degree": "Bachelor's degree",
+        "field": "Automation and Computer-Integrated Technologies (specialty 151)"
+      }
     ],
     "certItems": [
-      { "title": "Full Stack Developer" },
-      { "title": "Front-End Developer" },
-      { "title": "CINEMA 4D" }
+      {
+        "title": "Full Stack Developer"
+      },
+      {
+        "title": "Front-End Developer"
+      },
+      {
+        "title": "CINEMA 4D"
+      }
     ],
-    "languageNames": ["Russian", "Ukrainian", "English", "Czech"],
-    "languageLevels": ["Native / Bilingual", "Native / Bilingual", "Professional working", "Limited working"]
+    "languageNames": [
+      "Russian",
+      "Ukrainian",
+      "English",
+      "Czech"
+    ],
+    "languageLevels": [
+      "Native / Bilingual",
+      "Native / Bilingual",
+      "Professional working",
+      "Limited working"
+    ]
   },
   "stats": {
-    "labels": ["Years in production", "React migration, live", "Cohorts mentored", "Frontend ownership"]
+    "labels": [
+      "Years in production",
+      "React migration, live",
+      "Cohorts mentored",
+      "Frontend ownership"
+    ]
   },
   "contact": {
     "eyebrow": "Contact",
-    "title": "Let's build something that",
-    "titleAccent": "holds",
-    "description": "Available for senior frontend, platform and technical-lead roles. Tell me about the system — the messier the better.",
-    "availability": "Available for senior frontend / platform / technical lead roles",
-    "directIntro": "Prefer to skip the form? Reach me directly — I read everything and reply personally.",
+    "title": "Let's talk about the",
+    "titleAccent": "product",
+    "description": "Open to senior frontend, platform and technical lead roles. Tell me what you are building, what is not working and where you need ownership.",
+    "availability": "Available for senior frontend, platform and technical lead roles",
+    "directIntro": "Prefer email? Contact me directly and I will reply personally.",
     "channels": {
       "email": "Email",
       "phone": "Phone",
@@ -257,41 +309,56 @@
     "namePlaceholder": "Jane Doe",
     "emailPlaceholder": "jane@company.com",
     "companyPlaceholder": "Company / team",
-    "messagePlaceholder": "What are you building, and where could I help?",
+    "messagePlaceholder": "What are you building and where could I help?",
     "send": "Send message",
     "sending": "Sending…",
-    "note": "Encrypted in transit · replies usually within 48h",
+    "note": "Encrypted in transit · replies usually within 48 hours",
     "sentTitle": "Message sent",
-    "sentBody": "Thanks for reaching out — it landed in my inbox. I'll get back to you shortly.",
+    "sentBody": "Thanks for reaching out. Your message is in my inbox and I will get back to you soon.",
     "sendAnother": "Send another",
     "opportunityTypes": [
-      { "value": "full_time", "label": "Full-time role" },
-      { "value": "contract", "label": "Contract / Freelance" },
-      { "value": "tech_lead", "label": "Technical lead" },
-      { "value": "consulting", "label": "Consulting / Advisory" },
-      { "value": "other", "label": "Other" }
+      {
+        "value": "full_time",
+        "label": "Full-time role"
+      },
+      {
+        "value": "contract",
+        "label": "Contract / Freelance"
+      },
+      {
+        "value": "tech_lead",
+        "label": "Technical lead"
+      },
+      {
+        "value": "consulting",
+        "label": "Consulting / Advisory"
+      },
+      {
+        "value": "other",
+        "label": "Other"
+      }
     ],
     "errors": {
       "name": "Please enter your name.",
-      "email": "That doesn't look like a valid email.",
-      "emailRequired": "An email is required.",
-      "opportunity": "Pick the kind of opportunity.",
-      "message": "A little more detail, please (10+ characters).",
+      "email": "Please enter a valid email address.",
+      "emailRequired": "An email address is required.",
+      "opportunity": "Please select an opportunity type.",
+      "message": "Please add a little more detail (at least 10 characters).",
       "generic": "Something went wrong. Please try again.",
-      "network": "Network error. Please email me directly.",
-      "notConfigured": "Email service isn't configured yet."
+      "network": "Network error. Please contact me by email.",
+      "notConfigured": "The email service is not configured yet."
     }
   },
   "footer": {
-    "tagline": "Building frontend platforms, fintech interfaces and production systems that hold under pressure.",
+    "tagline": "Building frontend platforms, fintech products and production systems that stay reliable as they grow.",
     "navigate": "Navigate",
     "direct": "Direct",
     "resume": "Résumé (PDF)",
     "backToTop": "Back to top",
-    "rights": "built with Next.js, designed in the dark."
+    "rights": "Built with Next.js."
   },
   "seo": {
-    "title": "Alexander Priadchenko — Senior Frontend Platform Engineer",
-    "description": "Hands-on technical lead and senior frontend / platform engineer focused on React, TypeScript, fintech, crypto, monorepos, production ownership and DevOps."
+    "title": "Alexander Priadchenko - Senior Frontend Platform Engineer",
+    "description": "Senior frontend and platform engineer working with React, TypeScript, fintech, crypto, monorepos, CI/CD and production systems."
   }
 }

@@ -2,13 +2,28 @@
   "name": "priadchenko-portfolio",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.8.0",
+  "engines": {
+    "node": "24.x",
+    "pnpm": "11.x"
+  },
   "scripts": {
-    "dev": "next dev --turbopack",
-    "dev:webpack": "next dev",
+    "theme:generate": "node scripts/generate-theme-colors.mjs",
+    "predev": "pnpm run theme:generate",
+    "dev": "next dev",
+    "dev:webpack": "next dev --webpack",
+    "prebuild": "pnpm run theme:generate",
     "build": "next build",
     "postbuild": "next-sitemap",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint . --max-warnings 0",
+    "lint:fix": "eslint . --fix",
+    "pretypecheck": "pnpm run theme:generate",
+    "typecheck": "tsc --noEmit -p tsconfig.app.json && tsc --noEmit -p tsconfig.node.json",
+    "format": "prettier . --write --no-error-on-unmatched-pattern",
+    "format:check": "prettier . --check --no-error-on-unmatched-pattern",
+    "check": "pnpm run lint && pnpm run typecheck"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.4.0",
@@ -40,11 +55,14 @@
   ],
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
-    "@types/node": "^20",
+    "@types/node": "^24.13.2",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.2.9",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-unused-imports": "^4.4.1",
+    "prettier": "^3.8.4",
     "tailwindcss": "^4",
     "typescript": "^5"
   }

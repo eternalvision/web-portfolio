@@ -22,29 +22,42 @@ export const Hero = () => {
       <div
         aria-hidden="true"
         className="pointer-events-none absolute left-1/2 top-24 -z-10 h-[36rem] w-[60rem] -translate-x-1/2 opacity-60 blur-3xl"
-        style={{ background: 'radial-gradient(closest-side, color-mix(in oklab, var(--color-accent) 16%, transparent), transparent)' }}
+        style={{
+          background:
+            'radial-gradient(closest-side, color-mix(in oklab, var(--color-accent) 16%, transparent), transparent)',
+        }}
       />
 
       <div className="shell">
         <div className="grid items-center gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:gap-10">
           <div>
-            <div className="hero-rise flex flex-wrap items-center gap-3" style={{ '--d': '0.05s' } as React.CSSProperties}>
-              <span className="inline-flex items-center gap-2 rounded-full border border-line bg-white/[0.03] px-3 py-1.5">
+            <div
+              className="hero-rise flex flex-wrap items-center gap-3"
+              style={{ '--d': '0.05s' } as React.CSSProperties}
+            >
+              <span className="inline-flex items-center gap-2 rounded-full border border-line bg-ink/[0.03] px-3 py-1.5">
                 <span className="live-dot" />
-                <span className="mono text-[0.66rem] uppercase tracking-[0.18em] text-ink-2">{t('hero.badge')}</span>
+                <span className="mono text-[0.66rem] uppercase tracking-[0.18em] text-ink-2">
+                  {t('hero.badge')}
+                </span>
               </span>
               <span className="label">{t('hero.eyebrow')}</span>
             </div>
 
             <h1 className="display mt-7 text-[clamp(2.5rem,6.4vw,5.1rem)]">
               {lines.map((line, i) => (
-                <span key={i} className="hero-line block overflow-hidden pb-[0.06em]">
-                  <span className="block text-gradient" style={{ '--d': `${0.12 + i * 0.09}s` } as React.CSSProperties}>
+                <span key={i} className="hero-line block overflow-hidden pb-[0.22em] -mb-[0.16em]">
+                  <span
+                    className="block text-gradient"
+                    style={{ '--d': `${0.12 + i * 0.09}s` } as React.CSSProperties}
+                  >
                     {line}
                     {i === lines.length - 1 ? (
                       <>
                         {' '}
-                        <span className="font-editorial accent-glow text-accent">{t('hero.headlineAccent')}</span>
+                        <span className="font-editorial accent-glow text-accent">
+                          {t('hero.headlineAccent')}
+                        </span>
                       </>
                     ) : null}
                   </span>
@@ -52,24 +65,33 @@ export const Hero = () => {
               ))}
             </h1>
 
-            <p className="hero-rise mt-7 max-w-xl text-base leading-relaxed text-ink-2 sm:text-lg" style={{ '--d': '0.42s' } as React.CSSProperties}>
+            <p
+              className="hero-rise mt-7 max-w-xl text-base leading-relaxed text-ink-2 sm:text-lg"
+              style={{ '--d': '0.42s' } as React.CSSProperties}
+            >
               {t('hero.subhead')}
             </p>
 
-            <div className="hero-rise mt-9 flex flex-wrap items-center gap-3" style={{ '--d': '0.52s' } as React.CSSProperties}>
+            <div
+              className="hero-rise mt-9 flex flex-wrap items-center gap-3"
+              style={{ '--d': '0.52s' } as React.CSSProperties}
+            >
               <Magnetic strength={0.4}>
                 <a
                   href="#contact"
                   className="group relative inline-flex items-center gap-2 overflow-hidden rounded-xl bg-ink px-5 py-3 text-sm font-semibold text-bg transition-transform active:scale-[0.98]"
                 >
-                  <span aria-hidden className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/60 to-transparent transition-transform duration-700 group-hover:translate-x-full" />
+                  <span
+                    aria-hidden
+                    className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-ink/60 to-transparent transition-transform duration-700 group-hover:translate-x-full"
+                  />
                   {t('hero.ctaContact')}
                   <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
                 </a>
               </Magnetic>
               <a
                 href="#experience"
-                className="inline-flex items-center gap-2 rounded-xl border border-line-2 bg-white/[0.03] px-5 py-3 text-sm font-medium text-ink transition-colors hover:bg-white/[0.07]"
+                className="inline-flex items-center gap-2 rounded-xl border border-line-2 bg-ink/[0.03] px-5 py-3 text-sm font-medium text-ink transition-colors hover:bg-ink/[0.07]"
               >
                 {t('hero.ctaExperience')}
               </a>
@@ -100,7 +122,10 @@ export const Hero = () => {
             </div>
           </div>
 
-          <div className="hero-rise flex justify-center lg:justify-end" style={{ '--d': '0.2s' } as React.CSSProperties}>
+          <div
+            className="hero-rise flex justify-center lg:justify-end"
+            style={{ '--d': '0.2s' } as React.CSSProperties}
+          >
             <PhotoCard />
           </div>
         </div>

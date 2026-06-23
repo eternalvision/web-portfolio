@@ -14,7 +14,7 @@ const tokens = [
 ]
 
 export const Marquee = () => (
-  <div className="marquee-mask relative border-y border-line bg-white/[0.012] py-4">
+  <div className="marquee-mask relative border-y border-line bg-ink/[0.012] py-4">
     <div className="marquee">
       {[0, 1].map((dup) => (
         <div key={dup} className="flex shrink-0 items-center" aria-hidden={dup === 1}>

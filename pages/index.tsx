@@ -4,7 +4,6 @@ import { useRouter } from 'next/router'
 import { generateNextSeo } from 'next-seo/pages'
 import { useTranslation } from 'next-i18next/pages'
 import { serverSideTranslations } from 'next-i18next/pages/serverSideTranslations'
-import type { UserConfig } from 'next-i18next/pages'
 import nextI18NextConfig from '../next-i18next.config.js'
 import { LOCALES, LOCALE_NAMES } from '@constants/site'
 import { getConfig } from '@lib/config'
@@ -83,6 +82,6 @@ export default Home
 
 export const getStaticProps: GetStaticProps = async ({ locale }) => ({
   props: {
-    ...(await serverSideTranslations(locale ?? 'en', ['common'], nextI18NextConfig as UserConfig)),
+    ...(await serverSideTranslations(locale ?? 'en', ['common'], nextI18NextConfig)),
   },
 })

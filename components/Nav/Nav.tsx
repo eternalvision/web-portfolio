@@ -25,10 +25,12 @@ export const Nav = () => {
   useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) => {
-        const visible = entries.filter((e) => e.isIntersecting).sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0]
+        const visible = entries
+          .filter((e) => e.isIntersecting)
+          .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0]
         if (visible) setActive(visible.target.id)
       },
-      { rootMargin: '-45% 0px -50% 0px', threshold: [0, 0.25, 0.5] }
+      { rootMargin: '-45% 0px -50% 0px', threshold: [0, 0.25, 0.5] },
     )
     SECTION_IDS.forEach((id) => {
       const el = document.getElementById(id)
@@ -48,19 +50,39 @@ export const Nav = () => {
 
   return (
     <header className="fixed inset-x-0 top-0 z-50">
-      <div className={cn('relative z-[60] transition-all duration-500', scrolled ? 'py-2.5' : 'py-4')}>
+      <div
+        className={cn('relative z-[60] transition-all duration-500', scrolled ? 'py-2.5' : 'py-4')}
+      >
         <div className="shell">
-          <nav className={cn('glass flex items-center justify-between rounded-2xl px-3 py-2.5 transition-all duration-500 sm:px-4', scrolled && 'shadow-[0_18px_50px_-30px_rgba(0,0,0,0.9)]')}>
+          <nav
+            className={cn(
+              'glass flex items-center justify-between rounded-2xl px-3 py-2.5 transition-all duration-500 sm:px-4',
+              scrolled && 'nav-shadow',
+            )}
+          >
             <a href="#top" onClick={close} className="flex items-center gap-2.5 pl-1">
               <Monogram className="h-7 w-7 text-ink" />
-              <span className="hidden text-sm font-medium tracking-tight text-ink sm:block">{config.name}</span>
+              <span className="hidden text-sm font-medium tracking-tight text-ink sm:block">
+                {config.name}
+              </span>
             </a>
 
             <div className="hidden items-center gap-1 lg:flex">
               {SECTION_IDS.map((id) => (
-                <a key={id} href={`#${id}`} className={cn('relative rounded-lg px-3 py-1.5 text-sm transition-colors', active === id ? 'text-ink' : 'text-ink-3 hover:text-ink-2')}>
+                <a
+                  key={id}
+                  href={`#${id}`}
+                  className={cn(
+                    'relative rounded-lg px-3 py-1.5 text-sm transition-colors',
+                    active === id ? 'text-ink' : 'text-ink-3 hover:text-ink-2',
+                  )}
+                >
                   {active === id && (
-                    <motion.span layoutId="nav-active" className="absolute inset-0 -z-10 rounded-lg bg-white/[0.06] ring-1 ring-white/10" transition={{ type: 'spring', stiffness: 380, damping: 32 }} />
+                    <motion.span
+                      layoutId="nav-active"
+                      className="absolute inset-0 -z-10 rounded-lg bg-ink/[0.06] ring-1 ring-ink/10"
+                      transition={{ type: 'spring', stiffness: 380, damping: 32 }}
+                    />
                   )}
                   {t(`nav.${id}`)}
                 </a>
@@ -69,7 +91,10 @@ export const Nav = () => {
 
             <div className="flex items-center gap-2">
               <LocaleSwitch className="hidden sm:flex" />
-              <a href="#contact" className="group hidden items-center gap-1.5 rounded-xl border border-line-2 bg-white/[0.04] px-3.5 py-2 text-sm font-medium text-ink transition-all hover:bg-white/[0.08] lg:flex">
+              <a
+                href="#contact"
+                className="group hidden items-center gap-1.5 rounded-xl border border-line-2 bg-ink/[0.04] px-3.5 py-2 text-sm font-medium text-ink transition-all hover:bg-ink/[0.08] lg:flex"
+              >
                 {t('nav.cta')}
                 <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </a>
@@ -78,15 +103,27 @@ export const Nav = () => {
                 aria-label={t('nav.menu')}
                 aria-expanded={open}
                 onClick={() => setOpen((v) => !v)}
-                className="grid h-10 w-10 place-items-center rounded-xl border border-line bg-white/[0.03] text-ink transition-colors hover:bg-white/[0.07] lg:hidden"
+                className="grid h-10 w-10 place-items-center rounded-xl border border-line bg-ink/[0.03] text-ink transition-colors hover:bg-ink/[0.07] lg:hidden"
               >
                 <AnimatePresence mode="wait" initial={false}>
                   {open ? (
-                    <motion.span key="x" initial={{ rotate: -90, opacity: 0 }} animate={{ rotate: 0, opacity: 1 }} exit={{ rotate: 90, opacity: 0 }} transition={{ duration: 0.18 }}>
+                    <motion.span
+                      key="x"
+                      initial={{ rotate: -90, opacity: 0 }}
+                      animate={{ rotate: 0, opacity: 1 }}
+                      exit={{ rotate: 90, opacity: 0 }}
+                      transition={{ duration: 0.18 }}
+                    >
                       <X className="h-[18px] w-[18px]" />
                     </motion.span>
                   ) : (
-                    <motion.span key="menu" initial={{ rotate: 90, opacity: 0 }} animate={{ rotate: 0, opacity: 1 }} exit={{ rotate: -90, opacity: 0 }} transition={{ duration: 0.18 }}>
+                    <motion.span
+                      key="menu"
+                      initial={{ rotate: 90, opacity: 0 }}
+                      animate={{ rotate: 0, opacity: 1 }}
+                      exit={{ rotate: -90, opacity: 0 }}
+                      transition={{ duration: 0.18 }}
+                    >
                       <Menu className="h-[18px] w-[18px]" />
                     </motion.span>
                   )}
@@ -107,7 +144,7 @@ export const Nav = () => {
             transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
             className="fixed inset-0 z-40 lg:hidden"
           >
-            <div className="absolute inset-0 bg-[#040405]/90 backdrop-blur-2xl" onClick={close} />
+            <div className="absolute inset-0 bg-bg-1/90 backdrop-blur-2xl" onClick={close} />
             <div className="absolute inset-0 flex flex-col px-6 pb-[max(2rem,env(safe-area-inset-bottom))] pt-24">
               <ul className="flex flex-1 flex-col justify-center">
                 {SECTION_IDS.map((id, i) => (
@@ -122,7 +159,7 @@ export const Nav = () => {
                       onClick={close}
                       className={cn(
                         'group flex items-center justify-between border-b border-line py-4 text-[1.7rem] font-medium tracking-tight transition-colors',
-                        active === id ? 'text-ink' : 'text-ink-2 hover:text-ink'
+                        active === id ? 'text-ink' : 'text-ink-2 hover:text-ink',
                       )}
                     >
                       <span>{t(`nav.${id}`)}</span>

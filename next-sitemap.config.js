@@ -1,4 +1,7 @@
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://alexander-priadchenko.dev'
+const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://alexander-priadchenko.dev').replace(
+  /\/$/,
+  '',
+)
 
 const alternateRefs = [
   { href: siteUrl, hreflang: 'en', hrefIsAbsolute: true },
@@ -8,8 +11,11 @@ const alternateRefs = [
   { href: siteUrl, hreflang: 'x-default', hrefIsAbsolute: true },
 ]
 
-module.exports = {
+/** @satisfies {import('next-sitemap').IConfig} */
+const config = {
   siteUrl,
   generateRobotsTxt: true,
   transform: async (_config, path) => ({ loc: path, alternateRefs }),
 }
+
+export default config

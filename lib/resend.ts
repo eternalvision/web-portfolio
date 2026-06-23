@@ -1,6 +1,7 @@
 import { Resend } from 'resend'
 import type { ContactInput } from '@lib/validations'
 import { getConfig } from '@lib/config'
+import { themeColors } from '@constants/theme.generated'
 
 let client: Resend | null = null
 
@@ -43,25 +44,25 @@ const buildHtml = (data: ContactInput) => {
     .map(
       ([label, value]) => `
       <tr>
-        <td style="padding:10px 0;border-bottom:1px solid #1a1a1a;color:#71717a;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;width:130px;vertical-align:top;">${label}</td>
-        <td style="padding:10px 0;border-bottom:1px solid #1a1a1a;color:#f4f4f5;font-size:15px;vertical-align:top;">${escapeHtml(value)}</td>
-      </tr>`
+        <td style="padding:10px 0;border-bottom:1px solid ${themeColors.renderDivider};color:${themeColors.ink3};font-size:12px;letter-spacing:0.08em;text-transform:uppercase;width:130px;vertical-align:top;">${label}</td>
+        <td style="padding:10px 0;border-bottom:1px solid ${themeColors.renderDivider};color:${themeColors.ink};font-size:15px;vertical-align:top;">${escapeHtml(value)}</td>
+      </tr>`,
     )
     .join('')
 
-  return `<!doctype html><html><body style="margin:0;background:#050505;padding:32px 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
-    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;margin:0 auto;background:#0a0a0b;border:1px solid #1c1c1f;border-radius:18px;overflow:hidden;">
+  return `<!doctype html><html><body style="margin:0;background:${themeColors.emailBg};padding:32px 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;margin:0 auto;background:${themeColors.emailCard};border:1px solid ${themeColors.renderBorder};border-radius:18px;overflow:hidden;">
       <tr><td style="padding:28px 32px 8px;">
-        <div style="font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:0.18em;color:#6fe7ff;text-transform:uppercase;">// new inbound</div>
-        <h1 style="margin:10px 0 4px;color:#f4f4f5;font-size:22px;font-weight:600;letter-spacing:-0.02em;">New message from your site</h1>
-        <p style="margin:0;color:#a1a1aa;font-size:13px;">Someone reached out through the contact form.</p>
+        <div style="font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:0.18em;color:${themeColors.accent};text-transform:uppercase;">// new inbound</div>
+        <h1 style="margin:10px 0 4px;color:${themeColors.ink};font-size:22px;font-weight:600;letter-spacing:-0.02em;">New message from your site</h1>
+        <p style="margin:0;color:${themeColors.ink2};font-size:13px;">Someone reached out through the contact form.</p>
       </td></tr>
       <tr><td style="padding:16px 32px 4px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">${meta}</table></td></tr>
       <tr><td style="padding:20px 32px 32px;">
-        <div style="font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:0.12em;color:#71717a;text-transform:uppercase;margin-bottom:10px;">Message</div>
-        <div style="color:#e4e4e7;font-size:15px;line-height:1.65;white-space:pre-wrap;background:#0f0f11;border:1px solid #1c1c1f;border-radius:12px;padding:16px 18px;">${escapeHtml(data.message)}</div>
+        <div style="font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:0.12em;color:${themeColors.ink3};text-transform:uppercase;margin-bottom:10px;">Message</div>
+        <div style="color:${themeColors.emailCopy};font-size:15px;line-height:1.65;white-space:pre-wrap;background:${themeColors.emailMessage};border:1px solid ${themeColors.renderBorder};border-radius:12px;padding:16px 18px;">${escapeHtml(data.message)}</div>
       </td></tr>
-      <tr><td style="padding:0 32px 28px;"><div style="border-top:1px solid #1a1a1a;padding-top:16px;color:#52525b;font-size:12px;">Reply directly to this email to reach ${escapeHtml(data.name)}.</div></td></tr>
+      <tr><td style="padding:0 32px 28px;"><div style="border-top:1px solid ${themeColors.renderDivider};padding-top:16px;color:${themeColors.ink4};font-size:12px;">Reply directly to this email to reach ${escapeHtml(data.name)}.</div></td></tr>
     </table></body></html>`
 }
 

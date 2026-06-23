@@ -1,3 +1,4 @@
+/** @satisfies {import('next-i18next/pages').UserConfig} */
 const config = {
   i18n: {
     defaultLocale: 'en',
@@ -9,4 +10,4 @@ const config = {
   reloadOnPrerender: process.env.NODE_ENV === 'development',
 }
 
-module.exports = config
+export default config

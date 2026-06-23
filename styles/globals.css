@@ -1,21 +1,41 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 
 @theme {
-
   --color-bg: #030303;
   --color-bg-1: #060607;
   --color-bg-2: #0b0b0d;
+  --color-bg-3: #0c0c10;
+  --color-bg-deep: #020203;
   --color-ink: #f4f4f5;
   --color-ink-2: #a1a1aa;
   --color-ink-3: #71717a;
   --color-ink-4: #52525b;
-  --color-line: rgba(255, 255, 255, 0.08);
-  --color-line-2: rgba(255, 255, 255, 0.16);
+  --color-ink-bright: #ffffff;
+  --color-ink-gradient-mid: #d6d6dd;
+  --color-ink-gradient-dim: #8a8a93;
+  --color-mask: #000000;
+  --color-line: color-mix(in oklab, var(--color-ink) 8%, transparent);
+  --color-line-2: color-mix(in oklab, var(--color-ink) 16%, transparent);
 
   --color-accent: #6fe7ff;
   --color-accent-2: #5b9dff;
   --color-iris: #9d8cff;
   --color-mint: #5be7b0;
+  --color-danger: #fca5a5;
+  --color-danger-soft: #fecaca;
+  --color-danger-strong: #ef4444;
+
+  --color-scrollbar: #1c1c20;
+  --color-scrollbar-hover: #2a2a30;
+
+  /* Isolated renderers: OG image and HTML email cannot resolve browser CSS variables. */
+  --color-og-bg: #040405;
+  --color-render-border: #1c1c1f;
+  --color-render-divider: #1a1a1a;
+  --color-email-bg: #050505;
+  --color-email-card: #0a0a0b;
+  --color-email-message: #0f0f11;
+  --color-email-copy: #e4e4e7;
 
   --radius-glass: 20px;
 }
@@ -27,7 +47,7 @@
 }
 
 @property --angle {
-  syntax: "<angle>";
+  syntax: '<angle>';
   inherits: false;
   initial-value: 0deg;
 }
@@ -46,7 +66,7 @@ body {
   background: var(--color-bg);
   color: var(--color-ink);
   font-family: var(--font-sans);
-  font-feature-settings: "ss01", "cv01", "cv03";
+  font-feature-settings: 'ss01', 'cv01', 'cv03';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
@@ -54,7 +74,7 @@ body {
 
 ::selection {
   background: color-mix(in oklab, var(--color-accent) 32%, transparent);
-  color: #ffffff;
+  color: var(--color-ink-bright);
 }
 
 ::-webkit-scrollbar {
@@ -62,15 +82,15 @@ body {
   height: 10px;
 }
 ::-webkit-scrollbar-track {
-  background: #000;
+  background: var(--color-mask);
 }
 ::-webkit-scrollbar-thumb {
-  background: #1c1c20;
+  background: var(--color-scrollbar);
   border-radius: 999px;
-  border: 2px solid #000;
+  border: 2px solid var(--color-mask);
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #2a2a30;
+  background: var(--color-scrollbar-hover);
 }
 
 :focus-visible {
@@ -100,13 +120,19 @@ body {
 
 .display {
   letter-spacing: -0.035em;
-  line-height: 0.96;
+  line-height: 1.02;
   font-weight: 600;
   text-wrap: balance;
+  padding-bottom: 0.08em;
 }
 
 .text-gradient {
-  background: linear-gradient(180deg, #ffffff 8%, #d6d6dd 55%, #8a8a93 100%);
+  background: linear-gradient(
+    180deg,
+    var(--color-ink-bright) 8%,
+    var(--color-ink-gradient-mid) 55%,
+    var(--color-ink-gradient-dim) 100%
+  );
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -120,30 +146,32 @@ body {
   position: relative;
   background: linear-gradient(
     180deg,
-    rgba(255, 255, 255, 0.055),
-    rgba(255, 255, 255, 0.018)
+    color-mix(in oklab, var(--color-ink) 5.5%, transparent),
+    color-mix(in oklab, var(--color-ink) 1.8%, transparent)
   );
   backdrop-filter: blur(18px) saturate(150%);
   border: 1px solid var(--color-line);
   border-radius: var(--radius-glass);
   box-shadow:
-    inset 0 1px 0 0 rgba(255, 255, 255, 0.07),
-    inset 0 -1px 0 0 rgba(0, 0, 0, 0.5),
-    0 24px 60px -30px rgba(0, 0, 0, 0.8);
+    inset 0 1px 0 0 color-mix(in oklab, var(--color-ink) 7%, transparent),
+    inset 0 -1px 0 0 color-mix(in oklab, var(--color-bg) 50%, transparent),
+    0 24px 60px -30px color-mix(in oklab, var(--color-bg) 80%, transparent);
 }
 
 .glass::before {
-  content: "";
+  content: '';
   position: absolute;
   inset: 0;
   border-radius: inherit;
   padding: 1px;
   background: linear-gradient(
     180deg,
-    rgba(255, 255, 255, 0.22),
-    rgba(255, 255, 255, 0) 30%
+    color-mix(in oklab, var(--color-ink) 22%, transparent),
+    transparent 30%
   );
-  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask:
+    linear-gradient(var(--color-mask) 0 0) content-box,
+    linear-gradient(var(--color-mask) 0 0);
   -webkit-mask-composite: xor;
   mask-composite: exclude;
   pointer-events: none;
@@ -153,10 +181,10 @@ body {
 .glass-2 {
   background: linear-gradient(
     180deg,
-    rgba(255, 255, 255, 0.035),
-    rgba(255, 255, 255, 0.01)
+    color-mix(in oklab, var(--color-ink) 3.5%, transparent),
+    color-mix(in oklab, var(--color-ink) 1%, transparent)
   );
-  backdrop-filter: blur(10px) saturate(130%);
+  backdrop-filter: blur(20px) saturate(140%);
   border: 1px solid var(--color-line);
   border-radius: 14px;
 }
@@ -170,10 +198,12 @@ body {
   --my: 0%;
   position: relative;
   isolation: isolate;
-  transition: border-color 0.4s ease, transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+  transition:
+    border-color 0.4s ease,
+    transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 .spotlight::after {
-  content: "";
+  content: '';
   position: absolute;
   inset: 0;
   border-radius: inherit;
@@ -198,7 +228,7 @@ body {
   position: relative;
 }
 .shimmer-ring::before {
-  content: "";
+  content: '';
   position: absolute;
   inset: -1px;
   border-radius: inherit;
@@ -211,7 +241,9 @@ body {
     transparent 28%,
     transparent 100%
   );
-  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask:
+    linear-gradient(var(--color-mask) 0 0) content-box,
+    linear-gradient(var(--color-mask) 0 0);
   -webkit-mask-composite: xor;
   mask-composite: exclude;
   animation: angle-spin 7s linear infinite;
@@ -223,13 +255,17 @@ body {
   font-size: 0.72rem;
   letter-spacing: 0.02em;
   color: var(--color-ink-2);
-  background: rgba(255, 255, 255, 0.03);
+  background: color-mix(in oklab, var(--color-ink) 3%, transparent);
   border: 1px solid var(--color-line);
   border-radius: 999px;
   padding: 0.3rem 0.7rem;
   white-space: nowrap;
-  transition: color 0.25s ease, border-color 0.25s ease, background 0.25s ease,
-    box-shadow 0.25s ease, transform 0.25s ease;
+  transition:
+    color 0.25s ease,
+    border-color 0.25s ease,
+    background 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.25s ease;
 }
 .chip:hover {
   color: var(--color-ink);
@@ -243,11 +279,37 @@ body {
   inset: 0;
   pointer-events: none;
   z-index: 0;
-  background-image: linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-image:
+    linear-gradient(color-mix(in oklab, var(--color-ink) 3.5%, transparent) 1px, transparent 1px),
+    linear-gradient(
+      90deg,
+      color-mix(in oklab, var(--color-ink) 3.5%, transparent) 1px,
+      transparent 1px
+    );
   background-size: 64px 64px;
-  -webkit-mask-image: radial-gradient(ellipse 90% 60% at 50% 0%, #000 10%, transparent 75%);
-  mask-image: radial-gradient(ellipse 90% 60% at 50% 0%, #000 10%, transparent 75%);
+  -webkit-mask-image: radial-gradient(
+    ellipse 90% 60% at 50% 0%,
+    var(--color-mask) 10%,
+    transparent 75%
+  );
+  mask-image: radial-gradient(ellipse 90% 60% at 50% 0%, var(--color-mask) 10%, transparent 75%);
+}
+
+.page-background {
+  background: radial-gradient(
+    120% 80% at 50% -10%,
+    var(--color-bg-3) 0%,
+    var(--color-bg-1) 45%,
+    var(--color-bg-deep) 100%
+  );
+}
+
+.background-fade {
+  background: linear-gradient(180deg, transparent, var(--color-bg) 92%);
+}
+
+.nav-shadow {
+  box-shadow: 0 18px 50px -30px color-mix(in oklab, var(--color-bg) 90%, transparent);
 }
 
 .bg-noise {
@@ -312,7 +374,7 @@ body {
   box-shadow: 0 0 12px var(--color-mint);
 }
 .live-dot::after {
-  content: "";
+  content: '';
   position: absolute;
   inset: -4px;
   border-radius: 50%;
@@ -327,13 +389,18 @@ body {
   position: absolute;
   inset: 0;
   pointer-events: none;
-  background: linear-gradient(
+  background:
+    linear-gradient(
       180deg,
-      rgba(3, 8, 14, 0.05) 0%,
-      rgba(3, 6, 12, 0.55) 72%,
-      rgba(2, 4, 8, 0.92) 100%
+      color-mix(in oklab, var(--color-bg-2) 5%, transparent) 0%,
+      color-mix(in oklab, var(--color-bg-2) 55%, transparent) 72%,
+      color-mix(in oklab, var(--color-bg-deep) 92%, transparent) 100%
     ),
-    radial-gradient(120% 80% at 70% 0%, color-mix(in oklab, var(--color-accent) 16%, transparent), transparent 55%);
+    radial-gradient(
+      120% 80% at 70% 0%,
+      color-mix(in oklab, var(--color-accent) 16%, transparent),
+      transparent 55%
+    );
 }
 
 .marquee {
@@ -343,8 +410,20 @@ body {
 }
 .marquee-mask {
   overflow: hidden;
-  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
-  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    transparent,
+    var(--color-mask) 8%,
+    var(--color-mask) 92%,
+    transparent
+  );
+  mask-image: linear-gradient(
+    90deg,
+    transparent,
+    var(--color-mask) 8%,
+    var(--color-mask) 92%,
+    transparent
+  );
 }
 
 .rail {
@@ -440,12 +519,15 @@ body {
   width: 100%;
   border-radius: 12px;
   border: 1px solid var(--color-line);
-  background: rgba(255, 255, 255, 0.025);
+  background: color-mix(in oklab, var(--color-ink) 2.5%, transparent);
   padding: 0.72rem 0.85rem;
   font-size: 0.92rem;
   line-height: 1.4;
   color: var(--color-ink);
-  transition: border-color 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
 }
 .input::placeholder {
   color: var(--color-ink-4);
@@ -454,7 +536,7 @@ body {
 .input:focus-visible {
   outline: none;
   border-color: color-mix(in oklab, var(--color-accent) 55%, var(--color-line));
-  background: rgba(255, 255, 255, 0.045);
+  background: color-mix(in oklab, var(--color-ink) 4.5%, transparent);
   box-shadow: 0 0 0 3px color-mix(in oklab, var(--color-accent) 14%, transparent);
 }
 select.input {
@@ -487,17 +569,39 @@ select.input {
   opacity: 1;
   transform: none;
 }
-.js .reveal-group.in .reveal-item:nth-child(1) { transition-delay: 0s; }
-.js .reveal-group.in .reveal-item:nth-child(2) { transition-delay: 0.06s; }
-.js .reveal-group.in .reveal-item:nth-child(3) { transition-delay: 0.12s; }
-.js .reveal-group.in .reveal-item:nth-child(4) { transition-delay: 0.18s; }
-.js .reveal-group.in .reveal-item:nth-child(5) { transition-delay: 0.24s; }
-.js .reveal-group.in .reveal-item:nth-child(6) { transition-delay: 0.3s; }
-.js .reveal-group.in .reveal-item:nth-child(7) { transition-delay: 0.36s; }
-.js .reveal-group.in .reveal-item:nth-child(8) { transition-delay: 0.42s; }
-.js .reveal-group.in .reveal-item:nth-child(9) { transition-delay: 0.48s; }
-.js .reveal-group.in .reveal-item:nth-child(10) { transition-delay: 0.52s; }
-.js .reveal-group.in .reveal-item:nth-child(n + 11) { transition-delay: 0.56s; }
+.js .reveal-group.in .reveal-item:nth-child(1) {
+  transition-delay: 0s;
+}
+.js .reveal-group.in .reveal-item:nth-child(2) {
+  transition-delay: 0.06s;
+}
+.js .reveal-group.in .reveal-item:nth-child(3) {
+  transition-delay: 0.12s;
+}
+.js .reveal-group.in .reveal-item:nth-child(4) {
+  transition-delay: 0.18s;
+}
+.js .reveal-group.in .reveal-item:nth-child(5) {
+  transition-delay: 0.24s;
+}
+.js .reveal-group.in .reveal-item:nth-child(6) {
+  transition-delay: 0.3s;
+}
+.js .reveal-group.in .reveal-item:nth-child(7) {
+  transition-delay: 0.36s;
+}
+.js .reveal-group.in .reveal-item:nth-child(8) {
+  transition-delay: 0.42s;
+}
+.js .reveal-group.in .reveal-item:nth-child(9) {
+  transition-delay: 0.48s;
+}
+.js .reveal-group.in .reveal-item:nth-child(10) {
+  transition-delay: 0.52s;
+}
+.js .reveal-group.in .reveal-item:nth-child(n + 11) {
+  transition-delay: 0.56s;
+}
 
 .js .hero-rise {
   opacity: 0;
