@@ -18,7 +18,7 @@ import { Approach } from '@components/Approach/Approach'
 import { Contact } from '@components/Contact/Contact'
 import { Footer } from '@components/Footer/Footer'
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://alexander-priadchenko.dev'
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://portfolio.eternalvision.cc'
 const localized = (locale: string) => (locale === 'en' ? siteUrl : `${siteUrl}/${locale}`)
 
 const Home = () => {
@@ -41,7 +41,14 @@ const Home = () => {
             url,
             siteName: config.name,
             locale: LOCALE_NAMES[locale] ?? 'en_US',
-            images: [{ url: `${siteUrl}${config.seo.ogImage}`, width: 1200, height: 630, alt: t('seo.title') }],
+            images: [
+              {
+                url: `${siteUrl}${config.seo.ogImage}`,
+                width: 1200,
+                height: 630,
+                alt: t('seo.title'),
+              },
+            ],
           },
           twitter: { cardType: 'summary_large_image' },
           languageAlternates: [
