@@ -17,7 +17,7 @@ const jsonLd = {
       email: `mailto:${cfg.email}`,
       telephone: cfg.phone,
       url: siteUrl,
-      image: `${siteUrl}/alexander-photo.jpg`,
+      image: `${siteUrl}/alexander-photo.jpeg`,
       address: { '@type': 'PostalAddress', addressLocality: 'Prague', addressCountry: 'CZ' },
       sameAs: [cfg.socials.github, cfg.socials.linkedin, cfg.socials.telegram, cfg.socials.spotify],
       knowsAbout: [

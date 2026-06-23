@@ -45,24 +45,33 @@ export const Hero = () => {
             </div>
 
             <h1 className="display mt-7 text-[clamp(2.5rem,6.4vw,5.1rem)]">
-              {lines.map((line, i) => (
-                <span key={i} className="hero-line block overflow-hidden pb-[0.22em] -mb-[0.16em]">
+              {lines.map((line, i) => {
+                const isLast = i === lines.length - 1
+
+                return (
                   <span
-                    className="block text-gradient"
-                    style={{ '--d': `${0.12 + i * 0.09}s` } as React.CSSProperties}
+                    key={i}
+                    className={`hero-line block overflow-hidden ${
+                      isLast ? 'pb-[0.38em] -mb-[0.08em]' : 'pb-[0.22em] -mb-[0.22em]'
+                    }`}
                   >
-                    {line}
-                    {i === lines.length - 1 ? (
-                      <>
-                        {' '}
-                        <span className="font-editorial accent-glow text-accent">
-                          {t('hero.headlineAccent')}
-                        </span>
-                      </>
-                    ) : null}
+                    <span
+                      className="block text-gradient"
+                      style={{ '--d': `${0.12 + i * 0.09}s` } as React.CSSProperties}
+                    >
+                      {line}
+                      {isLast ? (
+                        <>
+                          {' '}
+                          <span className="font-editorial accent-glow inline-block pb-[0.08em] text-accent">
+                            {t('hero.headlineAccent')}
+                          </span>
+                        </>
+                      ) : null}
+                    </span>
                   </span>
-                </span>
-              ))}
+                )
+              })}
             </h1>
 
             <p

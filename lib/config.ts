@@ -10,6 +10,7 @@ export interface SiteConfig {
     linkedin: string
     spotify: string
     telegram: string
+    instagram: string
   }
   resendTo: string
   resendFrom: string
@@ -31,9 +32,10 @@ const fallback: SiteConfig = {
     linkedin: 'https://www.linkedin.com/in/priadchenko',
     spotify: 'https://open.spotify.com/user/31csja3bnd7oq3igyhi5xauxdceu',
     telegram: 'https://t.me/soulfureenees',
+    instagram: 'https://www.instagram.com/numinonce/',
   },
   resendTo: 'al.priadchenko@gmail.com',
-  resendFrom: 'Portfolio <onboarding@resend.dev>',
+  resendFrom: 'Alexander Priadchenko <noreply@portfolio.eternalvision.cc>',
   seo: {
     ogImage: '/api/og',
     twitterHandle: '',

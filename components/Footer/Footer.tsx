@@ -2,7 +2,7 @@ import { ArrowUp } from 'lucide-react'
 import { useTranslation } from 'next-i18next/pages'
 import { getConfig } from '@lib/config'
 import { SECTION_IDS } from '@constants/site'
-import { GithubMark, LinkedinMark, TelegramMark, Monogram } from '@ui/Icons/Icons'
+import { GithubMark, LinkedinMark, TelegramMark, Monogram, InstagramMark } from '@ui/Icons/Icons'
 import { SpotifyWidget } from '@components/SpotifyWidget/SpotifyWidget'
 
 const SocialLink = ({
@@ -53,6 +53,9 @@ export const Footer = () => {
                 </SocialLink>
                 <SocialLink href={config.socials.telegram} label="Telegram">
                   <TelegramMark className="h-4 w-4" />
+                </SocialLink>
+                <SocialLink href={config.socials.instagram} label="Instagram">
+                  <InstagramMark className="h-4 w-4" />
                 </SocialLink>
               </div>
             </div>

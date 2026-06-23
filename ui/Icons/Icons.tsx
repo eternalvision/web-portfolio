@@ -28,15 +28,34 @@ export const TelegramMark = (props: SVGProps<SVGSVGElement>) => (
 )
 TelegramMark.displayName = 'TelegramMark'
 
+export const InstagramMark = (props: SVGProps<SVGSVGElement>) => (
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" {...props}>
+    <path d="M7.75 2h8.5A5.76 5.76 0 0 1 22 7.75v8.5A5.76 5.76 0 0 1 16.25 22h-8.5A5.76 5.76 0 0 1 2 16.25v-8.5A5.76 5.76 0 0 1 7.75 2Zm0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4h-8.5Zm8.75 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z" />
+  </svg>
+)
+
+InstagramMark.displayName = 'InstagramMark'
+
 export const Monogram = (props: SVGProps<SVGSVGElement>) => (
   <svg viewBox="0 0 32 32" fill="none" aria-hidden="true" {...props}>
-    <rect x="0.75" y="0.75" width="30.5" height="30.5" rx="9" stroke="currentColor" strokeOpacity="0.22" />
+    <rect
+      x="0.75"
+      y="0.75"
+      width="30.5"
+      height="30.5"
+      rx="9"
+      stroke="currentColor"
+      strokeOpacity="0.22"
+    />
     <text
       x="16"
       y="17.4"
       textAnchor="middle"
       dominantBaseline="central"
-      style={{ font: 'italic 400 17px var(--font-instrument-serif, Georgia, serif)', fill: 'currentColor' }}
+      style={{
+        font: 'italic 400 17px var(--font-instrument-serif, Georgia, serif)',
+        fill: 'currentColor',
+      }}
     >
       AP
     </text>

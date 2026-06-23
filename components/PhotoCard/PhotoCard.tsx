@@ -45,36 +45,40 @@ export const PhotoCard = () => {
         className="[transform-style:preserve-3d]"
       >
         <div className="shimmer-ring glass overflow-hidden rounded-[26px] p-2.5">
-          <div className="relative overflow-hidden rounded-[18px]">
-            <div className="relative aspect-[4/5] w-full">
+          <div className="relative overflow-hidden rounded-[13px]">
+            <div className="relative w-full">
               <Image
-                src="/alexander-photo.jpg"
-                alt={`${config.name} — ${config.role}`}
-                fill
+                src="/alexander-photo.jpeg"
+                alt={`${config.name} - ${config.role}`}
+                width={1536}
+                height={2048}
                 priority
                 sizes="(max-width: 768px) 90vw, 420px"
-                className="portrait-cold object-cover"
+                className="block h-auto w-full"
               />
-              <div className="portrait-veil rounded-[18px]" />
+              <div className="portrait-veil rounded-[13px]" />
               <Corner className="left-3 top-3 rotate-0" />
               <Corner className="right-3 top-3 rotate-90" />
               <Corner className="bottom-3 right-3 rotate-180" />
               <Corner className="bottom-3 left-3 -rotate-90" />
-              <div className="absolute inset-x-0 bottom-0 p-5">
+              <div className="absolute inset-x-0 bottom-0 h-[42%] overflow-hidden rounded-b-[18px]">
+                <div className="photo-caption-blur absolute inset-0" />
+              </div>
+              <div className="absolute inset-x-0 bottom-0 z-10 p-5">
                 <div className="flex items-end justify-between gap-3">
                   <div>
-                    <div className="label text-ink-3">
+                    <div className="label text-photo-muted">
                       {'// '}
                       {t('hero.operator')}
                     </div>
-                    <div className="mt-1 text-lg font-medium tracking-tight text-ink">
+                    <div className="mt-1 text-lg font-medium tracking-tight text-photo-copy">
                       {config.name}
                     </div>
-                    <div className="mono mt-0.5 text-[0.7rem] text-ink-3">{config.geo}</div>
+                    <div className="mono mt-0.5 text-[0.7rem] text-photo-muted">{config.geo}</div>
                   </div>
-                  <div className="flex items-center gap-1.5 rounded-full border border-line bg-bg/40 px-2.5 py-1 backdrop-blur">
+                  <div className="flex items-center gap-1.5 rounded-full border border-photo-border bg-photo-badge/80 px-2.5 py-1 backdrop-blur-xl">
                     <span className="live-dot" />
-                    <span className="mono text-[0.62rem] uppercase tracking-wider text-ink-2">
+                    <span className="mono text-[0.62rem] uppercase tracking-wider text-photo-muted">
                       {t('hero.available')}
                     </span>
                   </div>
@@ -84,13 +88,6 @@ export const PhotoCard = () => {
           </div>
         </div>
       </motion.div>
-
-      <div className="glass-2 absolute -right-4 -top-4 z-10 hidden -rotate-3 px-4 py-2.5 sm:block">
-        <div className="mono text-[0.62rem] uppercase tracking-wider text-ink-3">
-          {t('hero.focusLabel')}
-        </div>
-        <div className="text-sm font-medium text-ink">{t('hero.focusValue')}</div>
-      </div>
     </div>
   )
 }
