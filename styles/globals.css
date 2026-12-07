@@ -5,7 +5,7 @@
 @property --color-accent {
   syntax: '<color>';
   inherits: true;
-  initial-value: #ff9097;
+  initial-value: #ff9672;
 }
 
 html {
@@ -36,7 +36,7 @@ html {
   --color-line: color-mix(in oklab, var(--color-ink) 8%, var(--color-transparent));
   --color-line-2: color-mix(in oklab, var(--color-ink) 16%, var(--color-transparent));
 
-  --color-accent: #ff9097;
+  --color-accent: #ff9672;
   --color-accent-2: #9f9f9f;
   --color-iris: #696969;
   --color-mint: #818181;
@@ -445,10 +445,6 @@ body {
   border: 1px solid color-mix(in oklab, var(--color-mint) 58%, var(--color-transparent));
   border-radius: 50%;
   animation: ping 2.4s cubic-bezier(0, 0, 0.2, 1) infinite;
-}
-
-.portrait-cold {
-  filter: grayscale(0.35) contrast(1.05) brightness(0.9);
 }
 
 .portrait-veil {

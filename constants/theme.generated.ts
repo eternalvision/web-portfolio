@@ -17,7 +17,7 @@ export const themeColors = {
   inkGradientMid: '#d3d3d3',
   inkGradientDim: '#868686',
   mask: '#000000',
-  accent: '#ff9097',
+  accent: '#ff9672',
   accent2: '#9f9f9f',
   iris: '#696969',
   mint: '#818181',
