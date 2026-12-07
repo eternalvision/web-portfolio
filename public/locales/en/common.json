@@ -10,15 +10,15 @@
     "menu": "Menu"
   },
   "hero": {
-    "badge": "Open to senior roles",
-    "eyebrow": "Senior Frontend / Platform Engineer",
+    "badge": "Open to freelance projects",
+    "eyebrow": "Full-Stack & DevOps Engineer",
     "headline": [
       "Frontend architecture for",
       "products that need",
       "to stay"
     ],
     "headlineAccent": "reliable.",
-    "subhead": "Hands-on technical lead and senior frontend / platform engineer with 7+ years of experience in React, TypeScript, fintech and crypto. I work across frontend architecture, design systems, CI/CD, monitoring and production delivery.",
+    "subhead": "Full-stack and DevOps engineer for fintech, crypto, travel and SaaS products. Strongest in React and TypeScript; I own features from UI architecture to Node.js APIs, Docker, CI/CD and production. Author of ECMact, an open-source UI library on native Web Components.",
     "ctaContact": "Contact me",
     "ctaExperience": "View experience",
     "ctaResume": "Download résumé",
@@ -26,12 +26,12 @@
     "operator": "operator",
     "available": "Available",
     "focusLabel": "Focus",
-    "focusValue": "Frontend · Platform",
+    "focusValue": "Frontend · Platform · DevOps",
     "metaTags": [
       "React",
       "TypeScript",
-      "Fintech",
-      "Crypto",
+      "Svelte",
+      "Node.js",
       "Production ownership"
     ]
   },
@@ -39,23 +39,23 @@
     "eyebrow": "What I do",
     "title": "Frontend work with",
     "titleAccent": "real ownership",
-    "description": "I work across interface, architecture and production delivery - from React migrations and shared UI systems to CI/CD, monitoring and release workflows.",
+    "description": "I work across interface, architecture and production delivery - from shared UI platforms and monorepos to APIs, CI/CD, Kubernetes and release workflows.",
     "items": [
       {
         "title": "Frontend platform engineering",
-        "body": "React migrations, pnpm and Turborepo monorepos, shared UI packages, state management and design systems built for long-term maintenance."
+        "body": "Monorepos on pnpm and Turborepo, shared UI packages, design systems and migrations of live products, built to stay maintainable for years."
       },
       {
-        "title": "Fintech and crypto products",
-        "body": "Exchange, wallet, payment, affiliate and operations interfaces where clarity, consistency and reliability directly affect users and money."
+        "title": "Fintech, crypto and travel products",
+        "body": "Exchange, wallet, payment, booking and accounting interfaces where clarity and reliability directly affect users and money."
       },
       {
         "title": "Production ownership",
-        "body": "CI/CD, Docker, Traefik, Nginx, monitoring and release workflows. I treat delivery and infrastructure as part of the product, not as someone else's problem."
+        "body": "CI/CD, Docker, Kubernetes, Traefik, Nginx, monitoring and release workflows. Delivery and infrastructure are part of the product, not someone else's problem."
       },
       {
         "title": "Technical leadership",
-        "body": "Hands-on architecture, code review, task breakdown and mentoring, with a focus on improving quality without slowing the team down."
+        "body": "Hands-on architecture, code review, task breakdown and mentoring, with a focus on quality that does not slow the team down."
       }
     ]
   },
@@ -63,78 +63,92 @@
     "eyebrow": "Experience",
     "title": "What I've",
     "titleAccent": "built",
-    "description": "More than seven years across fintech, crypto, SaaS and engineering education, often in roles where I owned the frontend and the systems around it.",
+    "description": "Fintech, crypto, travel, SaaS and engineering education - usually in roles where I owned the frontend and the systems around it.",
     "highlights": "Highlights",
     "fullHistory": "Full history",
     "flagship": "Flagship",
     "earlier": "{{count}} earlier roles",
     "roles": [
       {
-        "title": "Frontend Team Lead / Senior Frontend Engineer",
+        "title": "Full-Stack & DevOps Engineer",
         "summary": [
-          "Led a three-person team while staying hands-on with architecture, code review, task breakdown and infrastructure decisions.",
-          "Designed a React 19 and Vite 8 pnpm monorepo with a mobile-first SPA, back-office admin and a shared @taf/ui library published through a private GitLab npm registry."
+          "Full-stack and DevOps work across ASIANA's travel-tech portfolio: the new SvelteKit and Svelte 5 booking platform letim.cz on Express 5, Prisma, PostgreSQL and Redis, next to legacy Angular and NgRx apps.",
+          "Letuška CMS for four travel sites, an MPIS admin and API for Amadeus instant search, the release pipeline on GitLab CI, Docker and Kubernetes, and Webflow sites with Zapier automations."
         ]
       },
       {
-        "title": "Technical Lead / Senior Frontend Platform Engineer",
+        "title": "Mobile Engineer",
         "summary": [
-          "Worked as the sole frontend engineer on a live crypto and fintech product covering exchange, wallet, payments, affiliate and operations interfaces. Owned architecture, API contracts, state, build and deployment.",
-          "Migrated the live exchange from React 15 to React 19 and restructured it into a pnpm and Turborepo platform with shared UI and app-kit packages."
+          "An offline judging app under NDA: judges score on tablets without internet and results sync later. Expo, React Native, React 19, strict TypeScript and local SQLite."
         ]
       },
       {
-        "title": "Platform & Release Infrastructure Engineer",
+        "title": "Full-Stack Engineer · Freelance",
         "summary": [
-          "Managed Docker and Traefik multi-host deployments, release scripts, cache tooling, wallet-daemon infrastructure and frontend hosting across exchange, landing, wallet and WordPress products using SSH, Tailscale and Teleport."
+          "Built VýpisFlow from scratch: statements of 20 Czech and international banks become POHODA XML, MultiCash and ABO/GPC imports entirely in the browser, and PDFs are never uploaded.",
+          "Balance reconciliation, a Vitest matrix of 165 bank, currency and export combinations, Stripe plans and shared teams on Cloudflare Pages and D1. Now in maintenance and support."
+        ]
+      },
+      {
+        "title": "Frontend Team Lead / Senior Frontend Engineer · Freelance",
+        "summary": [
+          "Led a three-person frontend team hands-on: architecture, code review, task breakdown and technical decisions, while building product features myself.",
+          "A React 19, Vite and pnpm/Turborepo monorepo with a mobile-first customer SPA, a back-office app and the shared @taf/ui library in a private GitLab npm registry."
+        ]
+      },
+      {
+        "title": "Frontend Engineer · Freelance",
+        "summary": [
+          "A Next.js 16 and React 19 site in four languages for a Prague engineering company: an accessible project gallery, light and dark themes, a validated contact form with Resend, structured SEO and Google Consent Mode."
+        ]
+      },
+      {
+        "title": "Frontend Platform Engineer",
+        "summary": [
+          "Rebuilt the whole frontend of Simplecoin, the oldest Czech crypto exchange, alone: a legacy React 17 and Parcel monolith became a React 19, Vite and pnpm/Turborepo platform of 6 production apps.",
+          "Every app is a thin shell over two packages written from scratch: @simplecoin/ui (80k+ lines of strict TypeScript, 190+ pages, 45 Redux slices) and @simplecoin/app-kit. KYC with Onfido and Sumsub, Trezor, real-time charts, 10 languages, 200+ Vitest files."
+        ]
+      },
+      {
+        "title": "Platform & Release / DevOps Engineer",
+        "summary": [
+          "Took over the delivery of every Simplecoin web surface: Docker and Traefik multi-host deployment, per-app GitLab CI/CD, private npm publishing and release orchestration across 8 packages. Wallet-daemon infrastructure with operator access over SSH, Tailscale and Teleport."
         ]
       },
       {
         "title": "Android Application Engineer",
         "summary": [
-          "Built a Kotlin and Jetpack Compose application with Android Keystore and ECDSA signing, biometric approval flows, Room and DataStore persistence, OkHttp networking and WorkManager-based background processing."
+          "Built from scratch a Kotlin and Jetpack Compose app that signs crypto-transaction requests with ECDSA (secp256r1) keys in the Android Keystore, with Room, DataStore, OkHttp and WorkManager approval flows. Signed APKs from GitLab CI, in-app updates, and R8 cut the size by 64%."
         ]
       },
       {
         "title": "Infrastructure Team Lead / Acting CTO",
         "summary": [
-          "Led infrastructure work for a fintech payment platform, including Linux, PostgreSQL, Nginx, systemd, Keycloak, Camunda IAM, SIEM, Wazuh, backup and disaster recovery processes and production governance."
+          "Owned the infrastructure of a fintech payment platform: Linux, PostgreSQL, Nginx, systemd, backup and DR runbooks, and the Angular operator console with its deployment. Identity with Keycloak and Camunda, including DFNS keys, and security monitoring with Wazuh and SIEM."
         ]
       },
       {
         "title": "Frontend Engineering Educator & Mentor",
         "summary": [
-          "Mentored more than 18 cohorts in JavaScript, React, HTML, CSS, frontend architecture, debugging and practical software delivery."
+          "Mentored 18+ cohorts through JavaScript, React, HTML, CSS and SCSS, frontend architecture, debugging and delivery-oriented thinking."
         ]
       },
       {
-        "title": "Frontend Engineer / Next.js Developer",
+        "title": "Frontend Engineer / Next.js Developer · Freelance",
         "summary": [
-          "Delivered a production Next.js corporate website with reusable sections, SEO metadata, responsive layouts and final launch preparation."
-        ]
-      },
-      {
-        "title": "Webflow Developer / Layout Designer",
-        "summary": [
-          "Built responsive marketing pages and content sections in Webflow and delivered fast client-facing updates."
-        ]
-      },
-      {
-        "title": "Full-Stack Web Developer",
-        "summary": [
-          "Built a full-cycle cleaning services platform with role-based interfaces for customers, workers and administrators, real-time order management, multilingual support and payments."
+          "A marketing and enquiry site for an accounting firm in Czech, English, Russian and Ukrainian: an enquiry flow per package, Formik and Yup with server checks, Resend, reviews from Google Sheets, GTM lead events and GitHub Actions deploys to Vercel."
         ]
       },
       {
         "title": "Backend Engineering Educator & Course Author",
         "summary": [
-          "Created and taught a practical Node.js course covering Express, PostgreSQL, MongoDB, authentication, sockets, email workflows and cloud deployment."
+          "Created and taught a practical Node.js course built around one full application: streams, event-driven architecture, Express, PostgreSQL, MongoDB, authentication, sockets, email workflows and cloud deployment."
         ]
       },
       {
         "title": "Full-Stack Web Developer",
         "summary": [
-          "Built a workforce and payroll platform using React, Node.js, Express and MongoDB with JWT authentication, admin and user roles, multilingual support and external API integrations."
+          "Built and maintained a workforce and payroll platform on React, Node.js, Express and MongoDB: JWT authentication, admin and user roles, a multilingual UI, external API integrations and payroll calculation."
         ]
       }
     ]
@@ -143,40 +157,40 @@
     "eyebrow": "Selected work",
     "title": "Three projects with",
     "titleAccent": "real responsibility",
-    "description": "Examples of work where frontend, infrastructure and security were connected and needed one clear owner.",
+    "description": "A platform rebuild, a product built from scratch and an open-source library - each with one clear owner.",
     "whatItTook": "What was involved",
     "items": [
       {
         "kicker": "Legacy to platform",
-        "title": "Migrating a live crypto exchange from React 15 to React 19",
-        "lede": "A live exchange rebuilt without taking the product offline.",
-        "body": "As the sole frontend engineer on a live crypto and fintech product, I migrated the exchange from React 15 to React 19 and restructured it into a pnpm and Turborepo platform with shared UI and app-kit packages. The work covered exchange, wallet, payments, affiliate and operations interfaces, including API contracts, state management, build and deployment.",
+        "title": "Rebuilding a live crypto exchange into a platform of six apps",
+        "lede": "One engineer, a legacy monolith and a product that kept running.",
+        "body": "As the only frontend engineer of Simplecoin, the oldest Czech crypto exchange, I turned a legacy React 17 and Parcel monolith into a React 19, Vite and pnpm/Turborepo platform. Exchange, wallet, SEO landing, maintenance page, design book and a package-versions dashboard are thin shells over two packages I designed and wrote from scratch.",
         "did": [
-          "Incremental React 15 to React 19 migration without taking the system offline",
-          "pnpm and Turborepo restructuring with shared UI and app-kit packages",
-          "Ownership of architecture, API contracts, state management, build and deployment"
+          "@simplecoin/ui: 80k+ lines of strict TypeScript, ~1,700 modules, 190+ pages and 45 Redux slices",
+          "@simplecoin/app-kit: a new app is a config file, not a codebase",
+          "KYC, Trezor, real-time charts, 10 languages, 200+ Vitest files and versioned releases"
         ]
       },
       {
-        "kicker": "Beyond the browser",
-        "title": "Owning the release layer as well as the frontend",
-        "lede": "Frontend work does not stop when the bundle is built.",
-        "body": "Alongside product development, I managed the release layer: Docker and Traefik multi-host deployments, release scripts, cache tooling, wallet-daemon infrastructure and frontend hosting across exchange, landing, wallet and WordPress products. I also led infrastructure strategy in a separate fintech project, covering Linux, PostgreSQL, Nginx, Keycloak, Camunda IAM, SIEM, Wazuh and disaster recovery processes.",
+        "kicker": "B2B from scratch",
+        "title": "VýpisFlow: bank statements to accounting imports, in the browser",
+        "lede": "Financial documents that never leave the user's machine.",
+        "body": "A B2B tool I built from scratch for an accounting firm. It reads statements of 20 Czech and international banks and payment services - PDF, CAMT.053, MT940, ABO/GPC and CSV - checks every balance and produces POHODA XML, MultiCash and ABO/GPC files. Parsing and validation run in the browser, so PDFs are never uploaded.",
         "did": [
-          "Docker and Traefik multi-host deployments and release automation",
-          "Frontend hosting and cache tooling across four production products",
-          "Secure operations through SSH, Tailscale and Teleport"
+          "Per-bank parsers, balance reconciliation and a Vitest matrix of 165 bank, currency and export combinations",
+          "A validation summary and a full trace of extraction and generation in every ZIP",
+          "Stripe plans, shared teams, Clerk, Cloudflare Pages and D1, and 89 releases through GitLab CI"
         ]
       },
       {
-        "kicker": "Secure mobile signing",
-        "title": "A native approval app for transaction signing",
-        "lede": "A small interface backed by a strict security model.",
-        "body": "Built a Kotlin and Jetpack Compose application for secure transaction signing. Keys are generated and stored in the Android Keystore, signatures use ECDSA, approvals are protected by biometrics, data is stored with Room and DataStore, networking runs through OkHttp and background approval flows are handled with WorkManager.",
+        "kicker": "Open source",
+        "title": "ECMact: a reactive UI library on native Web Components",
+        "lede": "Embeddable widgets in plain TypeScript, with no dependencies and no compiler.",
+        "body": "ECMact builds pages from function calls that return real DOM elements, and signals keep those elements up to date. There is no virtual DOM, no template language and no build step the library depends on. Widgets get isolated styles, typed attributes and one script tag.",
         "did": [
-          "Hardware-backed key storage in the Android Keystore with ECDSA signing",
-          "Biometric approval flows with Room and DataStore persistence",
-          "WorkManager-based approval processing over an OkHttp network layer"
+          "Signals, typed props and Shadow DOM with zero runtime dependencies",
+          "create-ecmact scaffolder and documentation in English and Russian with live examples",
+          "Powers em-spotify-widget, my live Spotify widgets for sites and GitHub READMEs"
         ]
       }
     ]
@@ -194,7 +208,6 @@
       "Build & Monorepo",
       "UI & Design Systems",
       "Forms & Validation",
-      "Web3 / Crypto",
       "Backend / API",
       "Databases",
       "Infrastructure / DevOps",
@@ -278,18 +291,18 @@
   },
   "stats": {
     "labels": [
-      "Years in production",
-      "React migration, live",
+      "Production apps on one platform",
+      "Lines of shared TypeScript",
       "Cohorts mentored",
-      "Frontend ownership"
+      "Bank, currency and export combinations"
     ]
   },
   "contact": {
     "eyebrow": "Contact",
     "title": "Let's talk about the",
     "titleAccent": "product",
-    "description": "Open to senior frontend, platform and technical lead roles. Tell me what you are building, what is not working and where you need ownership.",
-    "availability": "Available for senior frontend, platform and technical lead roles",
+    "description": "I work full-time at ASIANA and take on freelance projects. Tell me what you are building, what is not working and where you need ownership.",
+    "availability": "Open to freelance projects",
     "directIntro": "Prefer email? Contact me directly and I will reply personally.",
     "channels": {
       "email": "Email",
@@ -350,7 +363,7 @@
     }
   },
   "footer": {
-    "tagline": "Building frontend platforms, fintech products and production systems that stay reliable as they grow.",
+    "tagline": "Building frontend platforms, fintech and travel products, and the systems that ship them.",
     "navigate": "Navigate",
     "direct": "Direct",
     "resume": "Résumé (PDF)",
@@ -358,7 +371,7 @@
     "rights": "Built with Next.js."
   },
   "seo": {
-    "title": "Alexander Priadchenko - Senior Frontend Platform Engineer",
-    "description": "Senior frontend and platform engineer working with React, TypeScript, fintech, crypto, monorepos, CI/CD and production systems."
+    "title": "Alexander Priadchenko - Full-Stack & DevOps Engineer",
+    "description": "Full-stack and DevOps engineer working with React, TypeScript, Svelte, Node.js, monorepos, CI/CD and production systems for fintech, crypto and travel."
   }
 }

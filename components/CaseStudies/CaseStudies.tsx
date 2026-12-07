@@ -1,10 +1,10 @@
-import { GitBranch, ServerCog, ShieldCheck, type LucideIcon } from 'lucide-react'
+import { Boxes, FileSpreadsheet, GitBranch, type LucideIcon } from 'lucide-react'
 import { useTranslation } from 'next-i18next/pages'
 import { CASE_STUDIES } from '@constants/site'
 import { SectionHeading } from '@ui/SectionHeading/SectionHeading'
 import { Reveal } from '@ui/Reveal/Reveal'
 
-const icons: Record<string, LucideIcon> = { GitBranch, ServerCog, ShieldCheck }
+const icons: Record<string, LucideIcon> = { Boxes, FileSpreadsheet, GitBranch }
 
 interface CaseCopy {
   kicker: string

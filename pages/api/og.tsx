@@ -38,7 +38,7 @@ const handler = () =>
           textTransform: 'uppercase',
         }}
       >
-        <span style={{ display: 'flex' }}>Senior Frontend · Platform</span>
+        <span style={{ display: 'flex' }}>Full-Stack · DevOps</span>
         <span style={{ display: 'flex' }}>Prague, CZ</span>
       </div>
       <div style={{ display: 'flex', flexDirection: 'column' }}>
@@ -69,7 +69,7 @@ const handler = () =>
         </div>
       </div>
       <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
-        {['React', 'TypeScript', 'Fintech', 'Crypto', 'Production ownership'].map((tag) => (
+        {['React', 'TypeScript', 'Svelte', 'Node.js', 'Production ownership'].map((tag) => (
           <div
             key={tag}
             style={{

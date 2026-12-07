@@ -23,6 +23,8 @@ const jsonLd = {
       knowsAbout: [
         'React',
         'TypeScript',
+        'Svelte',
+        'Node.js',
         'Frontend Architecture',
         'Fintech',
         'Crypto',

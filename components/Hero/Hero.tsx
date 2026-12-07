@@ -1,5 +1,6 @@
 import { ArrowRight, Download } from 'lucide-react'
 import { useTranslation } from 'next-i18next/pages'
+import { resumeHref } from '@constants/site'
 import { getConfig } from '@lib/config'
 import { Magnetic } from '@ui/Magnetic/Magnetic'
 import { PhotoCard } from '@components/PhotoCard/PhotoCard'
@@ -12,7 +13,7 @@ const Meta = ({ label, value }: { label: string; value: string }) => (
 )
 
 export const Hero = () => {
-  const { t } = useTranslation('common')
+  const { t, i18n } = useTranslation('common')
   const config = getConfig()
   const lines = t('hero.headline', { returnObjects: true }) as string[]
   const metaTags = t('hero.metaTags', { returnObjects: true }) as string[]
@@ -105,7 +106,7 @@ export const Hero = () => {
                 {t('hero.ctaExperience')}
               </a>
               <a
-                href="/resume.pdf"
+                href={resumeHref(i18n.language)}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="link-underline inline-flex items-center gap-1.5 px-1 py-3 text-sm text-ink-2 transition-colors hover:text-ink"

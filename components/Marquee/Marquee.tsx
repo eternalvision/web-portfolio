@@ -3,7 +3,7 @@ const tokens = [
   'TypeScript',
   'Turborepo / pnpm',
   'Design systems',
-  'wagmi · viem',
+  'Svelte · SvelteKit',
   'Docker · Traefik',
   'CI/CD',
   'Keycloak · SIEM',

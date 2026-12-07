@@ -15,6 +15,10 @@ export const LOCALE_LABELS: Record<Locale, string> = {
   uk: 'UA',
 }
 
+// The Russian résumé is served on the Russian site; every other locale gets the English one.
+export const resumeHref = (locale: string | undefined): string =>
+  locale === 'ru' ? '/resume-ru.pdf' : '/resume.pdf'
+
 export const SECTION_IDS = [
   'work',
   'experience',
@@ -37,12 +41,44 @@ export interface RoleMeta {
 
 export const ROLES: RoleMeta[] = [
   {
+    company: 'ASIANA',
+    location: 'Prague / Hybrid',
+    start: 'Aug 2026',
+    end: 'Present',
+    tier: 'featured',
+    stack: ['SvelteKit', 'Svelte 5', 'Express 5', 'PostgreSQL', 'Kubernetes', 'GitLab CI'],
+  },
+  {
+    company: 'NDA project',
+    location: 'Remote',
+    start: 'Nov 2026',
+    end: 'Present',
+    tier: 'featured',
+    stack: ['Expo', 'React Native', 'React 19', 'TypeScript', 'SQLite', 'Offline-first'],
+  },
+  {
+    company: 'VýpisFlow',
+    location: 'Prague / Remote',
+    start: 'Jul 2026',
+    end: 'Dec 2026',
+    tier: 'featured',
+    stack: ['Next.js', 'TypeScript', 'Redux Toolkit', 'Stripe', 'Cloudflare D1', 'Vitest'],
+  },
+  {
     company: 'TAF projects',
     location: 'Dubai / Remote',
     start: 'Mar 2026',
-    end: 'Present',
+    end: 'Jul 2026',
     tier: 'featured',
-    stack: ['React 19', 'Vite 8', 'pnpm', 'Monorepo', 'Team lead', 'Private npm'],
+    stack: ['React 19', 'Vite', 'pnpm', 'Turborepo', 'Team lead', 'Private npm'],
+  },
+  {
+    company: 'INSTARUM',
+    location: 'Prague',
+    start: 'May 2026',
+    end: 'Jun 2026',
+    tier: 'standard',
+    stack: ['Next.js 16', 'React 19', 'i18n', 'SEO', 'Resend'],
   },
   {
     company: 'Simplecoin',
@@ -50,7 +86,7 @@ export const ROLES: RoleMeta[] = [
     start: 'Nov 2024',
     end: 'May 2026',
     tier: 'flagship',
-    stack: ['React 19', 'TypeScript', 'Turborepo', 'Web3', 'Trading UX', 'Architecture'],
+    stack: ['React 19', 'TypeScript', 'Vite', 'Turborepo', 'Redux Toolkit', 'Architecture'],
   },
   {
     company: 'Simplecoin',
@@ -58,7 +94,7 @@ export const ROLES: RoleMeta[] = [
     start: 'Jun 2025',
     end: 'May 2026',
     tier: 'featured',
-    stack: ['Docker', 'Traefik', 'Nginx', 'Release eng', 'Tailscale', 'Teleport'],
+    stack: ['Docker', 'Traefik', 'GitLab CI', 'Release eng', 'Tailscale', 'Teleport'],
   },
   {
     company: 'Simplecoin',
@@ -66,7 +102,7 @@ export const ROLES: RoleMeta[] = [
     start: 'Sep 2025',
     end: 'Jan 2026',
     tier: 'featured',
-    stack: ['Kotlin', 'Jetpack Compose', 'Keystore', 'ECDSA', 'Biometrics', 'WorkManager'],
+    stack: ['Kotlin', 'Jetpack Compose', 'Keystore', 'ECDSA', 'Room', 'WorkManager'],
   },
   {
     company: 'Odin Pay',
@@ -90,23 +126,7 @@ export const ROLES: RoleMeta[] = [
     start: 'Aug 2025',
     end: 'Aug 2025',
     tier: 'standard',
-    stack: ['Next.js', 'SEO', 'Responsive'],
-  },
-  {
-    company: 'Create | Business club',
-    location: 'Ukraine',
-    start: 'Nov 2024',
-    end: 'Jan 2025',
-    tier: 'standard',
-    stack: ['Webflow', 'Marketing', 'Layout'],
-  },
-  {
-    company: 'LV účetnictví s.r.o.',
-    location: 'Prague',
-    start: 'Mar 2024',
-    end: 'Aug 2024',
-    tier: 'standard',
-    stack: ['React', 'Node', 'Real-time', 'i18n', 'Payments'],
+    stack: ['Next.js', 'React 19', 'Formik', 'Resend', 'Vercel'],
   },
   {
     company: 'STEP IT Academy',
@@ -128,15 +148,15 @@ export const ROLES: RoleMeta[] = [
 
 export const VALUE_PROPS = [
   { icon: 'Layers', tags: ['Monorepo', 'Design systems', 'State', 'Migrations'] },
-  { icon: 'Wallet', tags: ['Exchange', 'Wallet', 'Payments', 'Trading flows'] },
-  { icon: 'ServerCog', tags: ['CI/CD', 'Docker', 'Traefik', 'Monitoring'] },
+  { icon: 'Wallet', tags: ['Exchange', 'Wallet', 'Booking', 'Accounting'] },
+  { icon: 'ServerCog', tags: ['CI/CD', 'Docker', 'Kubernetes', 'Monitoring'] },
   { icon: 'Users', tags: ['Architecture', 'Code review', 'Mentoring', 'Delivery'] },
 ] as const
 
 export const CASE_STUDIES = [
-  { icon: 'GitBranch', stack: ['React 19', 'TypeScript', 'Turborepo', 'pnpm', 'Web3', 'Design system'] },
-  { icon: 'ServerCog', stack: ['Docker', 'Traefik', 'Nginx', 'Tailscale', 'Teleport', 'Keycloak'] },
-  { icon: 'ShieldCheck', stack: ['Kotlin', 'Jetpack Compose', 'Keystore', 'ECDSA', 'WorkManager', 'Biometrics'] },
+  { icon: 'GitBranch', stack: ['React 19', 'TypeScript', 'Vite', 'Turborepo', 'pnpm', 'Redux Toolkit'] },
+  { icon: 'FileSpreadsheet', stack: ['Next.js', 'TypeScript', 'Vitest', 'Stripe', 'Clerk', 'Cloudflare D1'] },
+  { icon: 'Boxes', stack: ['TypeScript', 'Web Components', 'Signals', 'Shadow DOM', 'Vite', 'npm'] },
 ] as const
 
 export const PRINCIPLES_CODES = ['P-01', 'P-02', 'P-03', 'P-04', 'P-05'] as const
@@ -147,21 +167,20 @@ export interface SkillCluster {
 }
 
 export const SKILL_CLUSTERS: SkillCluster[] = [
-  { code: 'SYS·01', items: ['React 19', 'TypeScript', 'JavaScript', 'Next.js', 'Vite', 'React Compiler', 'Preact', 'Vue'] },
-  { code: 'SYS·02', items: ['Redux Toolkit', 'Zustand', 'TanStack Query', 'SWR', 'Redux Saga'] },
+  { code: 'SYS·01', items: ['React 19', 'TypeScript', 'JavaScript', 'Next.js', 'Svelte 5', 'SvelteKit', 'Angular', 'Web Components', 'Vite', 'React Compiler', 'Preact', 'Vue'] },
+  { code: 'SYS·02', items: ['Redux Toolkit', 'NgRx', 'Zustand', 'TanStack Query', 'SWR', 'Redux Saga'] },
   { code: 'SYS·03', items: ['Turborepo', 'pnpm Workspaces', 'Webpack', 'Babel', 'Vite', 'Monorepo architecture', 'Private npm'] },
   { code: 'SYS·04', items: ['shadcn/ui', 'Tailwind CSS', 'Mantine', 'Radix UI', 'Material UI', 'Framer Motion', 'SASS / SCSS', 'CSS Modules', 'Styled Components', 'Emotion'] },
   { code: 'SYS·05', items: ['React Hook Form', 'Zod', 'Formik', 'Yup'] },
-  { code: 'SYS·06', items: ['wagmi', 'viem', 'SIWE', 'RainbowKit', 'Ethereum', 'Polygon', 'Solidity', 'Foundry'] },
-  { code: 'SYS·07', items: ['Node.js', 'Express.js', 'NestJS', 'Fastify', 'Hono', 'REST API', 'OpenAPI', 'WebSocket', 'Socket.io'] },
-  { code: 'SYS·08', items: ['PostgreSQL', 'MongoDB', 'Redis', 'SurrealDB', 'Firebase', 'BullMQ'] },
-  { code: 'SYS·09', items: ['Docker', 'Traefik', 'Nginx', 'Linux', 'CI/CD', 'GitHub Actions', 'GitLab CI', 'AWS', 'AWS EC2', 'Coolify', 'Proxmox', 'Teleport', 'Warpgate'] },
-  { code: 'SYS·10', items: ['Keycloak', 'SIEM', 'Wazuh', 'OpenTelemetry', 'Sentry', 'SigNoz', 'Graylog', 'OAuth 2.0', 'JWT', 'TOTP'] },
-  { code: 'SYS·11', items: ['Vitest', 'Testing Library', 'Cypress', 'Storybook', 'Postman'] },
-  { code: 'SYS·12', items: ['Stripe', 'Billing', 'RBAC', 'Onboarding', 'Dunning'] },
-  { code: 'SYS·13', items: ['Kotlin', 'Jetpack Compose', 'Android Keystore', 'ECDSA', 'Room', 'WorkManager'] },
-  { code: 'SYS·14', items: ['i18n', 'react-i18next', 'next-i18next', 'Google Tag Manager'] },
-  { code: 'SYS·15', items: ['Figma', 'Photoshop', 'Spline', 'Webflow'] },
+  { code: 'SYS·06', items: ['Node.js', 'Express.js', 'NestJS', 'Fastify', 'Hono', 'Prisma', 'REST API', 'OpenAPI', 'WebSocket', 'Socket.io'] },
+  { code: 'SYS·07', items: ['PostgreSQL', 'MongoDB', 'Redis', 'SurrealDB', 'Firebase', 'BullMQ', 'Cloudflare D1'] },
+  { code: 'SYS·08', items: ['Docker', 'Kubernetes', 'Traefik', 'Nginx', 'Linux', 'CI/CD', 'GitHub Actions', 'GitLab CI', 'AWS', 'AWS EC2', 'Cloudflare Pages', 'Coolify', 'Proxmox', 'Teleport', 'Warpgate'] },
+  { code: 'SYS·09', items: ['Keycloak', 'Camunda', 'SIEM', 'Wazuh', 'OpenTelemetry', 'Sentry', 'SigNoz', 'Graylog', 'OAuth 2.0', 'JWT', 'TOTP'] },
+  { code: 'SYS·10', items: ['Vitest', 'Testing Library', 'Cypress', 'Storybook', 'Postman'] },
+  { code: 'SYS·11', items: ['Stripe', 'GPWebPay', 'Clerk', 'Billing', 'RBAC', 'Onboarding', 'Dunning'] },
+  { code: 'SYS·12', items: ['Kotlin', 'Jetpack Compose', 'Android Keystore', 'ECDSA', 'Room', 'WorkManager', 'Expo', 'React Native'] },
+  { code: 'SYS·13', items: ['i18n', 'react-i18next', 'next-i18next', 'Google Tag Manager'] },
+  { code: 'SYS·14', items: ['Figma', 'Photoshop', 'Spline', 'Webflow'] },
 ]
 
 export const EDUCATION = [
@@ -179,4 +198,4 @@ export const LANGUAGE_NAMES = ['Russian', 'Ukrainian', 'English', 'Czech'] as co
 
 export const LANGUAGE_FRACTIONS = [1, 1, 0.72, 0.42] as const
 
-export const STAT_VALUES = ['7+', '15 → 19', '18+', '100%'] as const
+export const STAT_VALUES = ['6', '80k+', '18+', '165'] as const

@@ -60,7 +60,7 @@ const Home = () => {
             {
               name: 'keywords',
               content:
-                'Alexander Priadchenko, Frontend Platform Engineer, Technical Lead, React, TypeScript, Fintech, Crypto, Web3, Monorepo, Turborepo, DevOps, Next.js, Prague',
+                'Alexander Priadchenko, Full-Stack Engineer, DevOps, Frontend Platform, React, TypeScript, Svelte, Node.js, Fintech, Crypto, Travel, Monorepo, Turborepo, Next.js, ECMact, Prague',
             },
             { name: 'twitter:image', content: `${siteUrl}${config.seo.ogImage}` },
             { name: 'twitter:image:alt', content: t('seo.title') },
