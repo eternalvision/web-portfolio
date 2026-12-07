@@ -12,6 +12,7 @@ declare module 'react' {
       // The live Spotify widget from spotify-widget.eternalvision.cc/widget.js.
       'spotify-widget': React.DetailedHTMLProps<React.HTMLAttributes<HTMLElement>, HTMLElement> & {
         layout?: 'vertical' | 'horizontal' | 'square'
+        theme?: 'dark' | 'light'
         'cover-colors'?: 'true' | 'false'
         'cover-blur'?: 'true' | 'false'
         'cover-bleed'?: 'true' | 'false'
