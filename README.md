@@ -1,11 +1,11 @@
 # Alexander Priadchenko — Personal Engineering Brand
 
-A premium, dark, liquid-glass personal site for **Alexander Priadchenko**, a hands-on
-technical lead and senior frontend / platform engineer. Built as an engineering identity
+A premium, dark, liquid-glass personal site for **Alexander Priadchenko**, a full-stack
+and DevOps engineer. Built as an engineering identity
 page — not a generic CV — inspired by the spatial discipline of Resend and Vercel, with a
 cold techno / fintech atmosphere.
 
-All content is sourced from the résumé (`/public/resume.pdf`). Nothing is invented.
+All content is sourced from the résumé (`/public/resume.pdf`) and the GitHub profile README. Nothing is invented.
 
 ---
 

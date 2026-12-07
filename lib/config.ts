@@ -22,7 +22,7 @@ export interface SiteConfig {
 
 const fallback: SiteConfig = {
   name: 'Alexander Priadchenko',
-  role: 'Senior Frontend / Platform Engineer',
+  role: 'Full-Stack & DevOps Engineer',
   email: 'al.priadchenko@gmail.com',
   phone: '+420607443987',
   location: 'Prague, Czechia',
@@ -31,8 +31,8 @@ const fallback: SiteConfig = {
     github: 'https://github.com/eternalvision',
     linkedin: 'https://www.linkedin.com/in/priadchenko',
     spotify: 'https://open.spotify.com/user/31csja3bnd7oq3igyhi5xauxdceu',
-    telegram: 'https://t.me/soulfureenees',
-    instagram: 'https://www.instagram.com/numinonce/',
+    telegram: 'https://t.me/lxrmpr',
+    instagram: 'https://www.instagram.com/lxrmpr/',
   },
   resendTo: 'al.priadchenko@gmail.com',
   resendFrom: 'Alexander Priadchenko <noreply@portfolio.eternalvision.cc>',

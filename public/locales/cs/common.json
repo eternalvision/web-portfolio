@@ -10,15 +10,15 @@
     "menu": "Menu"
   },
   "hero": {
-    "badge": "Otevřený seniorním rolím",
-    "eyebrow": "Senior Frontend / Platform Engineer",
+    "badge": "Otevřený freelance projektům",
+    "eyebrow": "Full-Stack & DevOps Engineer",
     "headline": [
       "Frontendová architektura pro",
       "produkty, které musí",
       "zůstat"
     ],
     "headlineAccent": "spolehlivé.",
-    "subhead": "Hands-on technický lídr a senior frontend / platform engineer s více než 7 lety zkušeností v Reactu, TypeScriptu, fintechu a kryptu. Pracuji napříč frontendovou architekturou, design systémy, CI/CD, monitoringem a produkčním provozem.",
+    "subhead": "Full-stack a DevOps inženýr pro fintech, krypto, cestovní a SaaS produkty. Nejsilnější v Reactu a TypeScriptu; za funkce odpovídám od architektury UI po Node.js API, Docker, CI/CD a produkci. Autor ECMact, open-source UI knihovny nad nativními Web Components.",
     "ctaContact": "Kontaktujte mě",
     "ctaExperience": "Zobrazit zkušenosti",
     "ctaResume": "Stáhnout životopis",
@@ -26,36 +26,36 @@
     "operator": "operator",
     "available": "K dispozici",
     "focusLabel": "Zaměření",
-    "focusValue": "Frontend · Platforma",
+    "focusValue": "Frontend · Platforma · DevOps",
     "metaTags": [
       "React",
       "TypeScript",
-      "Fintech",
-      "Krypto",
-      "Produkční odpovědnost"
+      "Svelte",
+      "Node.js",
+      "Odpovědnost za produkci"
     ]
   },
   "work": {
     "eyebrow": "Čemu se věnuji",
     "title": "Frontend s",
     "titleAccent": "reálnou odpovědností",
-    "description": "Pracuji na pomezí uživatelského rozhraní, architektury a produkčního provozu - od migrací Reactu a sdílených UI systémů po CI/CD, monitoring a release workflow.",
+    "description": "Pracuji napříč rozhraním, architekturou a dodávkou do produkce - od sdílených UI platforem a monorepozitářů po API, CI/CD, Kubernetes a release procesy.",
     "items": [
       {
-        "title": "Frontend platform engineering",
-        "body": "Migrace Reactu, monorepa postavená na pnpm a Turborepu, sdílené UI balíčky, state management a design systémy navržené pro dlouhodobou údržbu."
+        "title": "Frontendová platforma",
+        "body": "Monorepozitáře na pnpm a Turborepo, sdílené UI balíčky, design systémy a migrace živých produktů, postavené tak, aby se daly udržovat roky."
       },
       {
-        "title": "Fintech a krypto produkty",
-        "body": "Rozhraní pro burzu, peněženku, platby, affiliate a interní operace, kde srozumitelnost, konzistence a spolehlivost přímo ovlivňují uživatele i peníze."
+        "title": "Fintech, krypto a cestování",
+        "body": "Rozhraní směnáren, peněženek, plateb, rezervací a účetnictví, kde přehlednost a spolehlivost přímo ovlivňují uživatele a peníze."
       },
       {
-        "title": "Produkční odpovědnost",
-        "body": "CI/CD, Docker, Traefik, Nginx, monitoring a release workflow. Nasazení a infrastrukturu beru jako součást produktu, ne jako problém někoho jiného."
+        "title": "Odpovědnost za produkci",
+        "body": "CI/CD, Docker, Kubernetes, Traefik, Nginx, monitoring a release procesy. Dodávka a infrastruktura jsou součástí produktu, ne problémem někoho jiného."
       },
       {
         "title": "Technické vedení",
-        "body": "Hands-on architektura, code review, rozdělení práce a mentoring se zaměřením na vyšší kvalitu bez zbytečného zpomalování týmu."
+        "body": "Architektura v praxi, code review, rozpad úkolů a mentoring, s důrazem na kvalitu, která tým nezpomaluje."
       }
     ]
   },
@@ -63,78 +63,92 @@
     "eyebrow": "Zkušenosti",
     "title": "Na čem jsem",
     "titleAccent": "pracoval",
-    "description": "Více než sedm let zkušeností ve fintechu, kryptu, SaaS a technickém vzdělávání, často v rolích, kde jsem měl odpovědnost za frontend i systémy kolem něj.",
+    "description": "Fintech, krypto, cestování, SaaS a výuka programování - obvykle v rolích, kde jsem měl na starosti frontend i systémy kolem něj.",
     "highlights": "Hlavní zkušenosti",
     "fullHistory": "Celá historie",
     "flagship": "Hlavní role",
     "earlier": "{{count}} dřívějších rolí",
     "roles": [
       {
-        "title": "Frontend Team Lead / Senior Frontend Engineer",
+        "title": "Full-Stack & DevOps Engineer",
         "summary": [
-          "Vedl jsem tříčlenný tým a zároveň zůstal aktivní v architektuře, code review, rozdělení úkolů a rozhodování o infrastruktuře.",
-          "Navrhl jsem pnpm monorepo postavené na Reactu 19 a Vite 8 s mobile-first SPA, back-office administrací a sdílenou knihovnou @taf/ui publikovanou do privátního GitLab npm registru."
+          "Full-stack a DevOps práce napříč travel-tech portfoliem ASIANA: nová rezervační platforma letim.cz na SvelteKit a Svelte 5 s Express 5, Prisma, PostgreSQL a Redis, vedle starších aplikací na Angularu a NgRx.",
+          "Letuška CMS pro čtyři cestovní weby, MPIS administrace a API pro okamžité vyhledávání Amadeus, release pipeline na GitLab CI, Dockeru a Kubernetes a weby ve Webflow s automatizacemi v Zapieru."
         ]
       },
       {
-        "title": "Technical Lead / Senior Frontend Platform Engineer",
+        "title": "Mobile Engineer",
         "summary": [
-          "Působil jsem jako jediný frontend engineer na živém krypto a fintech produktu zahrnujícím burzu, peněženku, platby, affiliate a interní operace. Měl jsem odpovědnost za architekturu, API kontrakty, stav aplikace, build a deployment.",
-          "Migroval jsem živou burzu z Reactu 15 na React 19 a přestavěl ji na platformu založenou na pnpm a Turborepu se sdílenými UI a app-kit balíčky."
+          "Offline aplikace pro rozhodčí (projekt pod NDA): rozhodčí hodnotí na tabletech bez internetu a výsledky se synchronizují později. Expo, React Native, React 19, striktní TypeScript a lokální SQLite."
         ]
       },
       {
-        "title": "Platform & Release Infrastructure Engineer",
+        "title": "Full-Stack Engineer · Freelance",
         "summary": [
-          "Spravoval jsem Docker a Traefik multi-host deploymenty, release skripty, cache nástroje, infrastrukturu wallet daemona a frontend hosting pro burzu, landing page, peněženku a WordPress přes SSH, Tailscale a Teleport."
+          "VýpisFlow jsem postavil od nuly: výpisy 20 českých a zahraničních bank se mění na importy POHODA XML, MultiCash a ABO/GPC přímo v prohlížeči a PDF se nikam nenahrávají.",
+          "Kontrola zůstatků, Vitest matice 165 kombinací banky, měny a exportu, tarify přes Stripe a sdílené týmy na Cloudflare Pages a D1. Nyní údržba a podpora."
+        ]
+      },
+      {
+        "title": "Frontend Team Lead / Senior Frontend Engineer · Freelance",
+        "summary": [
+          "Vedl jsem tříčlenný frontendový tým a sám psal kód: architektura, code review, rozpad úkolů a technická rozhodnutí.",
+          "Monorepozitář na React 19, Vite a pnpm/Turborepo s mobile-first zákaznickou SPA, back-office aplikací a sdílenou knihovnou @taf/ui v privátním GitLab npm registru."
+        ]
+      },
+      {
+        "title": "Frontend Engineer · Freelance",
+        "summary": [
+          "Web na Next.js 16 a React 19 ve čtyřech jazycích pro pražskou inženýrskou firmu: přístupná galerie projektů, světlé a tmavé téma, validovaný kontaktní formulář s Resend, strukturované SEO a Google Consent Mode."
+        ]
+      },
+      {
+        "title": "Frontend Platform Engineer",
+        "summary": [
+          "Sám jsem přestavěl celý frontend Simplecoinu, nejstarší české kryptoměnové směnárny: ze starého monolitu na React 17 a Parcel vznikla platforma na React 19, Vite a pnpm/Turborepo se 6 produkčními aplikacemi.",
+          "Každá aplikace je tenký obal nad dvěma balíčky psanými od nuly: @simplecoin/ui (80k+ řádků striktního TypeScriptu, 190+ stránek, 45 Redux slices) a @simplecoin/app-kit. KYC přes Onfido a Sumsub, Trezor, grafy v reálném čase, 10 jazyků, 200+ Vitest souborů."
+        ]
+      },
+      {
+        "title": "Platform & Release / DevOps Engineer",
+        "summary": [
+          "Převzal jsem dodávku všech webových částí Simplecoinu: multi-host nasazení na Dockeru a Traefiku, GitLab CI/CD pro každou aplikaci, publikace do privátního npm a orchestrace releasů napříč 8 balíčky. Infrastruktura wallet-daemonů s přístupem operátorů přes SSH, Tailscale a Teleport."
         ]
       },
       {
         "title": "Android Application Engineer",
         "summary": [
-          "Vyvinul jsem aplikaci v Kotlinu a Jetpack Compose s Android Keystore a ECDSA podpisy, biometrickým schvalováním, persistencí přes Room a DataStore, síťovou vrstvou OkHttp a background workflow přes WorkManager."
+          "Od nuly jsem postavil aplikaci v Kotlinu a Jetpack Compose, která podepisuje požadavky na kryptotransakce klíči ECDSA (secp256r1) v Android Keystore, se schvalováním přes Room, DataStore, OkHttp a WorkManager. Podepsané APK z GitLab CI, aktualizace v aplikaci a R8 zmenšil velikost o 64 %."
         ]
       },
       {
         "title": "Infrastructure Team Lead / Acting CTO",
         "summary": [
-          "Vedl jsem infrastrukturu fintech platební platformy včetně Linuxu, PostgreSQL, Nginx, systemd, Keycloak, Camunda IAM, SIEM, Wazuh, zálohování, disaster recovery a pravidel pro produkční provoz."
+          "Vlastnil jsem infrastrukturu fintech platební platformy: Linux, PostgreSQL, Nginx, systemd, runbooky záloh a DR a Angular konzoli operátorů včetně nasazení. Správa identit přes Keycloak a Camunda včetně klíčů DFNS a bezpečnostní monitoring s Wazuh a SIEM."
         ]
       },
       {
-        "title": "Frontend Engineering Educator & Mentor",
+        "title": "Lektor a mentor frontendu",
         "summary": [
-          "Vedl jsem více než 18 skupin studentů v JavaScriptu, Reactu, HTML, CSS, frontendové architektuře, debugování a praktickém vývoji."
+          "Učil jsem 18+ skupin: JavaScript, React, HTML, CSS a SCSS, architektura frontendu, ladění a myšlení zaměřené na dodávku."
         ]
       },
       {
-        "title": "Frontend Engineer / Next.js Developer",
+        "title": "Frontend Engineer / Next.js Developer · Freelance",
         "summary": [
-          "Dodal jsem produkční firemní web v Next.js se znovupoužitelnými sekcemi, SEO metadaty, responzivním layoutem a finální přípravou před spuštěním."
+          "Marketingový a poptávkový web účetní firmy v češtině, angličtině, ruštině a ukrajinštině: poptávka pro každý balíček, Formik a Yup se serverovou kontrolou, Resend, recenze z Google Sheets, GTM události a nasazení na Vercel přes GitHub Actions."
         ]
       },
       {
-        "title": "Webflow Developer / Layout Designer",
+        "title": "Lektor backendu a autor kurzu",
         "summary": [
-          "Vytvářel jsem responzivní marketingové stránky a obsahové sekce ve Webflow a rychle dodával klientské úpravy."
-        ]
-      },
-      {
-        "title": "Full-Stack Web Developer",
-        "summary": [
-          "Vyvinul jsem platformu pro úklidové služby s rozhraními podle rolí pro zákazníky, pracovníky a administrátory, správou objednávek v reálném čase, vícejazyčnou podporou a platbami."
-        ]
-      },
-      {
-        "title": "Backend Engineering Educator & Course Author",
-        "summary": [
-          "Vytvořil a vyučoval jsem praktický kurz Node.js zaměřený na Express, PostgreSQL, MongoDB, autentizaci, sockety, emailové workflow a cloud deployment."
+          "Vytvořil a vyučoval jsem praktický kurz Node.js postavený kolem jedné celé aplikace: streamy, event-driven architektura, Express, PostgreSQL, MongoDB, autentizace, sockety, e-mailové procesy a nasazení do cloudu."
         ]
       },
       {
         "title": "Full-Stack Web Developer",
         "summary": [
-          "Vyvinul jsem platformu pro správu pracovníků a mezd v Reactu, Node.js, Expressu a MongoDB s JWT autentizací, uživatelskými rolemi, vícejazyčným rozhraním a integracemi externích API."
+          "Postavil a udržoval jsem platformu pro řízení pracovníků a mezd na React, Node.js, Express a MongoDB: JWT autentizace, role administrátora a uživatele, vícejazyčné UI, integrace externích API a výpočet mezd."
         ]
       }
     ]
@@ -143,40 +157,40 @@
     "eyebrow": "Vybrané projekty",
     "title": "Tři projekty s",
     "titleAccent": "reálnou odpovědností",
-    "description": "Příklady práce, kde byly frontend, infrastruktura a bezpečnost úzce propojené a bylo potřeba mít jednoho jasného vlastníka celé oblasti.",
+    "description": "Přestavba platformy, produkt od nuly a open-source knihovna - každý s jedním jasným vlastníkem.",
     "whatItTook": "Co bylo potřeba",
     "items": [
       {
-        "kicker": "Legacy na platformu",
-        "title": "Migrace živé krypto burzy z Reactu 15 na React 19",
-        "lede": "Přestavba živé burzy bez odstavení produktu.",
-        "body": "Jako jediný frontend engineer na živém krypto a fintech produktu jsem migroval burzu z Reactu 15 na React 19 a následně ji přestavěl na platformu založenou na pnpm a Turborepu se sdílenými UI a app-kit balíčky. Práce zahrnovala burzu, peněženku, platby, affiliate a interní operace včetně API kontraktů, state managementu, buildu a deploymentu.",
+        "kicker": "Od monolitu k platformě",
+        "title": "Přestavba živé kryptoměnové směnárny na platformu šesti aplikací",
+        "lede": "Jeden inženýr, starý monolit a produkt, který běžel dál.",
+        "body": "Jako jediný frontendový inženýr Simplecoinu, nejstarší české kryptoměnové směnárny, jsem starý monolit na React 17 a Parcel proměnil v platformu na React 19, Vite a pnpm/Turborepo. Směnárna, peněženka, SEO landing, stránka údržby, design book a přehled verzí balíčků jsou tenké obaly nad dvěma balíčky, které jsem navrhl a napsal od nuly.",
         "did": [
-          "Postupná migrace z Reactu 15 na React 19 bez odstavení systému",
-          "Přestavba na pnpm a Turborepo se sdílenými UI a app-kit balíčky",
-          "Odpovědnost za architekturu, API kontrakty, state management, build a deployment"
+          "@simplecoin/ui: 80k+ řádků striktního TypeScriptu, ~1 700 modulů, 190+ stránek a 45 Redux slices",
+          "@simplecoin/app-kit: nová aplikace je konfigurační soubor, ne kódová základna",
+          "KYC, Trezor, grafy v reálném čase, 10 jazyků, 200+ Vitest souborů a verzované releasy"
         ]
       },
       {
-        "kicker": "Za hranicí prohlížeče",
-        "title": "Odpovědnost za release vrstvu i frontend",
-        "lede": "Frontendová práce nekončí ve chvíli, kdy vznikne bundle.",
-        "body": "Vedle produktového vývoje jsem spravoval také release vrstvu: Docker a Traefik multi-host deploymenty, release skripty, cache nástroje, infrastrukturu wallet daemona a frontend hosting pro burzu, landing page, peněženku a WordPress. V dalším fintech projektu jsem vedl infrastrukturu zahrnující Linux, PostgreSQL, Nginx, Keycloak, Camunda IAM, SIEM, Wazuh a disaster recovery.",
+        "kicker": "B2B od nuly",
+        "title": "VýpisFlow: bankovní výpisy na účetní importy přímo v prohlížeči",
+        "lede": "Finanční dokumenty, které neopustí počítač uživatele.",
+        "body": "B2B nástroj, který jsem od nuly postavil pro účetní firmu. Čte výpisy 20 českých a zahraničních bank a platebních služeb - PDF, CAMT.053, MT940, ABO/GPC a CSV - kontroluje každý zůstatek a vytváří soubory POHODA XML, MultiCash a ABO/GPC. Parsování i validace běží v prohlížeči, takže se PDF nikam nenahrávají.",
         "did": [
-          "Docker a Traefik multi-host deploymenty a automatizace releasů",
-          "Frontend hosting a cache nástroje pro čtyři produkční produkty",
-          "Bezpečný provoz přes SSH, Tailscale a Teleport"
+          "Parsery pro jednotlivé banky, kontrola zůstatků a Vitest matice 165 kombinací banky, měny a exportu",
+          "Souhrn validace a úplný záznam extrakce a generování v každém ZIPu",
+          "Tarify přes Stripe, sdílené týmy, Clerk, Cloudflare Pages a D1 a 89 releasů přes GitLab CI"
         ]
       },
       {
-        "kicker": "Bezpečné mobilní podepisování",
-        "title": "Nativní schvalovací aplikace pro podepisování transakcí",
-        "lede": "Malé rozhraní postavené nad přísným bezpečnostním modelem.",
-        "body": "Vyvinul jsem aplikaci v Kotlinu a Jetpack Compose pro bezpečné podepisování transakcí. Klíče se generují a ukládají v Android Keystore, podpisy používají ECDSA, schvalování je chráněné biometrií, data se ukládají přes Room a DataStore, síťová komunikace běží přes OkHttp a background workflow zajišťuje WorkManager.",
+        "kicker": "Open source",
+        "title": "ECMact: reaktivní UI knihovna nad nativními Web Components",
+        "lede": "Vkládatelné widgety v čistém TypeScriptu, bez závislostí a bez kompilátoru.",
+        "body": "ECMact skládá stránky z volání funkcí, která vracejí skutečné DOM elementy, a signály tyto elementy udržují aktuální. Nemá virtuální DOM, šablonovací jazyk ani build krok, na kterém by knihovna závisela. Widgety dostávají izolované styly, typované atributy a jeden script tag.",
         "did": [
-          "Hardwarově chráněné uložení klíčů v Android Keystore a ECDSA podpisy",
-          "Biometrické schvalování s persistencí přes Room a DataStore",
-          "Background schvalovací workflow přes WorkManager a síťovou vrstvu OkHttp"
+          "Signály, typované props a Shadow DOM bez runtime závislostí",
+          "Generátor create-ecmact a dokumentace v angličtině a ruštině s živými příklady",
+          "Pohání em-spotify-widget, moje živé Spotify widgety pro weby a GitHub README"
         ]
       }
     ]
@@ -194,7 +208,6 @@
       "Build & Monorepo",
       "UI & Design Systems",
       "Formuláře & Validace",
-      "Web3 / Krypto",
       "Backend / API",
       "Databáze",
       "Infrastruktura / DevOps",
@@ -278,18 +291,18 @@
   },
   "stats": {
     "labels": [
-      "Let v produkci",
-      "Migrace Reactu, za provozu",
-      "Mentorovaných skupin",
-      "Odpovědnost za frontend"
+      "Produkčních aplikací na jedné platformě",
+      "Řádků sdíleného TypeScriptu",
+      "Odučených skupin",
+      "Kombinací banky, měny a exportu"
     ]
   },
   "contact": {
     "eyebrow": "Kontakt",
     "title": "Pojďme probrat",
     "titleAccent": "váš produkt",
-    "description": "Jsem otevřený seniorním frontendovým, platformním a technical lead rolím. Napište mi, co stavíte, co dnes nefunguje a kde potřebujete převzít odpovědnost.",
-    "availability": "K dispozici pro seniorní frontendové, platformní a technical lead role",
+    "description": "Na plný úvazek pracuji v ASIANA a beru freelance projekty. Napište mi, co stavíte, co nefunguje a kde potřebujete někoho, kdo věc převezme.",
+    "availability": "Otevřený freelance projektům",
     "directIntro": "Preferujete email? Napište mi přímo a odpovím osobně.",
     "channels": {
       "email": "Email",
@@ -350,7 +363,7 @@
     }
   },
   "footer": {
-    "tagline": "Stavím frontendové platformy, fintech produkty a produkční systémy, které zůstávají spolehlivé i při růstu.",
+    "tagline": "Stavím frontendové platformy, fintech a cestovní produkty a systémy, které je dostávají do produkce.",
     "navigate": "Navigace",
     "direct": "Kontakt",
     "resume": "Životopis (PDF)",
@@ -358,7 +371,7 @@
     "rights": "Vytvořeno v Next.js."
   },
   "seo": {
-    "title": "Alexander Priadchenko - Senior Frontend Platform Engineer",
-    "description": "Senior frontend a platform engineer se zaměřením na React, TypeScript, fintech, krypto, monorepa, CI/CD a produkční systémy."
+    "title": "Alexander Priadchenko - Full-Stack & DevOps Engineer",
+    "description": "Full-stack a DevOps inženýr: React, TypeScript, Svelte, Node.js, monorepozitáře, CI/CD a produkční systémy pro fintech, krypto a cestování."
   }
 }

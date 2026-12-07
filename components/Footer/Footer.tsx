@@ -1,7 +1,7 @@
 import { ArrowUp } from 'lucide-react'
 import { useTranslation } from 'next-i18next/pages'
 import { getConfig } from '@lib/config'
-import { SECTION_IDS } from '@constants/site'
+import { SECTION_IDS, resumeHref } from '@constants/site'
 import { GithubMark, LinkedinMark, TelegramMark, Monogram, InstagramMark } from '@ui/Icons/Icons'
 import { SpotifyWidget } from '@components/SpotifyWidget/SpotifyWidget'
 
@@ -26,7 +26,7 @@ const SocialLink = ({
 )
 
 export const Footer = () => {
-  const { t } = useTranslation('common')
+  const { t, i18n } = useTranslation('common')
   const config = getConfig()
   const year = new Date().getFullYear()
 
@@ -88,7 +88,7 @@ export const Footer = () => {
                   {config.phone}
                 </a>
                 <a
-                  href="/resume.pdf"
+                  href={resumeHref(i18n.language)}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-sm text-ink-2 transition-colors hover:text-ink"
