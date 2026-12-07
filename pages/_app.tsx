@@ -2,7 +2,13 @@ import { useEffect, type ComponentType } from 'react'
 import type { AppProps } from 'next/app'
 import { appWithTranslation, useTranslation } from 'next-i18next/pages'
 import { MotionConfig } from 'framer-motion'
-import { Geist, Geist_Mono, Instrument_Serif } from 'next/font/google'
+import {
+  Cormorant_Garamond,
+  Geist,
+  Geist_Mono,
+  Instrument_Serif,
+  Roboto_Flex,
+} from 'next/font/google'
 import nextI18NextConfig from '../next-i18next.config.js'
 import { Background } from '@components/Background/Background'
 import { NowPlayingAccent } from '@components/NowPlayingAccent/NowPlayingAccent'
@@ -26,6 +32,22 @@ const editorial = Instrument_Serif({
   display: 'swap',
 })
 
+// Headlines: a variable grotesk whose width axis carries the headline animation.
+const display = Roboto_Flex({
+  subsets: ['latin', 'latin-ext', 'cyrillic'],
+  axes: ['wdth'],
+  variable: '--font-roboto-flex',
+  display: 'swap',
+})
+// Instrument Serif has no Cyrillic; Cyrillic glyphs of the accent word fall back to this italic.
+const editorialCyrillic = Cormorant_Garamond({
+  subsets: ['cyrillic'],
+  weight: '500',
+  style: 'italic',
+  variable: '--font-cormorant',
+  display: 'swap',
+})
+
 const App = ({ Component, pageProps }: AppProps) => {
   const { i18n } = useTranslation('common')
   useEffect(() => {
@@ -33,7 +55,9 @@ const App = ({ Component, pageProps }: AppProps) => {
   }, [i18n.language])
 
   return (
-    <div className={`${sans.variable} ${mono.variable} ${editorial.variable}`}>
+    <div
+      className={`${sans.variable} ${mono.variable} ${editorial.variable} ${display.variable} ${editorialCyrillic.variable}`}
+    >
       <Background />
       <NowPlayingAccent />
       <div className="relative z-10">
