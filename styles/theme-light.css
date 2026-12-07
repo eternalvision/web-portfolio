@@ -1,0 +1,48 @@
+/* Light theme. Values are rgb() on purpose: scripts/generate-theme-colors.mjs reads only the
+   dark hex tokens of globals.css, which also feed the OG image and the favicon. */
+[data-theme='light'] {
+  color-scheme: light;
+
+  --color-bg: rgb(247 247 246);
+  --color-bg-1: rgb(242 242 241);
+  --color-bg-2: rgb(236 236 235);
+  --color-bg-3: rgb(228 228 227);
+  --color-bg-deep: rgb(255 255 255);
+
+  --color-ink: rgb(18 18 18);
+  --color-ink-2: rgb(72 72 72);
+  --color-ink-3: rgb(108 108 108);
+  --color-ink-4: rgb(150 150 150);
+  --color-ink-bright: rgb(0 0 0);
+
+  --color-ink-gradient-start: rgb(10 10 10);
+  --color-ink-gradient-mid: rgb(42 42 42);
+  --color-ink-gradient-dim: rgb(110 110 110);
+
+  /* Taken from the same photo as the dark accents, darker for contrast on white. */
+  --color-accent: rgb(52 83 211);
+  --color-accent-2: rgb(14 127 146);
+  --color-iris: rgb(176 122 32);
+  --color-mint: rgb(110 110 110);
+
+  --color-danger: rgb(186 52 58);
+  --color-danger-soft: rgb(160 60 60);
+  --color-danger-strong: rgb(150 30 36);
+
+  --color-scrollbar-track: rgb(247 247 246);
+  --color-scrollbar: rgb(212 212 212);
+  --color-scrollbar-hover: rgb(189 189 189);
+
+  --color-glass-start: rgb(255 255 255);
+  --color-glass-end: rgb(244 244 243);
+  --color-glass-highlight: rgb(255 255 255);
+  --color-glass-shadow: rgb(120 120 120);
+  --color-glass-2-start: rgb(255 255 255);
+  --color-glass-2-end: rgb(240 240 239);
+  --color-glass-2-highlight: rgb(255 255 255);
+
+  --color-card-hover: rgb(240 240 239);
+  --color-input: rgb(255 255 255);
+  --color-input-hover: rgb(248 248 247);
+  --color-noise-blend: rgb(255 255 255);
+}

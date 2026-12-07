@@ -6,6 +6,7 @@ import { getConfig } from '@lib/config'
 import { SECTION_IDS } from '@constants/site'
 import { Monogram } from '@ui/Icons/Icons'
 import { LocaleSwitch } from '@ui/LocaleSwitch/LocaleSwitch'
+import { ThemeToggle } from '@ui/ThemeToggle/ThemeToggle'
 import { cn } from '@utils/cn'
 
 export const Nav = () => {
@@ -91,9 +92,10 @@ export const Nav = () => {
 
             <div className="flex items-center gap-2">
               <LocaleSwitch className="hidden sm:flex" />
+              <ThemeToggle />
               <a
                 href="#contact"
-                className="group hidden items-center gap-1.5 rounded-xl border border-line-2 bg-ink/[0.04] px-3.5 py-2 text-sm font-medium text-ink transition-all hover:bg-ink/[0.08] lg:flex"
+                className="group hidden h-[38px] items-center gap-1.5 rounded-xl border border-line-2 bg-ink/[0.04] px-3.5 text-sm font-medium text-ink transition-all hover:bg-ink/[0.08] lg:flex"
               >
                 {t('nav.cta')}
                 <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -103,7 +105,7 @@ export const Nav = () => {
                 aria-label={t('nav.menu')}
                 aria-expanded={open}
                 onClick={() => setOpen((v) => !v)}
-                className="grid h-10 w-10 place-items-center rounded-xl border border-line bg-ink/[0.03] text-ink transition-colors hover:bg-ink/[0.07] lg:hidden"
+                className="grid h-[38px] w-[38px] place-items-center rounded-xl border border-line-2 bg-ink/[0.04] text-ink transition-colors hover:bg-ink/[0.08] lg:hidden"
               >
                 <AnimatePresence mode="wait" initial={false}>
                   {open ? (

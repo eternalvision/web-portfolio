@@ -12,11 +12,13 @@ interface NowPlaying {
 
 const IMAGE_TIMEOUT_MS = 8_000
 
-const readAccent = (url: string): Promise<string | null> =>
+type Tone = [number, number, number]
+
+const readAccent = (url: string): Promise<Tone | null> =>
   new Promise((resolve) => {
     const image = new Image()
     const timer = window.setTimeout(() => resolve(null), IMAGE_TIMEOUT_MS)
-    const finish = (value: string | null) => {
+    const finish = (value: Tone | null) => {
       window.clearTimeout(timer)
       resolve(value)
     }
@@ -33,7 +35,7 @@ const readAccent = (url: string): Promise<string | null> =>
         }
         context.drawImage(image, 0, 0, SAMPLE_SIZE, SAMPLE_SIZE)
         const accent = pickAccent(context.getImageData(0, 0, SAMPLE_SIZE, SAMPLE_SIZE).data)
-        finish(accent ? toCss(accent) : null)
+        finish(accent)
       } catch {
         // A tainted canvas throws on getImageData.
         finish(null)
@@ -54,13 +56,19 @@ export const NowPlayingAccent = () => {
     let request = 0
     let cancelled = false
 
-    const apply = (accent: string | null) => {
-      if (accent) {
-        root.style.setProperty('--color-accent', accent)
-      } else {
+    let tone: Tone | null = null
+
+    // The light theme needs a darker accent than the dark one to keep its contrast on white.
+    const apply = () => {
+      if (!tone) {
         root.style.removeProperty('--color-accent')
+        return
       }
+      const lightness = root.dataset.theme === 'light' ? 0.52 : tone[0]
+      root.style.setProperty('--color-accent', toCss([lightness, tone[1], tone[2]]))
     }
+    const themeObserver = new MutationObserver(apply)
+    themeObserver.observe(root, { attributes: true, attributeFilter: ['data-theme'] })
 
     const update = async () => {
       if (document.hidden) {
@@ -80,7 +88,8 @@ export const NowPlayingAccent = () => {
         if (cancelled || current !== request) {
           return
         }
-        apply(accent)
+        tone = accent
+        apply()
         if (accent || !track) {
           appliedTrack = trackId
         }
@@ -97,6 +106,7 @@ export const NowPlayingAccent = () => {
     document.addEventListener('visibilitychange', refresh)
     return () => {
       cancelled = true
+      themeObserver.disconnect()
       window.clearInterval(timer)
       document.removeEventListener('visibilitychange', refresh)
     }

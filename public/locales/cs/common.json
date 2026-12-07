@@ -7,7 +7,9 @@
     "approach": "Přístup",
     "contact": "Kontakt",
     "cta": "Ozvěte se",
-    "menu": "Menu"
+    "menu": "Menu",
+    "themeDark": "Přepnout na tmavý motiv",
+    "themeLight": "Přepnout na světlý motiv"
   },
   "hero": {
     "badge": "Otevřený freelance projektům",

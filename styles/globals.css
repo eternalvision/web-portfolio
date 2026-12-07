@@ -1,4 +1,5 @@
 @import 'tailwindcss';
+@import './theme-light.css';
 
 /* The accent can be replaced at runtime by the colour of the playing track (NowPlayingAccent);
    registering it lets the change fade instead of jumping. */

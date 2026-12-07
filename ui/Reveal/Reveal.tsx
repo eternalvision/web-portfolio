@@ -17,7 +17,7 @@ const useReveal = <T extends HTMLElement>(once = true) => {
           }
         }
       },
-      { rootMargin: '0px 0px -12% 0px', threshold: 0.12 }
+      { rootMargin: '0px 0px -12% 0px', threshold: 0.12 },
     )
     io.observe(el)
     return () => io.disconnect()
@@ -47,7 +47,13 @@ export const Reveal = ({ children, className, delay = 0, y = 20, once = true }: 
 }
 Reveal.displayName = 'Reveal'
 
-export const RevealGroup = ({ children, className }: { children: ReactNode; className?: string }) => {
+export const RevealGroup = ({
+  children,
+  className,
+}: {
+  children: ReactNode
+  className?: string
+}) => {
   const ref = useReveal<HTMLDivElement>(true)
   return (
     <div ref={ref} className={cn('reveal-group', className)}>
@@ -57,7 +63,11 @@ export const RevealGroup = ({ children, className }: { children: ReactNode; clas
 }
 RevealGroup.displayName = 'RevealGroup'
 
-export const RevealItem = ({ children, className }: { children: ReactNode; className?: string }) => (
-  <div className={cn('reveal-item', className)}>{children}</div>
-)
+export const RevealItem = ({
+  children,
+  className,
+}: {
+  children: ReactNode
+  className?: string
+}) => <div className={cn('reveal-item', className)}>{children}</div>
 RevealItem.displayName = 'RevealItem'

@@ -9,7 +9,7 @@ export const LocaleSwitch = ({ className }: { className?: string }) => {
   return (
     <div
       className={cn(
-        'flex items-center gap-0.5 rounded-lg border border-line bg-ink/[0.03] p-0.5',
+        'flex h-[38px] items-stretch gap-0.5 rounded-xl border border-line-2 bg-ink/[0.04] p-[3px]',
         className,
       )}
     >
@@ -21,7 +21,7 @@ export const LocaleSwitch = ({ className }: { className?: string }) => {
           scroll={false}
           aria-current={l === locale ? 'true' : undefined}
           className={cn(
-            'mono rounded-md px-1.5 py-1 text-[0.62rem] uppercase tracking-wider transition-colors',
+            'mono flex items-center rounded-lg px-2 text-[0.62rem] uppercase tracking-wider transition-colors',
             l === locale ? 'bg-ink/[0.08] text-ink' : 'text-ink-4 hover:text-ink-2',
           )}
         >
