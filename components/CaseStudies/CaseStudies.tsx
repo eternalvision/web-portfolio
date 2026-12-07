@@ -1,4 +1,6 @@
 import { Boxes, FileSpreadsheet, GitBranch, type LucideIcon } from 'lucide-react'
+import { useRef } from 'react'
+import { motion, useReducedMotion, useScroll, useTransform, type MotionValue } from 'framer-motion'
 import { useTranslation } from 'next-i18next/pages'
 import { CASE_STUDIES } from '@constants/site'
 import { SectionHeading } from '@ui/SectionHeading/SectionHeading'
@@ -74,11 +76,17 @@ const Panel = ({
             <div className="label mb-4">{whatItTook}</div>
             <ul className="space-y-3">
               {copy?.did.map((d, idx) => (
-                <li key={idx} className="flex items-start gap-3 text-[0.95rem] text-ink">
-                  <span className="mono mt-0.5 text-xs text-accent/80">
-                    {String(idx + 1).padStart(2, '0')}
-                  </span>
-                  <span className="text-ink-2">{d}</span>
+                <li key={idx}>
+                  <Reveal
+                    delay={0.12 + idx * 0.12}
+                    y={12}
+                    className="flex items-start gap-3 text-[0.95rem] text-ink"
+                  >
+                    <span className="mono mt-0.5 text-xs text-accent/80">
+                      {String(idx + 1).padStart(2, '0')}
+                    </span>
+                    <span className="text-ink-2">{d}</span>
+                  </Reveal>
                 </li>
               ))}
             </ul>
@@ -89,9 +97,39 @@ const Panel = ({
   )
 }
 
+// Each card sticks under the nav and the next one slides over it; the cards below shrink a little,
+// so the three studies read as a stack of pages.
+const StackedCard = ({
+  progress,
+  index,
+  total,
+  children,
+}: {
+  progress: MotionValue<number>
+  index: number
+  total: number
+  children: React.ReactNode
+}) => {
+  const reduce = useReducedMotion()
+  const start = index / total
+  const scale = useTransform(progress, [start, 1], [1, 1 - (total - 1 - index) * 0.04])
+  return (
+    <div className="sticky" style={{ top: `${6 + index * 1.25}rem` }}>
+      <motion.div
+        className="rounded-[24px] bg-bg"
+        style={reduce ? undefined : { scale, transformOrigin: 'top center' }}
+      >
+        {children}
+      </motion.div>
+    </div>
+  )
+}
+
 export const CaseStudies = () => {
   const { t } = useTranslation('common')
   const items = t('caseStudies.items', { returnObjects: true }) as CaseCopy[]
+  const stackRef = useRef<HTMLDivElement>(null)
+  const { scrollYProgress } = useScroll({ target: stackRef, offset: ['start start', 'end end'] })
 
   return (
     <section id="case-studies" className="section-pad scroll-mt-24">
@@ -103,10 +141,15 @@ export const CaseStudies = () => {
           titleAccent={t('caseStudies.titleAccent')}
           description={t('caseStudies.description')}
         />
-        <div className="mt-14 space-y-5">
-          {CASE_STUDIES.map((cs, i) => (
-            <Reveal key={cs.icon} delay={i * 0.05}>
-              {items[i] && (
+        <div ref={stackRef} className="mt-10 space-y-6">
+          {CASE_STUDIES.map((cs, i) =>
+            items[i] ? (
+              <StackedCard
+                key={cs.icon}
+                progress={scrollYProgress}
+                index={i}
+                total={CASE_STUDIES.length}
+              >
                 <Panel
                   stack={cs.stack}
                   icon={cs.icon}
@@ -114,9 +157,9 @@ export const CaseStudies = () => {
                   index={String(i + 1).padStart(2, '0')}
                   whatItTook={t('caseStudies.whatItTook')}
                 />
-              )}
-            </Reveal>
-          ))}
+              </StackedCard>
+            ) : null,
+          )}
         </div>
       </div>
     </section>

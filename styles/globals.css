@@ -572,12 +572,12 @@ body {
 }
 
 .section-pad {
-  padding-block: 7rem;
+  padding-block: 2.5rem;
 }
 
 @media (min-width: 768px) {
   .section-pad {
-    padding-block: 9rem;
+    padding-block: 3rem;
   }
 }
 
