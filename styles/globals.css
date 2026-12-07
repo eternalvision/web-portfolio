@@ -5,7 +5,7 @@
 @property --color-accent {
   syntax: '<color>';
   inherits: true;
-  initial-value: #ff9672;
+  initial-value: #82a1f6;
 }
 
 html {
@@ -36,9 +36,9 @@ html {
   --color-line: color-mix(in oklab, var(--color-ink) 8%, var(--color-transparent));
   --color-line-2: color-mix(in oklab, var(--color-ink) 16%, var(--color-transparent));
 
-  --color-accent: #ff9672;
-  --color-accent-2: #9f9f9f;
-  --color-iris: #696969;
+  --color-accent: #82a1f6;
+  --color-accent-2: #5ad0e7;
+  --color-iris: #f2c36a;
   --color-mint: #818181;
 
   --color-danger: #e59a9a;
