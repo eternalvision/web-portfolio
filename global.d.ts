@@ -13,7 +13,10 @@ declare module 'react' {
       'spotify-widget': React.DetailedHTMLProps<React.HTMLAttributes<HTMLElement>, HTMLElement> & {
         layout?: 'vertical' | 'horizontal' | 'square'
         'cover-colors'?: 'true' | 'false'
+        'cover-blur'?: 'true' | 'false'
+        'cover-bleed'?: 'true' | 'false'
         hide?: string
+        width?: string
       }
     }
   }
