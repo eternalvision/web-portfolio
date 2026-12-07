@@ -20,7 +20,7 @@ const handler = async (req: NextApiRequest, res: NextApiResponse) => {
   const result = await sendContactEmail(parsed.data)
   if (!result.ok) {
     if (result.reason === 'not_configured') {
-      return res.status(503).json({ ok: false, error: "Email service isn't configured yet. Set RESEND_API_KEY." })
+      return res.status(503).json({ ok: false, code: 'email_draft' })
     }
     return res.status(502).json({ ok: false, error: "The message couldn't be sent. Please email me directly." })
   }

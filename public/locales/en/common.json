@@ -325,18 +325,18 @@
     "messagePlaceholder": "What are you building and where could I help?",
     "send": "Send message",
     "sending": "Sending…",
-    "note": "Encrypted in transit · replies usually within 48 hours",
+    "note": "Use the form or email me directly.",
     "sentTitle": "Message sent",
     "sentBody": "Thanks for reaching out. Your message is in my inbox and I will get back to you soon.",
     "sendAnother": "Send another",
     "opportunityTypes": [
       {
-        "value": "full_time",
-        "label": "Full-time role"
-      },
-      {
         "value": "contract",
         "label": "Contract / Freelance"
+      },
+      {
+        "value": "full_time",
+        "label": "Full-time role"
       },
       {
         "value": "tech_lead",
@@ -360,7 +360,9 @@
       "generic": "Something went wrong. Please try again.",
       "network": "Network error. Please contact me by email.",
       "notConfigured": "The email service is not configured yet."
-    }
+    },
+    "openDraft": "Open email draft",
+    "draftNotice": "Direct delivery is unavailable. Open your email app to send this draft."
   },
   "footer": {
     "tagline": "Building frontend platforms, fintech and travel products, and the systems that ship them.",

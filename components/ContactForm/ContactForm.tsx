@@ -4,6 +4,7 @@ import { zodResolver } from '@hookform/resolvers/zod'
 import { AnimatePresence, motion } from 'framer-motion'
 import { ArrowRight, Check, Loader2, AlertTriangle, RotateCcw } from 'lucide-react'
 import { useTranslation } from 'next-i18next/pages'
+import { getConfig } from '@lib/config'
 import { createContactSchema, type ContactInput } from '@lib/validations'
 
 type Status = 'idle' | 'submitting' | 'success' | 'error'
@@ -31,6 +32,7 @@ const Field = ({
           initial={{ opacity: 0, y: -4 }}
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0 }}
+          role="alert"
           className="mt-1.5 text-xs text-danger/90"
         >
           {error}
@@ -44,6 +46,7 @@ export const ContactForm = () => {
   const { t } = useTranslation('common')
   const [status, setStatus] = useState<Status>('idle')
   const [serverError, setServerError] = useState('')
+  const [draft, setDraft] = useState('')
 
   const opportunityTypes = t('form.opportunityTypes', { returnObjects: true }) as {
     value: string
@@ -69,22 +72,35 @@ export const ContactForm = () => {
     formState: { errors },
   } = useForm<ContactInput>({
     resolver: zodResolver(schema),
-    defaultValues: { opportunity: 'full_time', website: '' },
+    defaultValues: { opportunity: 'contract', website: '' },
     mode: 'onBlur',
   })
 
   const onSubmit = async (values: ContactInput) => {
     setStatus('submitting')
     setServerError('')
+    setDraft('')
     try {
       const res = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(values),
       })
-      const data = (await res.json().catch(() => ({}))) as { ok?: boolean; error?: string }
+      const data = (await res.json().catch(() => ({}))) as { ok?: boolean; code?: string }
       if (!res.ok || !data.ok) {
-        setServerError(data.error || t('form.errors.generic'))
+        if (data.code === 'email_draft') {
+          const opportunity = opportunityTypes.find(
+            (type) => type.value === values.opportunity,
+          )?.label
+          const subject = encodeURIComponent(opportunity ?? t('nav.contact'))
+          const body = encodeURIComponent(
+            [values.name, values.email, values.company, '', values.message].join('\n'),
+          )
+          setDraft(`mailto:${getConfig().email}?subject=${subject}&body=${body}`)
+          setStatus('idle')
+          return
+        }
+        setServerError(t('form.errors.generic'))
         setStatus('error')
         return
       }
@@ -126,6 +142,7 @@ export const ContactForm = () => {
         <Field label={t('form.name')} error={errors.name?.message}>
           <input
             {...register('name')}
+            aria-invalid={Boolean(errors.name)}
             type="text"
             autoComplete="name"
             placeholder={t('form.namePlaceholder')}
@@ -135,6 +152,7 @@ export const ContactForm = () => {
         <Field label={t('form.email')} error={errors.email?.message}>
           <input
             {...register('email')}
+            aria-invalid={Boolean(errors.email)}
             type="email"
             autoComplete="email"
             placeholder={t('form.emailPlaceholder')}
@@ -148,6 +166,7 @@ export const ContactForm = () => {
         >
           <input
             {...register('company')}
+            aria-invalid={Boolean(errors.company)}
             type="text"
             autoComplete="organization"
             placeholder={t('form.companyPlaceholder')}
@@ -156,7 +175,11 @@ export const ContactForm = () => {
         </Field>
         <Field label={t('form.opportunity')} error={errors.opportunity?.message}>
           <div className="relative">
-            <select {...register('opportunity')} className="input appearance-none pr-9">
+            <select
+              {...register('opportunity')}
+              aria-invalid={Boolean(errors.opportunity)}
+              className="input appearance-none pr-9"
+            >
               {opportunityTypes.map((o) => (
                 <option key={o.value} value={o.value} className="bg-bg-2 text-ink">
                   {o.label}
@@ -174,6 +197,7 @@ export const ContactForm = () => {
         <Field label={t('form.message')} error={errors.message?.message}>
           <textarea
             {...register('message')}
+            aria-invalid={Boolean(errors.message)}
             rows={5}
             placeholder={t('form.messagePlaceholder')}
             className="input resize-none"
@@ -188,6 +212,14 @@ export const ContactForm = () => {
         </label>
       </div>
 
+      {draft && (
+        <p role="status" className="mt-4 text-sm text-ink-2">
+          {t('form.draftNotice')}{' '}
+          <a className="link-underline text-ink" href={draft}>
+            {t('form.openDraft')}
+          </a>
+        </p>
+      )}
       <AnimatePresence>
         {status === 'error' && serverError && (
           <motion.div

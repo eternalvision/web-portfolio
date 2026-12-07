@@ -331,34 +331,6 @@ body {
   transform: translateY(-1px);
 }
 
-.bg-grid {
-  position: fixed;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  background-image:
-    linear-gradient(
-      color-mix(in oklab, var(--color-ink) 4.5%, var(--color-transparent)) 1px,
-      var(--color-transparent) 1px
-    ),
-    linear-gradient(
-      90deg,
-      color-mix(in oklab, var(--color-ink) 4.5%, var(--color-transparent)) 1px,
-      var(--color-transparent) 1px
-    );
-  background-size: 64px 64px;
-  -webkit-mask-image: radial-gradient(
-    ellipse 90% 60% at 50% 0%,
-    var(--color-mask) 10%,
-    var(--color-transparent) 76%
-  );
-  mask-image: radial-gradient(
-    ellipse 90% 60% at 50% 0%,
-    var(--color-mask) 10%,
-    var(--color-transparent) 76%
-  );
-}
-
 .page-background {
   background:
     radial-gradient(
@@ -457,6 +429,10 @@ body {
   border: 1px solid color-mix(in oklab, var(--color-mint) 58%, var(--color-transparent));
   border-radius: 50%;
   animation: ping 2.4s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+.portrait-cold {
+  filter: grayscale(0.35) contrast(1.05) brightness(0.9);
 }
 
 .portrait-cold {
@@ -803,4 +779,17 @@ select.input {
     var(--color-mask) 62%,
     var(--color-mask) 100%
   );
+}
+
+.hero-title {
+  font-size: clamp(2.65rem, 6.4vw, 6.45rem);
+  letter-spacing: -0.058em;
+  line-height: 0.96;
+  text-wrap: balance;
+}
+
+:lang(cs) .hero-title,
+:lang(ru) .hero-title,
+:lang(uk) .hero-title {
+  font-size: clamp(2.4rem, 5.3vw, 5.55rem);
 }

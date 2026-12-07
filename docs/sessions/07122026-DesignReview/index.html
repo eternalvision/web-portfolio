@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Portfolio design review - the Codex build and proposals</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  :root { --bg:#050505; --panel:#0e0d0c; --line:#2a2725; --ink:#f1efed; --ink2:#aaa5a1; --ink3:#77716d; --ok:#73877a; --bad:#e59a9a; --warn:#d9b36c;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); line-height:1.55; }
+  main { max-width:1080px; margin:0 auto; padding:48px 24px 96px; }
+  h1 { font-size:32px; margin:0 0 8px; letter-spacing:-0.02em; }
+  h2 { font-size:22px; margin:56px 0 10px; letter-spacing:-0.01em; }
+  h3 { font-size:16px; margin:24px 0 8px; }
+  p, li { color:var(--ink2); }
+  b, strong { color:var(--ink); }
+  code { font-size:13px; color:var(--ink); background:#1a1816; padding:1px 5px; border-radius:5px; }
+  .meta { font-size:13px; color:var(--ink3); }
+  table { width:100%; border-collapse:collapse; margin:12px 0; font-size:14px; }
+  th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+  th { color:var(--ink3); font-weight:500; }
+  .ok { color:var(--ok); } .bad { color:var(--bad); } .warn { color:var(--warn); }
+  .card { border:1px solid var(--line); border-radius:14px; background:var(--panel); padding:18px; margin:14px 0; }
+  .rec { display:inline-block; font-size:11px; border:1px solid var(--ok); color:var(--ok); border-radius:999px; padding:1px 8px; margin-left:6px; vertical-align:middle; }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  .grid3 { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+  .sw { display:flex; gap:6px; margin:8px 0; }
+  .sw span { width:46px; height:46px; border-radius:10px; border:1px solid var(--line); display:block; }
+  .lbl { font-size:11px; color:var(--ink3); }
+  .rhythm { display:flex; flex-direction:column; gap:6px; }
+  .rhythm div { border:1px solid var(--line); border-radius:8px; font-size:12px; color:var(--ink3); display:flex; align-items:center; padding:0 10px; }
+  .pad { background: repeating-linear-gradient(45deg, #1a1210, #1a1210 6px, #120c0b 6px, #120c0b 12px); }
+  .demo-accent { border-radius:14px; padding:16px; border:1px solid var(--line); background: radial-gradient(circle at 20% 0%, color-mix(in oklab, var(--a) 28%, transparent), transparent 60%), #0b0a0a; }
+  .demo-accent .pill { display:inline-block; font-size:11px; padding:2px 9px; border-radius:999px; border:1px solid color-mix(in oklab, var(--a) 60%, transparent); color: color-mix(in oklab, var(--a) 80%, white); }
+  .demo-accent h4 { margin:10px 0 4px; font-size:22px; letter-spacing:-0.02em; }
+  .demo-accent h4 em { font-family: Georgia, serif; color: color-mix(in oklab, var(--a) 70%, white); }
+  .demo-accent .btn { display:inline-block; margin-top:8px; padding:6px 12px; border-radius:10px; background: var(--a); color:#0b0a0a; font-size:13px; font-weight:600; }
+  ol li, ul li { margin-bottom:6px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Portfolio design review</h1>
+  <p class="meta">07.12.2026 · branch <code>feature/profile-style</code> · reviewed: the Codex build (<code>/tmp/codex-portfolio</code>, preview on :4179) against <code>web-portfolio</code> main. Draft for the owner's choice; no code changed.</p>
+
+  <h2>1. What Codex changed</h2>
+  <p>The Codex build is our site after PR #1 with a set of technical fixes and small visual tweaks - not a new design. Diffed file by file.</p>
+  <table>
+    <tr><th>Change</th><th>Verdict</th><th>Note</th></tr>
+    <tr><td>Fonts self-hosted (<code>styles/fonts.css</code>, woff2 subsets incl. Cyrillic and latin-ext)</td><td class="ok">take</td><td>No request to Google at runtime; Czech, Russian and Ukrainian glyphs covered.</td></tr>
+    <tr><td>Hero title sized with <code>clamp()</code>, smaller for cs/ru/uk, <code>text-wrap: balance</code></td><td class="ok">take</td><td>Long Slavic words no longer overflow.</td></tr>
+    <tr><td><code>MotionConfig reducedMotion="user"</code>, <code>html lang</code> per locale, <code>aria-invalid</code> on fields</td><td class="ok">take</td><td>Accessibility gains with no visual cost.</td></tr>
+    <tr><td>Contact form: if Resend is not configured, the form offers a prepared <code>mailto:</code> draft</td><td class="ok">take</td><td>The form never dead-ends.</td></tr>
+    <tr><td>Photo as <code>.webp</code> 900x1200, cold portrait filter; <code>social.jpg</code> for link previews</td><td class="ok">take</td><td>Lighter first screen.</td></tr>
+    <tr><td>"replies usually within 48 hours" removed</td><td class="ok">take</td><td>That number had no source.</td></tr>
+    <tr><td>Headline "Frontend systems built to stay reliable."</td><td class="warn">your call</td><td>Shorter, one line less.</td></tr>
+    <tr><td>Mono font for dates, locations, chips and eyebrows</td><td class="warn">your call</td><td>More "terminal" look, but mono is now used almost everywhere and loses its accent role.</td></tr>
+    <tr><td>Static export + a Sites Worker in <code>dist/</code>, <code>[lang]</code> pages instead of Next i18n routing</td><td class="warn">decide</td><td>Changes hosting and the deployment model. Locale switch reloads the page and loses the scroll position.</td></tr>
+    <tr><td>NDA project role removed; VýpisFlow renamed "LV účetnictví · VýpisFlow" and ends Aug 2026</td><td class="bad">reject</td><td>Contradicts your decisions (NDA role shown; VýpisFlow Jul - Dec 2026, now support).</td></tr>
+    <tr><td><code>pages/api</code> removed (contact API, OG image), sitemap, ESLint, Prettier, tsconfig.node, no lockfile</td><td class="bad">reject</td><td>Loses the OG image, sitemap and all code checks; installs are not reproducible.</td></tr>
+    <tr><td>Footer Spotify still the old <code>kittinanx</code> widget; form still offers "Full-time role" first</td><td class="bad">fix</td><td>Same in our main.</td></tr>
+  </table>
+
+  <h2>2. Design diagnosis (both versions)</h2>
+  <div class="grid2">
+    <div class="card"><h3>Sameness</h3><p>All six sections use one template: numbered eyebrow, two-line heading with a serif-italic accent word, a grey paragraph, a grid of identical glass cards. After the second section the page has no surprise left.</p></div>
+    <div class="card"><h3>Empty scroll</h3><p>Every section starts with 144px padding plus heading spacing; the hero 176px. The page is 11 265px tall on desktop. On a phone each section opens with almost a full screen of darkness.</p></div>
+    <div class="card"><h3>No hierarchy in colour</h3><p>Accent <code>#e2ddd8</code> is nearly the ink colour <code>#f1efed</code>. Links, CTAs, active nav and tags all look the same grey; the eye has no anchor. The palette is tasteful but anonymous.</p></div>
+    <div class="card"><h3>Familiar type</h3><p>Geist + Instrument Serif italic accent + mono eyebrows is the signature of Vercel/Resend-style developer sites. It reads "premium", but not "Alexander".</p></div>
+    <div class="card"><h3>Motion without a signature</h3><p>Fade-and-rise reveals, floating glows, tilt and a marquee. All smooth, none memorable; nothing reacts to the content.</p></div>
+    <div class="card"><h3>Nothing personal on show</h3><p>Your own work - ECMact, the live Spotify widgets, the 3D calendar, your photography on Unsplash - does not appear in the design. The site talks about building things and shows none of them live.</p></div>
+  </div>
+
+  <h2>3. Proposals</h2>
+
+  <h3>3.1 Signature: the site takes its accent from what you are listening to <span class="rec">recommended</span></h3>
+  <p>The site already has an identity hook nobody else has: your own Spotify widget service. <code>/api/now-playing</code> returns the track and its cover (<code>thumbUrl</code>). The page reads the dominant cover colour and sets <code>--color-accent</code> from it: CTA, active nav pill, glow behind the hero, chip borders, the timeline rail. Nothing playing - the warm graphite default. The footer and the hero get your own now-playing card instead of <code>kittinanx</code>.</p>
+  <div class="grid3">
+    <div class="demo-accent" style="--a:#c67639"><span class="pill">Now playing · San Junipero</span><h4>Frontend systems built to stay <em>reliable.</em></h4><span class="btn">Contact me</span></div>
+    <div class="demo-accent" style="--a:#5f8fc9"><span class="pill">Now playing · The Night King</span><h4>Frontend systems built to stay <em>reliable.</em></h4><span class="btn">Contact me</span></div>
+    <div class="demo-accent" style="--a:#d0d7de"><span class="pill">Nothing playing</span><h4>Frontend systems built to stay <em>reliable.</em></h4><span class="btn">Contact me</span></div>
+  </div>
+  <p class="meta">Contrast guard: the colour is clamped in OKLCH (lightness 0.68-0.82, chroma ≤ 0.14) so text on it always passes. Colour comes from the 64px thumbnail; reading it needs CORS on i.scdn.co - the widget already does this in the browser, not verified for our domain.</p>
+
+  <h3>3.2 Colour system</h3>
+  <div class="grid3">
+    <div class="card"><b>A. Dynamic accent</b> <span class="rec">recommended</span><div class="sw"><span style="background:#030303"></span><span style="background:#10100f"></span><span style="background:#f1efed"></span><span style="background:linear-gradient(135deg,#c67639,#5f8fc9,#73877a)"></span></div><p>Graphite base stays, one live accent from 3.1.</p></div>
+    <div class="card"><b>B. Fixed signal colour</b><div class="sw"><span style="background:#030303"></span><span style="background:#10100f"></span><span style="background:#f1efed"></span><span style="background:#ff9a3c"></span></div><p>One permanent accent, e.g. sodium amber <code>#ff9a3c</code>; simple, still personal.</p></div>
+    <div class="card"><b>C. Stay monochrome</b><div class="sw"><span style="background:#030303"></span><span style="background:#10100f"></span><span style="background:#f1efed"></span><span style="background:#ffffff"></span></div><p>Only raise contrast: pure white accent for CTAs and active states.</p></div>
+  </div>
+
+  <h3>3.3 Typography</h3>
+  <table>
+    <tr><th>Role</th><th>Now</th><th>Proposal</th></tr>
+    <tr><td>Headlines</td><td>Geist 600-700, tight</td><td><b>Mona Sans</b> (GitHub, OFL-1.1, variable with a width axis): wide and heavy for headlines, normal width for UI. The width axis enables 3.4's headline motion. <span class="rec">recommended</span></td></tr>
+    <tr><td>Accent word</td><td>Instrument Serif italic</td><td>Keep, but only in the hero and one pull-quote; section headings lose the italic word so it stays special.</td></tr>
+    <tr><td>Body / UI</td><td>Geist</td><td>Keep Geist.</td></tr>
+    <tr><td>Meta</td><td>Geist Mono (Codex: everywhere)</td><td>Mono only for numbers: dates, counters, codes. Labels and chips back to sans.</td></tr>
+  </table>
+
+  <h3>3.4 Motion with a signature</h3>
+  <ul>
+    <li><b>Headline width morph</b> <span class="rec">recommended</span>: hero and section headings animate Mona Sans <code>wdth</code> from condensed to wide as they enter the viewport; on hover a word breathes wider. One idea, used everywhere, unmistakable.</li>
+    <li><b>Equalizer pulse</b>: while a track plays, the "available" dot and the active nav pill pulse at a calm rhythm; paused - still.</li>
+    <li><b>Scroll-linked case studies</b>: each case pins for a moment while its "What was involved" items step in one by one (sticky storytelling instead of a static card).</li>
+    <li><b>Marquee that reacts</b>: speed follows scroll velocity, direction flips with scroll direction.</li>
+    <li>Everything off under <code>prefers-reduced-motion</code> (Codex already wired MotionConfig).</li>
+  </ul>
+
+  <h3>3.5 Rhythm and uniqueness of sections</h3>
+  <div class="grid2">
+    <div>
+      <p class="lbl">Now - every section the same</p>
+      <div class="rhythm">
+        <div class="pad" style="height:34px">144px empty</div><div style="height:30px">eyebrow + heading + paragraph</div><div style="height:60px">card grid</div>
+        <div class="pad" style="height:34px">144px empty</div><div style="height:30px">eyebrow + heading + paragraph</div><div style="height:60px">card grid</div>
+        <div class="pad" style="height:34px">144px empty</div><div style="height:30px">eyebrow + heading + paragraph</div><div style="height:60px">card grid</div>
+      </div>
+    </div>
+    <div>
+      <p class="lbl">Proposed - each section its own form, 96px gaps</p>
+      <div class="rhythm">
+        <div style="height:46px">What I do - 4 large rows, number + title, hover reveals the body</div>
+        <div style="height:46px">Experience - sticky year column on the left, roles scroll on the right, company logo tiles</div>
+        <div style="height:70px">Case studies - full-width pinned stories (3.4), big index numbers, live repo card for ECMact</div>
+        <div style="height:40px">Skills - one dense wall of chips with filters by area instead of 14 boxes</div>
+        <div style="height:46px">Approach - pull-quote as a typographic poster; principles as a numbered list</div>
+      </div>
+    </div>
+  </div>
+
+  <h3>3.6 Show the work live</h3>
+  <ul>
+    <li>ECMact: a small live widget built with ECMact embedded in its case study (one script tag - that is the point of the library).</li>
+    <li>"Open source & activity" strip: repo cards and the 3D contribution calendar from the profile's <code>output</code> branch.</li>
+    <li>Your Unsplash photography as a quiet backdrop for one section (Approach) - personal, not stock.</li>
+  </ul>
+
+  <h2>4. Recommended order</h2>
+  <ol>
+    <li><b>Take Codex's good fixes</b> into <code>web-portfolio</code> (fonts, clamp, a11y, mailto fallback, webp, social image) without its regressions; replace the Spotify widget with yours; freelance-first form options.</li>
+    <li><b>Dynamic accent</b> (3.1 + 3.2A) - the biggest gain in uniqueness for little code.</li>
+    <li><b>Rhythm</b>: 96px gaps and distinct forms for Experience and Case studies (3.5).</li>
+    <li><b>Type and motion</b>: Mona Sans headlines with the width morph (3.3, 3.4).</li>
+    <li><b>Live work</b>: ECMact demo and the activity strip (3.6).</li>
+  </ol>
+  <p class="meta">Not verified: reading the cover colour on our domain (CORS); Mona Sans width range in the shipped woff2; mobile performance with live images. Each step is a separate branch and PR.</p>
+</main>
+</body>
+</html>

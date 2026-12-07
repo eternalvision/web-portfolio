@@ -37,7 +37,6 @@ export const Background = () => (
         opacity: 0.2,
       }}
     />
-    <div className="bg-grid" />
     <div className="bg-noise" />
     <div className="background-fade absolute inset-x-0 bottom-0 h-[40vh]" />
   </div>

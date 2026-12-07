@@ -11,8 +11,8 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       {
         protocol: 'https',
-        hostname: 'spotify-github-profile.kittinanx.com',
-        pathname: '/api/view',
+        hostname: 'spotify-widget.eternalvision.cc',
+        pathname: '/card.svg',
       },
     ],
   },
