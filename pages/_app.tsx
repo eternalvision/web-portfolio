@@ -5,6 +5,7 @@ import { MotionConfig } from 'framer-motion'
 import { Geist, Geist_Mono, Instrument_Serif } from 'next/font/google'
 import nextI18NextConfig from '../next-i18next.config.js'
 import { Background } from '@components/Background/Background'
+import { NowPlayingAccent } from '@components/NowPlayingAccent/NowPlayingAccent'
 import '../styles/globals.css'
 
 const sans = Geist({
@@ -34,6 +35,7 @@ const App = ({ Component, pageProps }: AppProps) => {
   return (
     <div className={`${sans.variable} ${mono.variable} ${editorial.variable}`}>
       <Background />
+      <NowPlayingAccent />
       <div className="relative z-10">
         <MotionConfig reducedMotion="user">
           <Component {...pageProps} />

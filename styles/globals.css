@@ -1,5 +1,17 @@
 @import 'tailwindcss';
 
+/* The accent can be replaced at runtime by the colour of the playing track (NowPlayingAccent);
+   registering it lets the change fade instead of jumping. */
+@property --color-accent {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #e2ddd8;
+}
+
+html {
+  transition: --color-accent 1.6s ease;
+}
+
 @theme {
   --color-transparent: #00000000;
 
