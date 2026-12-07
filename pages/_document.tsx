@@ -61,7 +61,7 @@ export default class MyDocument extends Document<{ locale?: string }> {
           />
           <link rel="icon" type="image/svg+xml" href="/icon.svg" />
           <meta name="theme-color" content={themeColors.bg} />
-          <meta name="color-scheme" content="dark" />
+          <meta name="color-scheme" content="dark light" />
           <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
           <script
             type="application/ld+json"

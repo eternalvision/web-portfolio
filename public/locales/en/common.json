@@ -8,8 +8,8 @@
     "contact": "Contact",
     "cta": "Contact",
     "menu": "Menu",
-    "themeDark": "Dark theme",
-    "themeLight": "Light theme"
+    "themeDark": "Switch to dark theme",
+    "themeLight": "Switch to light theme"
   },
   "hero": {
     "badge": "Open to freelance",
@@ -68,7 +68,6 @@
     "highlights": "Highlights",
     "fullHistory": "All roles",
     "flagship": "Flagship",
-    "earlier": "{{count}} earlier roles",
     "roles": [
       {
         "title": "Full-Stack & DevOps Engineer",
@@ -152,7 +151,9 @@
           "A workforce and payroll platform on React, Express and MongoDB: roles, JWT, several languages, payroll calculation."
         ]
       }
-    ]
+    ],
+    "earlier_one": "{{count}} earlier role",
+    "earlier_other": "{{count}} earlier roles"
   },
   "caseStudies": {
     "eyebrow": "Projects",
@@ -263,7 +264,7 @@
       },
       {
         "degree": "Bachelor's degree",
-        "field": "Automation and Computer-Integrated Technologies (specialty 151)"
+        "field": "Automation and Computer-Integrated Technologies"
       }
     ],
     "certItems": [
@@ -365,7 +366,7 @@
     "draftNotice": "The form can't send right now. Open the draft in your email app."
   },
   "footer": {
-    "tagline": "Full-stack and DevOps engineer in Prague.",
+    "tagline": "Frontend, backend and releases for fintech, crypto and travel.",
     "navigate": "Navigate",
     "direct": "Direct",
     "resume": "Résumé (PDF)",

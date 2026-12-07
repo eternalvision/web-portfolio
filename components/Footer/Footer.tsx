@@ -41,7 +41,7 @@ export const Footer = () => {
                 <span className="text-base font-medium tracking-tight text-ink">{config.name}</span>
               </div>
               <p className="mt-4 text-sm leading-relaxed text-ink-2">
-                {config.role}. {t('footer.tagline')}
+                {t('footer.tagline')}
               </p>
               <SpotifyWidget className="mt-6" />
               <div className="mt-4 flex items-center gap-3">

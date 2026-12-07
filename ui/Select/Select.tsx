@@ -69,8 +69,8 @@ export const Select = ({
     const keys: Record<string, () => void> = {
       ArrowDown: () => (open ? setActive((index) => Math.min(last, index + 1)) : openList()),
       ArrowUp: () => (open ? setActive((index) => Math.max(0, index - 1)) : openList()),
-      Home: () => setActive(0),
-      End: () => setActive(last),
+      Home: () => (open ? setActive(0) : openList()),
+      End: () => (open ? setActive(last) : openList()),
       Enter: () => (open ? pick(active) : openList()),
       ' ': () => (open ? pick(active) : openList()),
       Escape: () => setOpen(false),
@@ -78,7 +78,11 @@ export const Select = ({
     }
     const handler = keys[event.key]
     if (!handler) return
-    if (event.key !== 'Tab') event.preventDefault()
+    if (event.key === 'Tab' || (event.key === 'Escape' && !open)) {
+      handler()
+      return
+    }
+    event.preventDefault()
     handler()
   }
 
@@ -91,7 +95,7 @@ export const Select = ({
         role="combobox"
         aria-haspopup="listbox"
         aria-expanded={open}
-        aria-controls={listId}
+        aria-controls={open ? listId : undefined}
         aria-labelledby={ariaLabelledBy}
         aria-invalid={invalid}
         aria-activedescendant={open ? `${listId}-${active}` : undefined}

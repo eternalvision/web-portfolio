@@ -29,7 +29,15 @@ const Field = ({
   return (
     <Wrapper className="block">
       <div className="mb-1.5 flex items-center justify-between">
-        <span id={labelId} className="mono text-[0.66rem] uppercase tracking-[0.16em] text-ink-3">
+        <span
+          id={labelId}
+          onClick={
+            labelId
+              ? () => document.querySelector<HTMLElement>(`[aria-labelledby="${labelId}"]`)?.focus()
+              : undefined
+          }
+          className="mono text-[0.66rem] uppercase tracking-[0.16em] text-ink-3"
+        >
           {label}
         </span>
         {hint && <span className="mono text-[0.6rem] text-ink-4">{hint}</span>}

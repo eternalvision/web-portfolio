@@ -8,11 +8,11 @@
     "contact": "Kontakt",
     "cta": "Kontakt",
     "menu": "Menu",
-    "themeDark": "Tmavý motiv",
-    "themeLight": "Světlý motiv"
+    "themeDark": "Přepnout na tmavý motiv",
+    "themeLight": "Přepnout na světlý motiv"
   },
   "hero": {
-    "badge": "Volný pro freelance",
+    "badge": "Beru freelance",
     "eyebrow": "Full-Stack & DevOps Engineer",
     "headline": [
       "Full-stack inženýr",
@@ -25,7 +25,7 @@
     "ctaResume": "Životopis (PDF)",
     "basedIn": "Žiji v",
     "operator": "portrét",
-    "available": "Volný",
+    "available": "K dispozici",
     "focusLabel": "Zaměření",
     "focusValue": "Frontend · Backend · DevOps",
     "metaTags": [
@@ -56,7 +56,7 @@
       },
       {
         "title": "Vedení týmu",
-        "body": "Architektura, code review, rozpad úkolů a mentoring a k tomu vlastní kód."
+        "body": "Architektura, code review, rozpad úkolů a mentoring, přitom píšu i vlastní kód."
       }
     ]
   },
@@ -68,7 +68,7 @@
     "highlights": "Hlavní",
     "fullHistory": "Všechny role",
     "flagship": "Hlavní projekt",
-    "earlier": "{{count}} dřívějších rolí",
+    "earlier": "Dřívější role: {{count}}",
     "roles": [
       {
         "title": "Full-Stack & DevOps Engineer",
@@ -200,7 +200,7 @@
     "eyebrow": "Technologie",
     "title": "Moje",
     "titleAccent": "technologie",
-    "description": "Seřazené podle toho, kde je používám.",
+    "description": "Seskupené podle toho, kde je používám.",
     "technologies": "Technologie",
     "clusters": "Oblasti",
     "clusterLabels": [
@@ -263,7 +263,7 @@
       },
       {
         "degree": "Bakalář",
-        "field": "Automatizace a počítačově integrované technologie (obor 151)"
+        "field": "Automatizace a počítačově integrované technologie"
       }
     ],
     "certItems": [
@@ -284,10 +284,10 @@
       "Čeština"
     ],
     "languageLevels": [
-      "Rodilý",
-      "Rodilý",
-      "Profesionální",
-      "Základní pracovní"
+      "Rodilý mluvčí",
+      "Rodilý mluvčí",
+      "Profesionální úroveň",
+      "Základní pracovní úroveň"
     ]
   },
   "stats": {
@@ -303,7 +303,7 @@
     "title": "Napište",
     "titleAccent": "mi",
     "description": "Na plný úvazek v ASIANA, volný pro freelance projekty. Popište projekt a co potřebujete.",
-    "availability": "Volný pro freelance projekty",
+    "availability": "Beru freelance projekty",
     "directIntro": "Nebo napište přímo:",
     "channels": {
       "email": "Email",
@@ -365,7 +365,7 @@
     "draftNotice": "Formulář teď nemůže odeslat zprávu. Otevřete koncept v e-mailové aplikaci."
   },
   "footer": {
-    "tagline": "Full-stack a DevOps inženýr v Praze.",
+    "tagline": "Frontend, backend a releasy pro fintech, krypto a cestování.",
     "navigate": "Navigace",
     "direct": "Kontakt",
     "resume": "Životopis (PDF)",

@@ -62,9 +62,11 @@ export const NowPlayingAccent = () => {
     const apply = () => {
       if (!tone) {
         root.style.removeProperty('--color-accent')
+        delete root.dataset.nowPlaying
         return
       }
-      const lightness = root.dataset.theme === 'light' ? 0.52 : tone[0]
+      root.dataset.nowPlaying = 'true'
+      const lightness = root.dataset.theme === 'light' ? 0.5 : tone[0]
       root.style.setProperty('--color-accent', toCss([lightness, tone[1], tone[2]]))
     }
     const themeObserver = new MutationObserver(apply)

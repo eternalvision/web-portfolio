@@ -9,7 +9,7 @@
   initial-value: #82a1f6;
 }
 
-html {
+html[data-now-playing] {
   transition: --color-accent 1.6s ease;
 }
 
@@ -120,8 +120,10 @@ body {
   color: var(--color-bg);
 }
 
-html {
-  scrollbar-color: var(--color-scrollbar) var(--color-scrollbar-track);
+@supports not selector(::-webkit-scrollbar) {
+  html {
+    scrollbar-color: var(--color-scrollbar) var(--color-scrollbar-track);
+  }
 }
 
 ::-webkit-scrollbar {
