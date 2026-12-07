@@ -49,6 +49,17 @@ describe('pickAccent', () => {
     expect(pickAccent(pixels)).toBeNull()
   })
 
+  it('skips olive tones and returns null for an olive cover', () => {
+    expect(pickAccent(cover([110, 120, 40]))).toBeNull()
+  })
+
+  it('takes the other colour of a cover that is half olive', () => {
+    const accent = pickAccent(split([110, 120, 40], [30, 90, 230]))
+    expect(accent).not.toBeNull()
+    const [, , hue] = accent ?? [0, 0, 0]
+    expect(hue).toBeGreaterThan(200)
+  })
+
   it('ignores transparent pixels', () => {
     const pixels = cover([0, 120, 255])
     for (let index = 3; index < pixels.length; index += 4) {

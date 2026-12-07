@@ -36,7 +36,8 @@ export const pickAccent = (pixels: Uint8ClampedArray): [number, number, number] 
       pixels[index + 1] ?? 0,
       pixels[index + 2] ?? 0,
     ])
-    if (chroma < 0.04 || lightness < 0.2 || lightness > 0.95) {
+    // Olive and yellow-green tones (hue 85-150) look muddy on the dark theme, so they never win.
+    if (chroma < 0.04 || lightness < 0.2 || lightness > 0.95 || (hue > 85 && hue < 150)) {
       continue
     }
     // 24 buckets of 15 degrees; the modulo keeps reds at 0 and 360 in one bucket.

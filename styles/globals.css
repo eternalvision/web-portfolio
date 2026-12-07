@@ -5,7 +5,7 @@
 @property --color-accent {
   syntax: '<color>';
   inherits: true;
-  initial-value: #e2ddd8;
+  initial-value: #dedede;
 }
 
 html {
@@ -18,64 +18,64 @@ html {
   --color-bg: #030303;
   --color-bg-1: #060606;
   --color-bg-2: #0a0a0a;
-  --color-bg-3: #10100f;
+  --color-bg-3: #101010;
   --color-bg-deep: #010101;
 
-  --color-ink: #f1efed;
-  --color-ink-2: #aaa5a1;
-  --color-ink-3: #77716d;
-  --color-ink-4: #514c49;
+  --color-ink: #efefef;
+  --color-ink-2: #a6a6a6;
+  --color-ink-3: #727272;
+  --color-ink-4: #4d4d4d;
   --color-ink-bright: #ffffff;
 
-  --color-ink-gradient-start: #f8f5f2;
-  --color-ink-gradient-mid: #d7d2ce;
-  --color-ink-gradient-dim: #8c8580;
+  --color-ink-gradient-start: #f5f5f5;
+  --color-ink-gradient-mid: #d3d3d3;
+  --color-ink-gradient-dim: #868686;
 
   --color-mask: #000000;
 
   --color-line: color-mix(in oklab, var(--color-ink) 8%, var(--color-transparent));
   --color-line-2: color-mix(in oklab, var(--color-ink) 16%, var(--color-transparent));
 
-  --color-accent: #e2ddd8;
-  --color-accent-2: #a59d97;
-  --color-iris: #6f6863;
-  --color-mint: #73877a;
+  --color-accent: #dedede;
+  --color-accent-2: #9f9f9f;
+  --color-iris: #696969;
+  --color-mint: #818181;
 
   --color-danger: #e59a9a;
   --color-danger-soft: #efc0bd;
   --color-danger-strong: #c94d52;
 
   --color-scrollbar-track: #030303;
-  --color-scrollbar: #1d1b1a;
-  --color-scrollbar-hover: #302c2a;
+  --color-scrollbar: #1b1b1b;
+  --color-scrollbar-hover: #2d2d2d;
 
-  --color-glass-start: #181615;
-  --color-glass-end: #0b0a0a;
-  --color-glass-highlight: #d7d2ce;
+  --color-glass-start: #161616;
+  --color-glass-end: #0a0a0a;
+  --color-glass-highlight: #d3d3d3;
   --color-glass-shadow: #000000;
 
-  --color-glass-2-start: #24211f;
-  --color-glass-2-end: #12100f;
-  --color-glass-2-highlight: #e2ddd8;
+  --color-glass-2-start: #222222;
+  --color-glass-2-end: #101010;
+  --color-glass-2-highlight: #dedede;
 
-  --color-card-hover: #171514;
-  --color-input: #0d0c0b;
-  --color-input-hover: #151311;
+  --color-card-hover: #151515;
+  --color-input: #0c0c0c;
+  --color-input-hover: #131313;
 
   --color-og-bg: #050505;
-  --color-render-border: #24211f;
-  --color-render-divider: #191716;
+  --color-render-border: #222222;
+  --color-render-divider: #171717;
 
   --color-email-bg: #050505;
-  --color-email-card: #0a0909;
-  --color-email-message: #100e0e;
-  --color-email-copy: #e7e2de;
+  --color-email-card: #090909;
+  --color-email-message: #0f0f0f;
+  --color-email-copy: #e3e3e3;
 
-  --color-photo-overlay: #080706;
-  --color-photo-copy: #f3efeb;
-  --color-photo-muted: #aaa29c;
-  --color-photo-badge: #171514;
-  --color-photo-border: #3a3532;
+  --color-photo-overlay: #070707;
+  --color-photo-copy: #f0f0f0;
+  --color-photo-muted: #a4a4a4;
+  --color-photo-badge: #151515;
+  --color-photo-border: #363636;
 
   --color-noise-blend: #000000;
 
