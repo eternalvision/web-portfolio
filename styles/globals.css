@@ -120,6 +120,10 @@ body {
   color: var(--color-bg);
 }
 
+html {
+  scrollbar-color: var(--color-scrollbar) var(--color-scrollbar-track);
+}
+
 ::-webkit-scrollbar {
   width: 10px;
   height: 10px;
@@ -617,7 +621,7 @@ body {
   box-shadow: 0 0 0 3px color-mix(in oklab, var(--color-accent) 10%, var(--color-transparent));
 }
 
-select.input {
+button.input {
   cursor: pointer;
 }
 
