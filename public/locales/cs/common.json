@@ -2,206 +2,205 @@
   "nav": {
     "work": "Práce",
     "experience": "Zkušenosti",
-    "case-studies": "Případové studie",
-    "skills": "Dovednosti",
-    "approach": "Přístup",
+    "case-studies": "Projekty",
+    "skills": "Technologie",
+    "approach": "Principy",
     "contact": "Kontakt",
-    "cta": "Ozvěte se",
+    "cta": "Kontakt",
     "menu": "Menu",
-    "themeDark": "Přepnout na tmavý motiv",
-    "themeLight": "Přepnout na světlý motiv"
+    "themeDark": "Tmavý motiv",
+    "themeLight": "Světlý motiv"
   },
   "hero": {
-    "badge": "Otevřený freelance projektům",
+    "badge": "Volný pro freelance",
     "eyebrow": "Full-Stack & DevOps Engineer",
     "headline": [
-      "Frontendová architektura pro",
-      "produkty, které musí",
-      "zůstat"
+      "Full-stack inženýr",
+      "pro fintech, krypto"
     ],
-    "headlineAccent": "spolehlivé.",
-    "subhead": "Full-stack a DevOps inženýr pro fintech, krypto, cestovní a SaaS produkty. Nejsilnější v Reactu a TypeScriptu; za funkce odpovídám od architektury UI po Node.js API, Docker, CI/CD a produkci. Autor ECMact, open-source UI knihovny nad nativními Web Components.",
-    "ctaContact": "Kontaktujte mě",
-    "ctaExperience": "Zobrazit zkušenosti",
-    "ctaResume": "Stáhnout životopis",
-    "basedIn": "Působím v",
-    "operator": "operator",
-    "available": "K dispozici",
+    "headlineAccent": "a cestování.",
+    "subhead": "Hlavně React a TypeScript, také Svelte a Node.js. Funkci dovedu od rozhraní přes API a Docker až do produkce. Autor ECMact.",
+    "ctaContact": "Napsat mi",
+    "ctaExperience": "Zkušenosti",
+    "ctaResume": "Životopis (PDF)",
+    "basedIn": "Žiji v",
+    "operator": "portrét",
+    "available": "Volný",
     "focusLabel": "Zaměření",
-    "focusValue": "Frontend · Platforma · DevOps",
+    "focusValue": "Frontend · Backend · DevOps",
     "metaTags": [
       "React",
       "TypeScript",
       "Svelte",
       "Node.js",
-      "Odpovědnost za produkci"
+      "DevOps"
     ]
   },
   "work": {
-    "eyebrow": "Čemu se věnuji",
-    "title": "Frontend s",
-    "titleAccent": "reálnou odpovědností",
-    "description": "Pracuji napříč rozhraním, architekturou a dodávkou do produkce - od sdílených UI platforem a monorepozitářů po API, CI/CD, Kubernetes a release procesy.",
+    "eyebrow": "Co dělám",
+    "title": "Na čem",
+    "titleAccent": "pracuji",
+    "description": "Rozhraní, architektura pod nimi a cesta do produkce.",
     "items": [
       {
-        "title": "Frontendová platforma",
-        "body": "Monorepozitáře na pnpm a Turborepo, sdílené UI balíčky, design systémy a migrace živých produktů, postavené tak, aby se daly udržovat roky."
+        "title": "Frontendové platformy",
+        "body": "Monorepozitáře na pnpm a Turborepo, sdílené UI balíčky, design systémy, migrace živých produktů."
       },
       {
-        "title": "Fintech, krypto a cestování",
-        "body": "Rozhraní směnáren, peněženek, plateb, rezervací a účetnictví, kde přehlednost a spolehlivost přímo ovlivňují uživatele a peníze."
+        "title": "Fintech, krypto, cestování",
+        "body": "Rozhraní směnáren, peněženek, plateb, rezervací a účetnictví."
       },
       {
-        "title": "Odpovědnost za produkci",
-        "body": "CI/CD, Docker, Kubernetes, Traefik, Nginx, monitoring a release procesy. Dodávka a infrastruktura jsou součástí produktu, ne problémem někoho jiného."
+        "title": "Dodávka",
+        "body": "CI/CD, Docker, Kubernetes, Traefik, Nginx, monitoring a releasy."
       },
       {
-        "title": "Technické vedení",
-        "body": "Architektura v praxi, code review, rozpad úkolů a mentoring, s důrazem na kvalitu, která tým nezpomaluje."
+        "title": "Vedení týmu",
+        "body": "Architektura, code review, rozpad úkolů a mentoring a k tomu vlastní kód."
       }
     ]
   },
   "experience": {
     "eyebrow": "Zkušenosti",
-    "title": "Na čem jsem",
+    "title": "Kde jsem",
     "titleAccent": "pracoval",
-    "description": "Fintech, krypto, cestování, SaaS a výuka programování - obvykle v rolích, kde jsem měl na starosti frontend i systémy kolem něj.",
-    "highlights": "Hlavní zkušenosti",
-    "fullHistory": "Celá historie",
-    "flagship": "Hlavní role",
+    "description": "Produktové firmy, freelance projekty a výuka.",
+    "highlights": "Hlavní",
+    "fullHistory": "Všechny role",
+    "flagship": "Hlavní projekt",
     "earlier": "{{count}} dřívějších rolí",
     "roles": [
       {
         "title": "Full-Stack & DevOps Engineer",
         "summary": [
-          "Full-stack a DevOps práce napříč travel-tech portfoliem ASIANA: nová rezervační platforma letim.cz na SvelteKit a Svelte 5 s Express 5, Prisma, PostgreSQL a Redis, vedle starších aplikací na Angularu a NgRx.",
-          "Letuška CMS pro čtyři cestovní weby, MPIS administrace a API pro okamžité vyhledávání Amadeus, release pipeline na GitLab CI, Dockeru a Kubernetes a weby ve Webflow s automatizacemi v Zapieru."
+          "letim.cz, nová rezervační platforma na SvelteKit, Express 5, Prisma, PostgreSQL a Redis, vedle starších aplikací na Angularu.",
+          "Letuška CMS, administrace MPIS pro Amadeus, release pipeline na GitLab CI a Kubernetes, weby ve Webflow."
         ]
       },
       {
         "title": "Mobile Engineer",
         "summary": [
-          "Offline aplikace pro rozhodčí (projekt pod NDA): rozhodčí hodnotí na tabletech bez internetu a výsledky se synchronizují později. Expo, React Native, React 19, striktní TypeScript a lokální SQLite."
+          "Offline aplikace pro rozhodčí na tabletech, pod NDA: Expo, React Native, TypeScript, SQLite."
         ]
       },
       {
         "title": "Full-Stack Engineer · Freelance",
         "summary": [
-          "VýpisFlow jsem postavil od nuly: výpisy 20 českých a zahraničních bank se mění na importy POHODA XML, MultiCash a ABO/GPC přímo v prohlížeči a PDF se nikam nenahrávají.",
-          "Kontrola zůstatků, Vitest matice 165 kombinací banky, měny a exportu, tarify přes Stripe a sdílené týmy na Cloudflare Pages a D1. Nyní údržba a podpora."
+          "Postaveno od nuly: bankovní výpisy na soubory POHODA, MultiCash a ABO/GPC přímo v prohlížeči.",
+          "165 otestovaných kombinací banky, měny a exportu; Stripe, Cloudflare Pages a D1. Nyní podpora."
         ]
       },
       {
-        "title": "Frontend Team Lead / Senior Frontend Engineer · Freelance",
+        "title": "Frontend Team Lead · Freelance",
         "summary": [
-          "Vedl jsem tříčlenný frontendový tým a sám psal kód: architektura, code review, rozpad úkolů a technická rozhodnutí.",
-          "Monorepozitář na React 19, Vite a pnpm/Turborepo s mobile-first zákaznickou SPA, back-office aplikací a sdílenou knihovnou @taf/ui v privátním GitLab npm registru."
+          "Vedl jsem tříčlenný frontendový tým a psal kód: architektura, review, rozpad úkolů.",
+          "Monorepozitář na React 19 se zákaznickou SPA, back office a sdílenou knihovnou @taf/ui."
         ]
       },
       {
         "title": "Frontend Engineer · Freelance",
         "summary": [
-          "Web na Next.js 16 a React 19 ve čtyřech jazycích pro pražskou inženýrskou firmu: přístupná galerie projektů, světlé a tmavé téma, validovaný kontaktní formulář s Resend, strukturované SEO a Google Consent Mode."
+          "Web na Next.js 16 ve čtyřech jazycích pro pražskou inženýrskou firmu."
         ]
       },
       {
         "title": "Frontend Platform Engineer",
         "summary": [
-          "Sám jsem přestavěl celý frontend Simplecoinu, nejstarší české kryptoměnové směnárny: ze starého monolitu na React 17 a Parcel vznikla platforma na React 19, Vite a pnpm/Turborepo se 6 produkčními aplikacemi.",
-          "Každá aplikace je tenký obal nad dvěma balíčky psanými od nuly: @simplecoin/ui (80k+ řádků striktního TypeScriptu, 190+ stránek, 45 Redux slices) a @simplecoin/app-kit. KYC přes Onfido a Sumsub, Trezor, grafy v reálném čase, 10 jazyků, 200+ Vitest souborů."
+          "Sám jsem přestavěl frontend nejstarší české kryptoměnové směnárny: 6 produkčních aplikací na React 19, Vite a Turborepo.",
+          "Dva balíčky od nuly: @simplecoin/ui (80k+ řádků, 190+ stránek) a @simplecoin/app-kit."
         ]
       },
       {
         "title": "Platform & Release / DevOps Engineer",
         "summary": [
-          "Převzal jsem dodávku všech webových částí Simplecoinu: multi-host nasazení na Dockeru a Traefiku, GitLab CI/CD pro každou aplikaci, publikace do privátního npm a orchestrace releasů napříč 8 balíčky. Infrastruktura wallet-daemonů s přístupem operátorů přes SSH, Tailscale a Teleport."
+          "Nasazení na Dockeru a Traefiku, GitLab CI/CD pro každou aplikaci, privátní npm a releasy 8 balíčků; infrastruktura wallet-daemonů."
         ]
       },
       {
         "title": "Android Application Engineer",
         "summary": [
-          "Od nuly jsem postavil aplikaci v Kotlinu a Jetpack Compose, která podepisuje požadavky na kryptotransakce klíči ECDSA (secp256r1) v Android Keystore, se schvalováním přes Room, DataStore, OkHttp a WorkManager. Podepsané APK z GitLab CI, aktualizace v aplikaci a R8 zmenšil velikost o 64 %."
+          "Aplikace v Kotlinu a Compose podepisuje kryptotransakce klíči ECDSA v Android Keystore. R8 zmenšil APK o 64 %."
         ]
       },
       {
         "title": "Infrastructure Team Lead / Acting CTO",
         "summary": [
-          "Vlastnil jsem infrastrukturu fintech platební platformy: Linux, PostgreSQL, Nginx, systemd, runbooky záloh a DR a Angular konzoli operátorů včetně nasazení. Správa identit přes Keycloak a Camunda včetně klíčů DFNS a bezpečnostní monitoring s Wazuh a SIEM."
+          "Linux, PostgreSQL, Nginx, zálohy a DR platební platformy; identity přes Keycloak a Camunda, monitoring ve Wazuh, Angular konzole operátorů."
         ]
       },
       {
         "title": "Lektor a mentor frontendu",
         "summary": [
-          "Učil jsem 18+ skupin: JavaScript, React, HTML, CSS a SCSS, architektura frontendu, ladění a myšlení zaměřené na dodávku."
+          "Učil jsem 18+ skupin JavaScript, React, HTML, CSS, architekturu a ladění."
         ]
       },
       {
-        "title": "Frontend Engineer / Next.js Developer · Freelance",
+        "title": "Next.js Developer · Freelance",
         "summary": [
-          "Marketingový a poptávkový web účetní firmy v češtině, angličtině, ruštině a ukrajinštině: poptávka pro každý balíček, Formik a Yup se serverovou kontrolou, Resend, recenze z Google Sheets, GTM události a nasazení na Vercel přes GitHub Actions."
+          "Marketingový web s poptávkami ve čtyřech jazycích pro účetní firmu: Next.js, Formik, Resend, GTM, Vercel."
         ]
       },
       {
         "title": "Lektor backendu a autor kurzu",
         "summary": [
-          "Vytvořil a vyučoval jsem praktický kurz Node.js postavený kolem jedné celé aplikace: streamy, event-driven architektura, Express, PostgreSQL, MongoDB, autentizace, sockety, e-mailové procesy a nasazení do cloudu."
+          "Napsal a učil jsem kurz Node.js: Express, PostgreSQL, MongoDB, autentizace, sockety, nasazení."
         ]
       },
       {
         "title": "Full-Stack Web Developer",
         "summary": [
-          "Postavil a udržoval jsem platformu pro řízení pracovníků a mezd na React, Node.js, Express a MongoDB: JWT autentizace, role administrátora a uživatele, vícejazyčné UI, integrace externích API a výpočet mezd."
+          "Platforma pro řízení pracovníků a mezd na React, Express a MongoDB: role, JWT, více jazyků, výpočet mezd."
         ]
       }
     ]
   },
   "caseStudies": {
-    "eyebrow": "Vybrané projekty",
-    "title": "Tři projekty s",
-    "titleAccent": "reálnou odpovědností",
-    "description": "Přestavba platformy, produkt od nuly a open-source knihovna - každý s jedním jasným vlastníkem.",
-    "whatItTook": "Co bylo potřeba",
+    "eyebrow": "Projekty",
+    "title": "Vybrané",
+    "titleAccent": "projekty",
+    "description": "Přestavba platformy, produkt od nuly a open-source knihovna.",
+    "whatItTook": "Co to zahrnovalo",
     "items": [
       {
-        "kicker": "Od monolitu k platformě",
-        "title": "Přestavba živé kryptoměnové směnárny na platformu šesti aplikací",
-        "lede": "Jeden inženýr, starý monolit a produkt, který běžel dál.",
-        "body": "Jako jediný frontendový inženýr Simplecoinu, nejstarší české kryptoměnové směnárny, jsem starý monolit na React 17 a Parcel proměnil v platformu na React 19, Vite a pnpm/Turborepo. Směnárna, peněženka, SEO landing, stránka údržby, design book a přehled verzí balíčků jsou tenké obaly nad dvěma balíčky, které jsem navrhl a napsal od nuly.",
+        "kicker": "Platforma",
+        "title": "Simplecoin: šest aplikací na dvou balíčcích",
+        "lede": "Starý frontend směnárny přestavěný jedním inženýrem.",
+        "body": "Nejstarší česká kryptoměnová směnárna běžela na monolitu s React 17 a Parcel. Teď jsou směnárna, peněženka, landing, stránka údržby, design book a přehled verzí tenké obaly nad dvěma balíčky na React 19, Vite a Turborepo.",
         "did": [
-          "@simplecoin/ui: 80k+ řádků striktního TypeScriptu, ~1 700 modulů, 190+ stránek a 45 Redux slices",
-          "@simplecoin/app-kit: nová aplikace je konfigurační soubor, ne kódová základna",
-          "KYC, Trezor, grafy v reálném čase, 10 jazyků, 200+ Vitest souborů a verzované releasy"
+          "@simplecoin/ui: 80k+ řádků striktního TypeScriptu, 190+ stránek, 45 Redux slices",
+          "@simplecoin/app-kit: nová aplikace je konfigurační soubor",
+          "KYC, Trezor, grafy v reálném čase, 10 jazyků, 200+ testovacích souborů"
         ]
       },
       {
-        "kicker": "B2B od nuly",
-        "title": "VýpisFlow: bankovní výpisy na účetní importy přímo v prohlížeči",
-        "lede": "Finanční dokumenty, které neopustí počítač uživatele.",
-        "body": "B2B nástroj, který jsem od nuly postavil pro účetní firmu. Čte výpisy 20 českých a zahraničních bank a platebních služeb - PDF, CAMT.053, MT940, ABO/GPC a CSV - kontroluje každý zůstatek a vytváří soubory POHODA XML, MultiCash a ABO/GPC. Parsování i validace běží v prohlížeči, takže se PDF nikam nenahrávají.",
+        "kicker": "Od nuly",
+        "title": "VýpisFlow: bankovní výpisy do POHODY",
+        "lede": "Zpracování a kontrola v prohlížeči; PDF se nikam nenahrávají.",
+        "body": "Výpisy 20 bank a platebních služeb v PDF, CAMT.053, MT940, ABO/GPC a CSV se mění na soubory POHODA XML, MultiCash a ABO/GPC. Každý zůstatek se před exportem kontroluje.",
         "did": [
-          "Parsery pro jednotlivé banky, kontrola zůstatků a Vitest matice 165 kombinací banky, měny a exportu",
-          "Souhrn validace a úplný záznam extrakce a generování v každém ZIPu",
-          "Tarify přes Stripe, sdílené týmy, Clerk, Cloudflare Pages a D1 a 89 releasů přes GitLab CI"
+          "Parsery pro jednotlivé banky a kontrola zůstatků",
+          "Vitest matice 165 kombinací banky, měny a exportu",
+          "Tarify přes Stripe, Clerk, Cloudflare Pages a D1, 89 releasů"
         ]
       },
       {
         "kicker": "Open source",
-        "title": "ECMact: reaktivní UI knihovna nad nativními Web Components",
-        "lede": "Vkládatelné widgety v čistém TypeScriptu, bez závislostí a bez kompilátoru.",
-        "body": "ECMact skládá stránky z volání funkcí, která vracejí skutečné DOM elementy, a signály tyto elementy udržují aktuální. Nemá virtuální DOM, šablonovací jazyk ani build krok, na kterém by knihovna závisela. Widgety dostávají izolované styly, typované atributy a jeden script tag.",
+        "title": "ECMact: UI nad nativními Web Components",
+        "lede": "Signály a typované props. Bez závislostí, bez kompilátoru.",
+        "body": "Stránky se skládají z volání funkcí, která vracejí skutečné DOM elementy, a signály je udržují aktuální. Widget je jeden script tag s izolovanými styly.",
         "did": [
-          "Signály, typované props a Shadow DOM bez runtime závislostí",
-          "Generátor create-ecmact a dokumentace v angličtině a ruštině s živými příklady",
-          "Pohání em-spotify-widget, moje živé Spotify widgety pro weby a GitHub README"
+          "Signály, typované props a Shadow DOM bez závislostí",
+          "create-ecmact a dokumentace v angličtině a ruštině",
+          "Pohání em-spotify-widget, přehrávač v patičce tohoto webu"
         ]
       }
     ]
   },
   "skills": {
-    "eyebrow": "Dovednosti",
-    "title": "Stack připravený pro",
-    "titleAccent": "produkci",
-    "description": "Technologie jsou rozdělené podle toho, jak je používám v reálných systémech - od frontendu a API po infrastrukturu, bezpečnost, testování a mobilní vývoj.",
+    "eyebrow": "Technologie",
+    "title": "Moje",
+    "titleAccent": "technologie",
+    "description": "Seřazené podle toho, kde je používám.",
     "technologies": "Technologie",
     "clusters": "Oblasti",
     "clusterLabels": [
@@ -222,34 +221,34 @@
     ]
   },
   "approach": {
-    "eyebrow": "Jak pracuji",
-    "title": "Jasná rozhodnutí ve složitých",
-    "titleAccent": "systémech",
+    "eyebrow": "Principy",
+    "title": "Jak",
+    "titleAccent": "pracuji",
     "paragraphs": [
-      "Nejlépe pracuji v produktech, kde je systém už složitý, odpovědnost není jasně rozdělená a tým potřebuje někoho, kdo do práce vnese strukturu. Dávám přednost přímé komunikaci, praktickým rozhodnutím a jasné odpovědnosti před zbytečným procesem.",
-      "Pohybuji se mezi produktovým UX, frontendovou architekturou, API kontrakty, deployment workflow a řešením incidentů. Důležitější než samotné nástroje je pro mě to, aby celý systém fungoval jako celek."
+      "Funkci dovedu od rozhraní a API kontraktu až po nasazení a monitoring.",
+      "Přímá komunikace a jasní vlastníci místo zbytečného procesu."
     ],
-    "quote": "Největší přínos mám ve chvíli, kdy produkt už běží, systém je složitý a tým potřebuje více struktury bez ztráty tempa.",
+    "quote": "Vydat, sledovat v produkci, zlepšit.",
     "principles": [
       {
-        "title": "Vnést strukturu",
-        "body": "Největší přínos mám tam, kde je systém složitý a potřebuje jasnější hranice, odpovědnost a směr bez zpomalování vývoje."
+        "title": "Struktura",
+        "body": "Jasné hranice a vlastníci v systému, který se rozrostl."
       },
       {
-        "title": "Odpovědnost za celý proces",
-        "body": "Sleduji celou cestu od komponenty a API kontraktu přes deployment a monitoring až po výslednou zkušenost uživatele."
+        "title": "Celá cesta",
+        "body": "Od komponenty a API kontraktu po nasazení, monitoring a uživatele."
       },
       {
-        "title": "Dodat a dál zlepšovat",
-        "body": "Preferuji dodat funkční řešení, sledovat jeho chování v produkci a průběžně ho zlepšovat."
+        "title": "Vydat, pak zlepšit",
+        "body": "Nejdřív užitečná práce, pak měření v produkci a ladění."
       },
       {
-        "title": "Udržovat systém srozumitelný",
-        "body": "Dávám přednost udržitelným systémům s jasnou logikou před složitostí, která jen působí působivě."
+        "title": "Čitelný kód",
+        "body": "Srozumitelná logika místo chytrých abstrakcí."
       },
       {
-        "title": "Komunikovat přímo",
-        "body": "Jasná rozhodnutí, upřímný stav a viditelná odpovědnost obvykle vyřeší víc než další vrstva procesů."
+        "title": "Otevřený stav",
+        "body": "Rozhodnutí a postup viditelné pro tým."
       }
     ],
     "credentials": {
@@ -259,12 +258,12 @@
     },
     "educationItems": [
       {
-        "degree": "Magisterský titul",
-        "field": "Automatizace a počítačově integrované technologie (specializace 151)"
+        "degree": "Magistr",
+        "field": "Automatizace a počítačově integrované technologie"
       },
       {
-        "degree": "Bakalářský titul",
-        "field": "Automatizace a počítačově integrované technologie (specializace 151)"
+        "degree": "Bakalář",
+        "field": "Automatizace a počítačově integrované technologie (obor 151)"
       }
     ],
     "certItems": [
@@ -285,10 +284,10 @@
       "Čeština"
     ],
     "languageLevels": [
-      "Rodilý mluvčí / bilingvní",
-      "Rodilý mluvčí / bilingvní",
-      "Pracovní znalost",
-      "Základní pracovní znalost"
+      "Rodilý",
+      "Rodilý",
+      "Profesionální",
+      "Základní pracovní"
     ]
   },
   "stats": {
@@ -301,11 +300,11 @@
   },
   "contact": {
     "eyebrow": "Kontakt",
-    "title": "Pojďme probrat",
-    "titleAccent": "váš produkt",
-    "description": "Na plný úvazek pracuji v ASIANA a beru freelance projekty. Napište mi, co stavíte, co nefunguje a kde potřebujete někoho, kdo věc převezme.",
-    "availability": "Otevřený freelance projektům",
-    "directIntro": "Preferujete email? Napište mi přímo a odpovím osobně.",
+    "title": "Napište",
+    "titleAccent": "mi",
+    "description": "Na plný úvazek v ASIANA, volný pro freelance projekty. Popište projekt a co potřebujete.",
+    "availability": "Volný pro freelance projekty",
+    "directIntro": "Nebo napište přímo:",
     "channels": {
       "email": "Email",
       "phone": "Telefon",
@@ -319,34 +318,34 @@
     "email": "Email",
     "company": "Společnost",
     "companyHint": "nepovinné",
-    "opportunity": "Typ spolupráce",
+    "opportunity": "Typ",
     "message": "Zpráva",
     "namePlaceholder": "Jan Novák",
     "emailPlaceholder": "jan@firma.cz",
     "companyPlaceholder": "Společnost / tým",
-    "messagePlaceholder": "Co stavíte a kde bych mohl pomoci?",
+    "messagePlaceholder": "Co stavíte a co potřebujete?",
     "send": "Odeslat zprávu",
     "sending": "Odesílání…",
-    "note": "Použijte formulář nebo mi napište přímo.",
-    "sentTitle": "Zpráva byla odeslána",
-    "sentBody": "Děkuji za zprávu. Dorazila mi do schránky a brzy se vám ozvu.",
-    "sendAnother": "Odeslat další zprávu",
+    "note": "Nebo mi napište e-mail přímo.",
+    "sentTitle": "Zpráva odeslána",
+    "sentBody": "Díky. Odpovím e-mailem.",
+    "sendAnother": "Poslat další",
     "opportunityTypes": [
       {
         "value": "contract",
-        "label": "Kontrakt / Freelance"
+        "label": "Freelance / kontrakt"
       },
       {
         "value": "full_time",
-        "label": "Práce na plný úvazek"
+        "label": "Plný úvazek"
       },
       {
         "value": "tech_lead",
-        "label": "Technical lead role"
+        "label": "Technické vedení"
       },
       {
         "value": "consulting",
-        "label": "Konzultace / Poradenství"
+        "label": "Konzultace"
       },
       {
         "value": "other",
@@ -354,28 +353,27 @@
       }
     ],
     "errors": {
-      "name": "Zadejte prosím své jméno.",
-      "email": "Zadejte platnou emailovou adresu.",
-      "emailRequired": "Emailová adresa je povinná.",
-      "opportunity": "Vyberte prosím typ spolupráce.",
-      "message": "Doplňte prosím více informací, alespoň 10 znaků.",
-      "generic": "Něco se pokazilo. Zkuste to prosím znovu.",
-      "network": "Došlo k chybě sítě. Kontaktujte mě prosím emailem.",
-      "notConfigured": "Emailová služba zatím není nakonfigurovaná."
+      "name": "Zadejte jméno.",
+      "email": "Zadejte platný e-mail.",
+      "emailRequired": "E-mail je povinný.",
+      "opportunity": "Vyberte typ.",
+      "message": "Alespoň 10 znaků.",
+      "generic": "Něco se pokazilo. Zkuste to znovu.",
+      "network": "Chyba sítě. Napište mi e-mail."
     },
-    "openDraft": "Otevřít rozepsaný e-mail",
-    "draftNotice": "Přímé odeslání není dostupné. Zprávu můžete odeslat z e-mailové aplikace."
+    "openDraft": "Otevřít koncept e-mailu",
+    "draftNotice": "Formulář teď nemůže odeslat zprávu. Otevřete koncept v e-mailové aplikaci."
   },
   "footer": {
-    "tagline": "Stavím frontendové platformy, fintech a cestovní produkty a systémy, které je dostávají do produkce.",
+    "tagline": "Full-stack a DevOps inženýr v Praze.",
     "navigate": "Navigace",
     "direct": "Kontakt",
     "resume": "Životopis (PDF)",
     "backToTop": "Zpět nahoru",
-    "rights": "Vytvořeno v Next.js."
+    "rights": "Postaveno na Next.js."
   },
   "seo": {
     "title": "Alexander Priadchenko - Full-Stack & DevOps Engineer",
-    "description": "Full-stack a DevOps inženýr: React, TypeScript, Svelte, Node.js, monorepozitáře, CI/CD a produkční systémy pro fintech, krypto a cestování."
+    "description": "Full-stack a DevOps inženýr v Praze: React, TypeScript, Svelte, Node.js, CI/CD. Fintech, krypto a cestování."
   }
 }

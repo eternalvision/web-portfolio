@@ -65,7 +65,7 @@ const handler = () =>
             maxWidth: 820,
           }}
         >
-          Frontend architecture for products that can&rsquo;t afford to feel fragile.
+          Full-stack engineer for fintech, crypto and travel.
         </div>
       </div>
       <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>

@@ -2,206 +2,205 @@
   "nav": {
     "work": "Work",
     "experience": "Experience",
-    "case-studies": "Case studies",
-    "skills": "Skills",
-    "approach": "Approach",
+    "case-studies": "Projects",
+    "skills": "Stack",
+    "approach": "Principles",
     "contact": "Contact",
-    "cta": "Get in touch",
+    "cta": "Contact",
     "menu": "Menu",
-    "themeDark": "Switch to dark theme",
-    "themeLight": "Switch to light theme"
+    "themeDark": "Dark theme",
+    "themeLight": "Light theme"
   },
   "hero": {
-    "badge": "Open to freelance projects",
+    "badge": "Open to freelance",
     "eyebrow": "Full-Stack & DevOps Engineer",
     "headline": [
-      "Frontend architecture for",
-      "products that need",
-      "to stay"
+      "Full-stack engineer",
+      "for fintech, crypto"
     ],
-    "headlineAccent": "reliable.",
-    "subhead": "Full-stack and DevOps engineer for fintech, crypto, travel and SaaS products. Strongest in React and TypeScript; I own features from UI architecture to Node.js APIs, Docker, CI/CD and production. Author of ECMact, an open-source UI library on native Web Components.",
+    "headlineAccent": "and travel.",
+    "subhead": "React and TypeScript first, Svelte and Node.js too. I take a feature from the interface to the API, Docker and the release. Author of ECMact.",
     "ctaContact": "Contact me",
-    "ctaExperience": "View experience",
-    "ctaResume": "Download résumé",
+    "ctaExperience": "Experience",
+    "ctaResume": "Résumé (PDF)",
     "basedIn": "Based in",
-    "operator": "operator",
+    "operator": "portrait",
     "available": "Available",
     "focusLabel": "Focus",
-    "focusValue": "Frontend · Platform · DevOps",
+    "focusValue": "Frontend · Backend · DevOps",
     "metaTags": [
       "React",
       "TypeScript",
       "Svelte",
       "Node.js",
-      "Production ownership"
+      "DevOps"
     ]
   },
   "work": {
     "eyebrow": "What I do",
-    "title": "Frontend work with",
-    "titleAccent": "real ownership",
-    "description": "I work across interface, architecture and production delivery - from shared UI platforms and monorepos to APIs, CI/CD, Kubernetes and release workflows.",
+    "title": "What I",
+    "titleAccent": "work on",
+    "description": "Interfaces, the architecture under them and the path to production.",
     "items": [
       {
-        "title": "Frontend platform engineering",
-        "body": "Monorepos on pnpm and Turborepo, shared UI packages, design systems and migrations of live products, built to stay maintainable for years."
+        "title": "Frontend platforms",
+        "body": "Monorepos on pnpm and Turborepo, shared UI packages, design systems, migrations of live products."
       },
       {
-        "title": "Fintech, crypto and travel products",
-        "body": "Exchange, wallet, payment, booking and accounting interfaces where clarity and reliability directly affect users and money."
+        "title": "Fintech, crypto, travel",
+        "body": "Exchanges, wallets, payments, booking and accounting interfaces."
       },
       {
-        "title": "Production ownership",
-        "body": "CI/CD, Docker, Kubernetes, Traefik, Nginx, monitoring and release workflows. Delivery and infrastructure are part of the product, not someone else's problem."
+        "title": "Delivery",
+        "body": "CI/CD, Docker, Kubernetes, Traefik, Nginx, monitoring and releases."
       },
       {
-        "title": "Technical leadership",
-        "body": "Hands-on architecture, code review, task breakdown and mentoring, with a focus on quality that does not slow the team down."
+        "title": "Team lead",
+        "body": "Architecture, code review, task breakdown and mentoring, while writing code myself."
       }
     ]
   },
   "experience": {
     "eyebrow": "Experience",
-    "title": "What I've",
-    "titleAccent": "built",
-    "description": "Fintech, crypto, travel, SaaS and engineering education - usually in roles where I owned the frontend and the systems around it.",
+    "title": "Where I've",
+    "titleAccent": "worked",
+    "description": "Product companies, freelance projects and teaching.",
     "highlights": "Highlights",
-    "fullHistory": "Full history",
+    "fullHistory": "All roles",
     "flagship": "Flagship",
     "earlier": "{{count}} earlier roles",
     "roles": [
       {
         "title": "Full-Stack & DevOps Engineer",
         "summary": [
-          "Full-stack and DevOps work across ASIANA's travel-tech portfolio: the new SvelteKit and Svelte 5 booking platform letim.cz on Express 5, Prisma, PostgreSQL and Redis, next to legacy Angular and NgRx apps.",
-          "Letuška CMS for four travel sites, an MPIS admin and API for Amadeus instant search, the release pipeline on GitLab CI, Docker and Kubernetes, and Webflow sites with Zapier automations."
+          "letim.cz, the new booking platform on SvelteKit, Express 5, Prisma, PostgreSQL and Redis, next to legacy Angular apps.",
+          "Letuška CMS, the Amadeus MPIS admin, the release pipeline on GitLab CI and Kubernetes, Webflow sites."
         ]
       },
       {
         "title": "Mobile Engineer",
         "summary": [
-          "An offline judging app under NDA: judges score on tablets without internet and results sync later. Expo, React Native, React 19, strict TypeScript and local SQLite."
+          "An offline judging app for tablets, under NDA: Expo, React Native, TypeScript, SQLite."
         ]
       },
       {
         "title": "Full-Stack Engineer · Freelance",
         "summary": [
-          "Built VýpisFlow from scratch: statements of 20 Czech and international banks become POHODA XML, MultiCash and ABO/GPC imports entirely in the browser, and PDFs are never uploaded.",
-          "Balance reconciliation, a Vitest matrix of 165 bank, currency and export combinations, Stripe plans and shared teams on Cloudflare Pages and D1. Now in maintenance and support."
+          "Built from scratch: bank statements to POHODA, MultiCash and ABO/GPC files, in the browser.",
+          "165 tested bank, currency and export combinations; Stripe, Cloudflare Pages and D1. Now in support."
         ]
       },
       {
-        "title": "Frontend Team Lead / Senior Frontend Engineer · Freelance",
+        "title": "Frontend Team Lead · Freelance",
         "summary": [
-          "Led a three-person frontend team hands-on: architecture, code review, task breakdown and technical decisions, while building product features myself.",
-          "A React 19, Vite and pnpm/Turborepo monorepo with a mobile-first customer SPA, a back-office app and the shared @taf/ui library in a private GitLab npm registry."
+          "Led a frontend team of three and wrote code: architecture, review, task breakdown.",
+          "A React 19 monorepo with a customer SPA, a back office and the shared @taf/ui library."
         ]
       },
       {
         "title": "Frontend Engineer · Freelance",
         "summary": [
-          "A Next.js 16 and React 19 site in four languages for a Prague engineering company: an accessible project gallery, light and dark themes, a validated contact form with Resend, structured SEO and Google Consent Mode."
+          "A Next.js 16 site in four languages for a Prague engineering company."
         ]
       },
       {
         "title": "Frontend Platform Engineer",
         "summary": [
-          "Rebuilt the whole frontend of Simplecoin, the oldest Czech crypto exchange, alone: a legacy React 17 and Parcel monolith became a React 19, Vite and pnpm/Turborepo platform of 6 production apps.",
-          "Every app is a thin shell over two packages written from scratch: @simplecoin/ui (80k+ lines of strict TypeScript, 190+ pages, 45 Redux slices) and @simplecoin/app-kit. KYC with Onfido and Sumsub, Trezor, real-time charts, 10 languages, 200+ Vitest files."
+          "Rebuilt the frontend of the oldest Czech crypto exchange alone: 6 production apps on React 19, Vite and Turborepo.",
+          "Two packages from scratch: @simplecoin/ui (80k+ lines, 190+ pages) and @simplecoin/app-kit."
         ]
       },
       {
         "title": "Platform & Release / DevOps Engineer",
         "summary": [
-          "Took over the delivery of every Simplecoin web surface: Docker and Traefik multi-host deployment, per-app GitLab CI/CD, private npm publishing and release orchestration across 8 packages. Wallet-daemon infrastructure with operator access over SSH, Tailscale and Teleport."
+          "Docker and Traefik deployment, per-app GitLab CI/CD, private npm and releases across 8 packages; wallet-daemon infrastructure."
         ]
       },
       {
         "title": "Android Application Engineer",
         "summary": [
-          "Built from scratch a Kotlin and Jetpack Compose app that signs crypto-transaction requests with ECDSA (secp256r1) keys in the Android Keystore, with Room, DataStore, OkHttp and WorkManager approval flows. Signed APKs from GitLab CI, in-app updates, and R8 cut the size by 64%."
+          "A Kotlin and Compose app that signs crypto transactions with ECDSA keys in the Android Keystore. R8 cut the APK by 64%."
         ]
       },
       {
         "title": "Infrastructure Team Lead / Acting CTO",
         "summary": [
-          "Owned the infrastructure of a fintech payment platform: Linux, PostgreSQL, Nginx, systemd, backup and DR runbooks, and the Angular operator console with its deployment. Identity with Keycloak and Camunda, including DFNS keys, and security monitoring with Wazuh and SIEM."
+          "Linux, PostgreSQL, Nginx, backups and DR for a payment platform; Keycloak and Camunda identity, Wazuh monitoring, the Angular operator console."
         ]
       },
       {
-        "title": "Frontend Engineering Educator & Mentor",
+        "title": "Frontend Educator & Mentor",
         "summary": [
-          "Mentored 18+ cohorts through JavaScript, React, HTML, CSS and SCSS, frontend architecture, debugging and delivery-oriented thinking."
+          "Taught 18+ groups JavaScript, React, HTML, CSS, architecture and debugging."
         ]
       },
       {
-        "title": "Frontend Engineer / Next.js Developer · Freelance",
+        "title": "Next.js Developer · Freelance",
         "summary": [
-          "A marketing and enquiry site for an accounting firm in Czech, English, Russian and Ukrainian: an enquiry flow per package, Formik and Yup with server checks, Resend, reviews from Google Sheets, GTM lead events and GitHub Actions deploys to Vercel."
+          "A marketing site with enquiries in four languages for an accounting firm: Next.js, Formik, Resend, GTM, Vercel."
         ]
       },
       {
-        "title": "Backend Engineering Educator & Course Author",
+        "title": "Backend Educator & Course Author",
         "summary": [
-          "Created and taught a practical Node.js course built around one full application: streams, event-driven architecture, Express, PostgreSQL, MongoDB, authentication, sockets, email workflows and cloud deployment."
+          "Wrote and taught a Node.js course: Express, PostgreSQL, MongoDB, authentication, sockets, deployment."
         ]
       },
       {
         "title": "Full-Stack Web Developer",
         "summary": [
-          "Built and maintained a workforce and payroll platform on React, Node.js, Express and MongoDB: JWT authentication, admin and user roles, a multilingual UI, external API integrations and payroll calculation."
+          "A workforce and payroll platform on React, Express and MongoDB: roles, JWT, several languages, payroll calculation."
         ]
       }
     ]
   },
   "caseStudies": {
-    "eyebrow": "Selected work",
-    "title": "Three projects with",
-    "titleAccent": "real responsibility",
-    "description": "A platform rebuild, a product built from scratch and an open-source library - each with one clear owner.",
-    "whatItTook": "What was involved",
+    "eyebrow": "Projects",
+    "title": "Selected",
+    "titleAccent": "projects",
+    "description": "A platform rebuild, a product from scratch and an open-source library.",
+    "whatItTook": "What it included",
     "items": [
       {
-        "kicker": "Legacy to platform",
-        "title": "Rebuilding a live crypto exchange into a platform of six apps",
-        "lede": "One engineer, a legacy monolith and a product that kept running.",
-        "body": "As the only frontend engineer of Simplecoin, the oldest Czech crypto exchange, I turned a legacy React 17 and Parcel monolith into a React 19, Vite and pnpm/Turborepo platform. Exchange, wallet, SEO landing, maintenance page, design book and a package-versions dashboard are thin shells over two packages I designed and wrote from scratch.",
+        "kicker": "Platform",
+        "title": "Simplecoin: six apps on two shared packages",
+        "lede": "A legacy exchange frontend, rebuilt by one engineer.",
+        "body": "The oldest Czech crypto exchange ran on a React 17 and Parcel monolith. Now exchange, wallet, landing, maintenance page, design book and a versions dashboard are thin shells over two packages on React 19, Vite and Turborepo.",
         "did": [
-          "@simplecoin/ui: 80k+ lines of strict TypeScript, ~1,700 modules, 190+ pages and 45 Redux slices",
-          "@simplecoin/app-kit: a new app is a config file, not a codebase",
-          "KYC, Trezor, real-time charts, 10 languages, 200+ Vitest files and versioned releases"
+          "@simplecoin/ui: 80k+ lines of strict TypeScript, 190+ pages, 45 Redux slices",
+          "@simplecoin/app-kit: a new app is a config file",
+          "KYC, Trezor, live charts, 10 languages, 200+ test files"
         ]
       },
       {
-        "kicker": "B2B from scratch",
-        "title": "VýpisFlow: bank statements to accounting imports, in the browser",
-        "lede": "Financial documents that never leave the user's machine.",
-        "body": "A B2B tool I built from scratch for an accounting firm. It reads statements of 20 Czech and international banks and payment services - PDF, CAMT.053, MT940, ABO/GPC and CSV - checks every balance and produces POHODA XML, MultiCash and ABO/GPC files. Parsing and validation run in the browser, so PDFs are never uploaded.",
+        "kicker": "From scratch",
+        "title": "VýpisFlow: bank statements to POHODA",
+        "lede": "Parsed and checked in the browser; PDFs are never uploaded.",
+        "body": "Statements of 20 banks and payment services in PDF, CAMT.053, MT940, ABO/GPC and CSV become POHODA XML, MultiCash and ABO/GPC files. Every balance is checked before export.",
         "did": [
-          "Per-bank parsers, balance reconciliation and a Vitest matrix of 165 bank, currency and export combinations",
-          "A validation summary and a full trace of extraction and generation in every ZIP",
-          "Stripe plans, shared teams, Clerk, Cloudflare Pages and D1, and 89 releases through GitLab CI"
+          "Per-bank parsers and balance reconciliation",
+          "A Vitest matrix of 165 bank, currency and export combinations",
+          "Stripe plans, Clerk, Cloudflare Pages and D1, 89 releases"
         ]
       },
       {
         "kicker": "Open source",
-        "title": "ECMact: a reactive UI library on native Web Components",
-        "lede": "Embeddable widgets in plain TypeScript, with no dependencies and no compiler.",
-        "body": "ECMact builds pages from function calls that return real DOM elements, and signals keep those elements up to date. There is no virtual DOM, no template language and no build step the library depends on. Widgets get isolated styles, typed attributes and one script tag.",
+        "title": "ECMact: UI on native Web Components",
+        "lede": "Signals and typed props. No dependencies, no compiler.",
+        "body": "Pages are built from function calls that return real DOM elements, and signals keep them up to date. A widget is one script tag with isolated styles.",
         "did": [
-          "Signals, typed props and Shadow DOM with zero runtime dependencies",
-          "create-ecmact scaffolder and documentation in English and Russian with live examples",
-          "Powers em-spotify-widget, my live Spotify widgets for sites and GitHub READMEs"
+          "Signals, typed props and Shadow DOM, zero dependencies",
+          "create-ecmact and docs in English and Russian",
+          "Powers em-spotify-widget, the player in this footer"
         ]
       }
     ]
   },
   "skills": {
-    "eyebrow": "Skills",
-    "title": "A stack built for",
-    "titleAccent": "production",
-    "description": "These tools are grouped by how I use them in real systems - from frontend and APIs to infrastructure, security, testing and mobile.",
+    "eyebrow": "Stack",
+    "title": "The",
+    "titleAccent": "stack",
+    "description": "Grouped by where I use it.",
     "technologies": "Technologies",
     "clusters": "Areas",
     "clusterLabels": [
@@ -222,34 +221,34 @@
     ]
   },
   "approach": {
-    "eyebrow": "How I work",
-    "title": "Clear decisions in complex",
-    "titleAccent": "systems",
+    "eyebrow": "Principles",
+    "title": "How I",
+    "titleAccent": "work",
     "paragraphs": [
-      "I work best in products where the system is already complex, ownership is unclear and the team needs someone to bring structure. I prefer direct communication, practical decisions and clear responsibility over unnecessary process.",
-      "I am comfortable moving between product UX, frontend architecture, API contracts, deployment workflows and incident response. I care more about connecting the whole system than collecting isolated tools."
+      "I take a feature from the interface and the API contract to deployment and monitoring.",
+      "Direct communication and clear owners over extra process."
     ],
-    "quote": "I am most useful when the product is already moving, the system is complex and the team needs structure without losing delivery speed.",
+    "quote": "Ship it, watch it in production, improve it.",
     "principles": [
       {
-        "title": "Bring structure",
-        "body": "I am most useful when a system is already complex and needs clearer boundaries, ownership and direction without slowing delivery."
+        "title": "Structure",
+        "body": "Clear boundaries and owners in a system that has grown complex."
       },
       {
-        "title": "Own the full path",
-        "body": "I look at the full path from component and API contract to deployment, monitoring and the final user experience."
+        "title": "The whole path",
+        "body": "From component and API contract to deployment, monitoring and the user."
       },
       {
-        "title": "Deliver and improve",
-        "body": "I prefer shipping useful work, measuring how it behaves in production and improving it continuously."
+        "title": "Ship, then improve",
+        "body": "Useful work first, then measure it in production and refine."
       },
       {
-        "title": "Keep systems understandable",
-        "body": "I value maintainable systems with clear logic over complexity that only looks impressive."
+        "title": "Plain code",
+        "body": "Readable logic over clever abstractions."
       },
       {
-        "title": "Communicate directly",
-        "body": "Clear decisions, honest status and visible ownership usually solve more problems than extra process."
+        "title": "Open status",
+        "body": "Decisions and progress visible to the team."
       }
     ],
     "credentials": {
@@ -260,7 +259,7 @@
     "educationItems": [
       {
         "degree": "Master's degree",
-        "field": "Automation and Computer-Integrated Technologies (specialty 151)"
+        "field": "Automation and Computer-Integrated Technologies"
       },
       {
         "degree": "Bachelor's degree",
@@ -285,9 +284,9 @@
       "Czech"
     ],
     "languageLevels": [
-      "Native / Bilingual",
-      "Native / Bilingual",
-      "Professional working",
+      "Native",
+      "Native",
+      "Professional",
       "Limited working"
     ]
   },
@@ -301,11 +300,11 @@
   },
   "contact": {
     "eyebrow": "Contact",
-    "title": "Let's talk about the",
-    "titleAccent": "product",
-    "description": "I work full-time at ASIANA and take on freelance projects. Tell me what you are building, what is not working and where you need ownership.",
+    "title": "Get in",
+    "titleAccent": "touch",
+    "description": "Full-time at ASIANA, open to freelance projects. Describe the project and what you need.",
     "availability": "Open to freelance projects",
-    "directIntro": "Prefer email? Contact me directly and I will reply personally.",
+    "directIntro": "Or write directly:",
     "channels": {
       "email": "Email",
       "phone": "Phone",
@@ -319,26 +318,26 @@
     "email": "Email",
     "company": "Company",
     "companyHint": "optional",
-    "opportunity": "Opportunity",
+    "opportunity": "Type",
     "message": "Message",
     "namePlaceholder": "Jane Doe",
     "emailPlaceholder": "jane@company.com",
     "companyPlaceholder": "Company / team",
-    "messagePlaceholder": "What are you building and where could I help?",
+    "messagePlaceholder": "What are you building and what do you need?",
     "send": "Send message",
     "sending": "Sending…",
-    "note": "Use the form or email me directly.",
+    "note": "Or email me directly.",
     "sentTitle": "Message sent",
-    "sentBody": "Thanks for reaching out. Your message is in my inbox and I will get back to you soon.",
+    "sentBody": "Thanks. I'll reply by email.",
     "sendAnother": "Send another",
     "opportunityTypes": [
       {
         "value": "contract",
-        "label": "Contract / Freelance"
+        "label": "Freelance / contract"
       },
       {
         "value": "full_time",
-        "label": "Full-time role"
+        "label": "Full-time"
       },
       {
         "value": "tech_lead",
@@ -346,7 +345,7 @@
       },
       {
         "value": "consulting",
-        "label": "Consulting / Advisory"
+        "label": "Consulting"
       },
       {
         "value": "other",
@@ -354,20 +353,19 @@
       }
     ],
     "errors": {
-      "name": "Please enter your name.",
-      "email": "Please enter a valid email address.",
-      "emailRequired": "An email address is required.",
-      "opportunity": "Please select an opportunity type.",
-      "message": "Please add a little more detail (at least 10 characters).",
-      "generic": "Something went wrong. Please try again.",
-      "network": "Network error. Please contact me by email.",
-      "notConfigured": "The email service is not configured yet."
+      "name": "Enter your name.",
+      "email": "Enter a valid email.",
+      "emailRequired": "Email is required.",
+      "opportunity": "Choose a type.",
+      "message": "At least 10 characters.",
+      "generic": "Something went wrong. Try again.",
+      "network": "Network error. Email me directly."
     },
     "openDraft": "Open email draft",
-    "draftNotice": "Direct delivery is unavailable. Open your email app to send this draft."
+    "draftNotice": "The form can't send right now. Open the draft in your email app."
   },
   "footer": {
-    "tagline": "Building frontend platforms, fintech and travel products, and the systems that ship them.",
+    "tagline": "Full-stack and DevOps engineer in Prague.",
     "navigate": "Navigate",
     "direct": "Direct",
     "resume": "Résumé (PDF)",
@@ -376,6 +374,6 @@
   },
   "seo": {
     "title": "Alexander Priadchenko - Full-Stack & DevOps Engineer",
-    "description": "Full-stack and DevOps engineer working with React, TypeScript, Svelte, Node.js, monorepos, CI/CD and production systems for fintech, crypto and travel."
+    "description": "Full-stack and DevOps engineer in Prague: React, TypeScript, Svelte, Node.js, CI/CD. Fintech, crypto and travel."
   }
 }
