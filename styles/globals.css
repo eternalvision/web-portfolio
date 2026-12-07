@@ -451,10 +451,6 @@ body {
   filter: grayscale(0.35) contrast(1.05) brightness(0.9);
 }
 
-.portrait-cold {
-  filter: grayscale(0.35) contrast(1.05) brightness(0.9);
-}
-
 .portrait-veil {
   position: absolute;
   inset: 0;
@@ -812,20 +808,32 @@ select.input {
 
 /* Signature motion: headlines widen from condensed as they enter, and breathe wider on hover. */
 .js .reveal:not(.in) > .display {
-  font-stretch: 70%;
+  font-stretch: 96%;
 }
 
-.display:hover {
-  font-stretch: 128%;
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .reveal > .display:hover {
+    font-stretch: 118%;
+  }
 }
 
 .js .hero-title {
   animation: display-widen 1.6s cubic-bezier(0.16, 1, 0.3, 1) 0.2s both;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .js .reveal:not(.in) > .display {
+    font-stretch: 112%;
+  }
+
+  .js .hero-title {
+    animation: none;
+  }
+}
+
 @keyframes display-widen {
   from {
-    font-stretch: 70%;
+    font-stretch: 96%;
   }
 
   to {

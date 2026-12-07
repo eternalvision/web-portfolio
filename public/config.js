@@ -11,6 +11,7 @@ window.config = Object.assign(window.config, {
     linkedin: 'https://www.linkedin.com/in/priadchenko',
     spotify: 'https://open.spotify.com/user/31csja3bnd7oq3igyhi5xauxdceu',
     telegram: 'https://t.me/lxrmpr',
+    instagram: 'https://www.instagram.com/lxrmpr/',
   },
   resendTo: 'al.priadchenko@gmail.com',
   resendFrom: 'Portfolio <onboarding@resend.dev>',

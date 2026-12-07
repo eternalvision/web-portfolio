@@ -24,9 +24,9 @@ export const rgbToOklch = ([r, g, b]: Rgb): [number, number, number] => {
 }
 
 // The most colourful frequent tone of the image: pixels are grouped by hue,
-// and every group is weighted by how many pixels it has and how saturated they are.
+// and every group is weighted by how saturated its pixels are.
 export const pickAccent = (pixels: Uint8ClampedArray): [number, number, number] | null => {
-  const buckets = new Map<number, { weight: number; chroma: number; hue: number }>()
+  const buckets = new Map<number, { weight: number; chroma: number; x: number; y: number }>()
   for (let index = 0; index < pixels.length; index += 4) {
     if ((pixels[index + 3] ?? 0) < 128) {
       continue
@@ -39,14 +39,17 @@ export const pickAccent = (pixels: Uint8ClampedArray): [number, number, number] 
     if (chroma < 0.04 || lightness < 0.2 || lightness > 0.95) {
       continue
     }
-    const key = Math.round(hue / 15)
-    const bucket = buckets.get(key) ?? { weight: 0, chroma: 0, hue: 0 }
+    // 24 buckets of 15 degrees; the modulo keeps reds at 0 and 360 in one bucket.
+    const key = Math.round(hue / 15) % 24
+    const bucket = buckets.get(key) ?? { weight: 0, chroma: 0, x: 0, y: 0 }
+    const radians = (hue * Math.PI) / 180
     bucket.weight += chroma
-    bucket.chroma = Math.max(bucket.chroma, chroma)
-    bucket.hue += hue * chroma
+    bucket.chroma += chroma * chroma
+    bucket.x += Math.cos(radians) * chroma
+    bucket.y += Math.sin(radians) * chroma
     buckets.set(key, bucket)
   }
-  let best: { weight: number; chroma: number; hue: number } | null = null
+  let best: { weight: number; chroma: number; x: number; y: number } | null = null
   for (const bucket of buckets.values()) {
     if (!best || bucket.weight > best.weight) {
       best = bucket
@@ -55,10 +58,13 @@ export const pickAccent = (pixels: Uint8ClampedArray): [number, number, number] 
   if (!best || best.weight < 2) {
     return null
   }
+  // Circular mean of the hue and the chroma-weighted mean chroma of the winning bucket.
+  const hue = (Math.atan2(best.y, best.x) * 180) / Math.PI
+  const meanChroma = best.chroma / best.weight
   // Lightness and chroma are clamped so text and borders in the accent stay readable on #030303.
   const lightness = 0.78
-  const chroma = Math.min(0.14, Math.max(0.06, best.chroma))
-  return [lightness, chroma, best.hue / best.weight]
+  const chroma = Math.min(0.14, Math.max(0.06, meanChroma))
+  return [lightness, chroma, hue < 0 ? hue + 360 : hue]
 }
 
 export const toCss = ([lightness, chroma, hue]: [number, number, number]): string =>

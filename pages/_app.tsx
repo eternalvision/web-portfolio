@@ -30,6 +30,8 @@ const editorial = Instrument_Serif({
   style: 'italic',
   variable: '--font-instrument-serif',
   display: 'swap',
+  // Without this the Latin font's local fallback (Times New Roman) would draw Cyrillic before Cormorant.
+  adjustFontFallback: false,
 })
 
 // Headlines: a variable grotesk whose width axis carries the headline animation.
@@ -46,6 +48,7 @@ const editorialCyrillic = Cormorant_Garamond({
   style: 'italic',
   variable: '--font-cormorant',
   display: 'swap',
+  preload: false,
 })
 
 const App = ({ Component, pageProps }: AppProps) => {

@@ -10,24 +10,36 @@ interface NowPlaying {
   track: { id: string; thumbUrl: string | null } | null
 }
 
+const IMAGE_TIMEOUT_MS = 8_000
+
 const readAccent = (url: string): Promise<string | null> =>
   new Promise((resolve) => {
     const image = new Image()
+    const timer = window.setTimeout(() => resolve(null), IMAGE_TIMEOUT_MS)
+    const finish = (value: string | null) => {
+      window.clearTimeout(timer)
+      resolve(value)
+    }
     image.crossOrigin = 'anonymous'
     image.onload = () => {
-      const canvas = document.createElement('canvas')
-      canvas.width = SAMPLE_SIZE
-      canvas.height = SAMPLE_SIZE
-      const context = canvas.getContext('2d', { willReadFrequently: true })
-      if (!context) {
-        resolve(null)
-        return
+      try {
+        const canvas = document.createElement('canvas')
+        canvas.width = SAMPLE_SIZE
+        canvas.height = SAMPLE_SIZE
+        const context = canvas.getContext('2d', { willReadFrequently: true })
+        if (!context) {
+          finish(null)
+          return
+        }
+        context.drawImage(image, 0, 0, SAMPLE_SIZE, SAMPLE_SIZE)
+        const accent = pickAccent(context.getImageData(0, 0, SAMPLE_SIZE, SAMPLE_SIZE).data)
+        finish(accent ? toCss(accent) : null)
+      } catch {
+        // A tainted canvas throws on getImageData.
+        finish(null)
       }
-      context.drawImage(image, 0, 0, SAMPLE_SIZE, SAMPLE_SIZE)
-      const accent = pickAccent(context.getImageData(0, 0, SAMPLE_SIZE, SAMPLE_SIZE).data)
-      resolve(accent ? toCss(accent) : null)
     }
-    image.onerror = () => resolve(null)
+    image.onerror = () => finish(null)
     // A separate cache key: a copy of the cover cached without CORS would taint the canvas.
     image.src = `${url}${url.includes('?') ? '&' : '?'}accent`
   })
@@ -37,34 +49,43 @@ const readAccent = (url: string): Promise<string | null> =>
 export const NowPlayingAccent = () => {
   useEffect(() => {
     const root = document.documentElement
-    let trackId: string | null = null
+    // The track whose accent is applied; it is set only after a result, so a failed read retries.
+    let appliedTrack: string | null | undefined
+    let request = 0
     let cancelled = false
+
+    const apply = (accent: string | null) => {
+      if (accent) {
+        root.style.setProperty('--color-accent', accent)
+      } else {
+        root.style.removeProperty('--color-accent')
+      }
+    }
 
     const update = async () => {
       if (document.hidden) {
         return
       }
+      const current = ++request
       try {
         const response = await fetch(NOW_PLAYING_URL, { cache: 'no-store' })
         const data = (await response.json()) as NowPlaying
         const track = data.state === 'playing' ? data.track : null
-        if (track?.id === trackId) {
+        const trackId = track?.id ?? null
+        if (trackId === appliedTrack) {
           return
         }
-        trackId = track?.id ?? null
         const accent = track?.thumbUrl ? await readAccent(track.thumbUrl) : null
-        if (cancelled) {
+        // A newer request or an unmount wins over this one.
+        if (cancelled || current !== request) {
           return
         }
-        if (accent) {
-          root.style.setProperty('--color-accent', accent)
-          root.dataset.nowPlaying = 'true'
-        } else {
-          root.style.removeProperty('--color-accent')
-          delete root.dataset.nowPlaying
+        apply(accent)
+        if (accent || !track) {
+          appliedTrack = trackId
         }
       } catch {
-        // The widget is optional decoration; keep the default accent.
+        // The widget is optional decoration; keep the current accent and retry on the next tick.
       }
     }
 

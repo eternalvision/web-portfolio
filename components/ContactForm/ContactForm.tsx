@@ -94,7 +94,7 @@ export const ContactForm = () => {
           )?.label
           const subject = encodeURIComponent(opportunity ?? t('nav.contact'))
           const body = encodeURIComponent(
-            [values.name, values.email, values.company, '', values.message].join('\n'),
+            [values.name, values.email, values.company, '', values.message].join('\r\n'),
           )
           setDraft(`mailto:${getConfig().email}?subject=${subject}&body=${body}`)
           setStatus('idle')

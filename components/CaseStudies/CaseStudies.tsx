@@ -1,5 +1,5 @@
 import { Boxes, FileSpreadsheet, GitBranch, type LucideIcon } from 'lucide-react'
-import { useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { motion, useReducedMotion, useScroll, useTransform, type MotionValue } from 'framer-motion'
 import { useTranslation } from 'next-i18next/pages'
 import { CASE_STUDIES } from '@constants/site'
@@ -97,6 +97,19 @@ const Panel = ({
   )
 }
 
+// The stack needs cards shorter than the viewport, which only holds from the lg breakpoint.
+const useIsLarge = () => {
+  const [large, setLarge] = useState(false)
+  useEffect(() => {
+    const query = window.matchMedia('(min-width: 1024px)')
+    const update = () => setLarge(query.matches)
+    update()
+    query.addEventListener('change', update)
+    return () => query.removeEventListener('change', update)
+  }, [])
+  return large
+}
+
 // Each card sticks under the nav and the next one slides over it; the cards below shrink a little,
 // so the three studies read as a stack of pages.
 const StackedCard = ({
@@ -111,13 +124,14 @@ const StackedCard = ({
   children: React.ReactNode
 }) => {
   const reduce = useReducedMotion()
+  const isLarge = useIsLarge()
   const start = index / total
   const scale = useTransform(progress, [start, 1], [1, 1 - (total - 1 - index) * 0.04])
   return (
-    <div className="sticky" style={{ top: `${6 + index * 1.25}rem` }}>
+    <div className="lg:sticky" style={{ top: `${6 + index * 1.25}rem` }}>
       <motion.div
         className="rounded-[24px] bg-bg"
-        style={reduce ? undefined : { scale, transformOrigin: 'top center' }}
+        style={reduce || !isLarge ? undefined : { scale, transformOrigin: 'top center' }}
       >
         {children}
       </motion.div>
