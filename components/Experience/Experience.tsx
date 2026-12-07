@@ -1,5 +1,5 @@
-import { useRef, useState } from 'react'
-import { motion, useScroll, useSpring } from 'framer-motion'
+import { useEffect, useRef, useState } from 'react'
+import { AnimatePresence, motion, useScroll, useSpring } from 'framer-motion'
 import { MapPin } from 'lucide-react'
 import { useTranslation } from 'next-i18next/pages'
 import { ROLES, type RoleMeta } from '@constants/site'
@@ -52,7 +52,7 @@ const TimelineRow = ({
   const isFlagship = role.tier === 'flagship'
   const isFeatured = role.tier === 'featured'
   return (
-    <div className="group relative pl-10">
+    <div className="group relative pl-10" data-year={role.start.slice(-4)}>
       <span className="absolute left-0 top-6 grid h-[19px] w-[19px] place-items-center">
         {isFlagship && (
           <span className="absolute h-[11px] w-[11px] animate-ping rounded-full bg-accent/50" />
@@ -130,6 +130,24 @@ export const Experience = () => {
     return copy ? [{ role, copy }] : []
   })
   const visible = showAll ? indexed : indexed.filter((r) => r.role.tier !== 'standard')
+  const [year, setYear] = useState(indexed[0]?.role.start.slice(-4) ?? '')
+
+  // The year column follows the role that sits in the upper part of the viewport.
+  useEffect(() => {
+    const rows = railRef.current?.querySelectorAll<HTMLElement>('[data-year]')
+    if (!rows?.length) return
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          const value = (entry.target as HTMLElement).dataset.year
+          if (entry.isIntersecting && value) setYear(value)
+        }
+      },
+      { rootMargin: '-30% 0px -60% 0px' },
+    )
+    rows.forEach((row) => observer.observe(row))
+    return () => observer.disconnect()
+  }, [showAll])
   const hiddenCount = ROLES.length - ROLES.filter((r) => r.tier !== 'standard').length
 
   return (
@@ -153,33 +171,54 @@ export const Experience = () => {
           </div>
         </div>
 
-        <div ref={railRef} className="relative mt-14">
-          <div className="rail absolute bottom-2 left-[9px] top-2 w-px" />
-          <motion.div
-            style={{ scaleY: fill }}
-            className="absolute bottom-2 left-[9px] top-2 w-px origin-top"
-          >
-            <div className="h-full w-full bg-gradient-to-b from-accent via-accent/70 to-transparent" />
-          </motion.div>
-
-          <div className="space-y-3">
-            {visible.map(({ role, copy }) => (
-              <Reveal key={`${role.company}-${role.start}`} y={16}>
-                <TimelineRow role={role} copy={copy} flagshipLabel={t('experience.flagship')} />
-              </Reveal>
-            ))}
+        <div className="mt-10 grid gap-10 lg:grid-cols-[12rem_1fr]">
+          <div aria-hidden className="hidden lg:block">
+            <div className="sticky top-32">
+              <div className="label">{t('experience.eyebrow')}</div>
+              <div className="relative mt-3 h-[5rem] overflow-hidden">
+                <AnimatePresence mode="popLayout" initial={false}>
+                  <motion.span
+                    key={year}
+                    initial={{ y: '100%', opacity: 0 }}
+                    animate={{ y: '0%', opacity: 1 }}
+                    exit={{ y: '-100%', opacity: 0 }}
+                    transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
+                    className="absolute inset-x-0 top-0 font-editorial text-[4.25rem] leading-none text-accent"
+                  >
+                    {year}
+                  </motion.span>
+                </AnimatePresence>
+              </div>
+            </div>
           </div>
-
-          {!showAll && hiddenCount > 0 && (
-            <button
-              type="button"
-              onClick={() => setShowAll(true)}
-              className="group mt-4 flex items-center gap-3 pl-10 text-sm text-ink-3 transition-colors hover:text-ink"
+          <div ref={railRef} className="relative">
+            <div className="rail absolute bottom-2 left-[9px] top-2 w-px" />
+            <motion.div
+              style={{ scaleY: fill }}
+              className="absolute bottom-2 left-[9px] top-2 w-px origin-top"
             >
-              <span className="mono">+ {t('experience.earlier', { count: hiddenCount })}</span>
-              <span className="h-px w-10 bg-line transition-all group-hover:w-16 group-hover:bg-line-2" />
-            </button>
-          )}
+              <div className="h-full w-full bg-gradient-to-b from-accent via-accent/70 to-transparent" />
+            </motion.div>
+
+            <div className="space-y-3">
+              {visible.map(({ role, copy }) => (
+                <Reveal key={`${role.company}-${role.start}`} y={16}>
+                  <TimelineRow role={role} copy={copy} flagshipLabel={t('experience.flagship')} />
+                </Reveal>
+              ))}
+            </div>
+
+            {!showAll && hiddenCount > 0 && (
+              <button
+                type="button"
+                onClick={() => setShowAll(true)}
+                className="group mt-4 flex items-center gap-3 pl-10 text-sm text-ink-3 transition-colors hover:text-ink"
+              >
+                <span className="mono">+ {t('experience.earlier', { count: hiddenCount })}</span>
+                <span className="h-px w-10 bg-line transition-all group-hover:w-16 group-hover:bg-line-2" />
+              </button>
+            )}
+          </div>
         </div>
       </div>
     </section>

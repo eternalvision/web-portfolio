@@ -7,15 +7,6 @@ const projectRoot = dirname(fileURLToPath(import.meta.url))
 
 const nextConfig: NextConfig = {
   i18n: i18nextConfig.i18n,
-  images: {
-    remotePatterns: [
-      {
-        protocol: 'https',
-        hostname: 'spotify-github-profile.kittinanx.com',
-        pathname: '/api/view',
-      },
-    ],
-  },
   poweredByHeader: false,
   reactStrictMode: true,
   typescript: {

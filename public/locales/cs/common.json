@@ -325,18 +325,18 @@
     "messagePlaceholder": "Co stavíte a kde bych mohl pomoci?",
     "send": "Odeslat zprávu",
     "sending": "Odesílání…",
-    "note": "Šifrováno při přenosu · obvykle odpovídám do 48 hodin",
+    "note": "Použijte formulář nebo mi napište přímo.",
     "sentTitle": "Zpráva byla odeslána",
     "sentBody": "Děkuji za zprávu. Dorazila mi do schránky a brzy se vám ozvu.",
     "sendAnother": "Odeslat další zprávu",
     "opportunityTypes": [
       {
-        "value": "full_time",
-        "label": "Práce na plný úvazek"
-      },
-      {
         "value": "contract",
         "label": "Kontrakt / Freelance"
+      },
+      {
+        "value": "full_time",
+        "label": "Práce na plný úvazek"
       },
       {
         "value": "tech_lead",
@@ -360,7 +360,9 @@
       "generic": "Něco se pokazilo. Zkuste to prosím znovu.",
       "network": "Došlo k chybě sítě. Kontaktujte mě prosím emailem.",
       "notConfigured": "Emailová služba zatím není nakonfigurovaná."
-    }
+    },
+    "openDraft": "Otevřít rozepsaný e-mail",
+    "draftNotice": "Přímé odeslání není dostupné. Zprávu můžete odeslat z e-mailové aplikace."
   },
   "footer": {
     "tagline": "Stavím frontendové platformy, fintech a cestovní produkty a systémy, které je dostávají do produkce.",

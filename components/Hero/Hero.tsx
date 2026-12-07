@@ -45,7 +45,7 @@ export const Hero = () => {
               <span className="label">{t('hero.eyebrow')}</span>
             </div>
 
-            <h1 className="display mt-7 text-[clamp(2.5rem,6.4vw,5.1rem)]">
+            <h1 className="display hero-title mt-7">
               {lines.map((line, i) => {
                 const isLast = i === lines.length - 1
 
@@ -107,8 +107,7 @@ export const Hero = () => {
               </a>
               <a
                 href={resumeHref(i18n.language)}
-                target="_blank"
-                rel="noopener noreferrer"
+                download
                 className="link-underline inline-flex items-center gap-1.5 px-1 py-3 text-sm text-ink-2 transition-colors hover:text-ink"
               >
                 <Download className="h-4 w-4" />
