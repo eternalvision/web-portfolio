@@ -20,7 +20,11 @@ export const GlassCard = ({ children, className, spotlight = false }: GlassCardP
   }
 
   return (
-    <div ref={ref} onMouseMove={handleMove} className={cn('glass', spotlight && 'spotlight', className)}>
+    <div
+      ref={ref}
+      onMouseMove={handleMove}
+      className={cn('glass', spotlight && 'spotlight', className)}
+    >
       {children}
     </div>
   )

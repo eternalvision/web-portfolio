@@ -2,6 +2,7 @@ import { useEffect, type ComponentType } from 'react'
 import type { AppProps } from 'next/app'
 import { appWithTranslation, useTranslation } from 'next-i18next/pages'
 import { MotionConfig } from 'framer-motion'
+import { ThemeProvider } from 'next-themes'
 import {
   Cormorant_Garamond,
   Geist,
@@ -61,13 +62,20 @@ const App = ({ Component, pageProps }: AppProps) => {
     <div
       className={`${sans.variable} ${mono.variable} ${editorial.variable} ${display.variable} ${editorialCyrillic.variable}`}
     >
-      <Background />
-      <NowPlayingAccent />
-      <div className="relative z-10">
-        <MotionConfig reducedMotion="user">
-          <Component {...pageProps} />
-        </MotionConfig>
-      </div>
+      <ThemeProvider
+        attribute="data-theme"
+        defaultTheme="dark"
+        enableSystem={false}
+        themes={['dark', 'light']}
+      >
+        <Background />
+        <NowPlayingAccent />
+        <div className="relative z-10">
+          <MotionConfig reducedMotion="user">
+            <Component {...pageProps} />
+          </MotionConfig>
+        </div>
+      </ThemeProvider>
     </div>
   )
 }

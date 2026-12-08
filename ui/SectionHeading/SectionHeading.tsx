@@ -42,7 +42,12 @@ export const SectionHeading = ({
     </Reveal>
     {description ? (
       <Reveal delay={0.12}>
-        <p className={cn('mt-5 text-base leading-relaxed text-ink-2 sm:text-lg', align === 'center' && 'mx-auto')}>
+        <p
+          className={cn(
+            'mt-5 text-base leading-relaxed text-ink-2 sm:text-lg',
+            align === 'center' && 'mx-auto',
+          )}
+        >
           {description}
         </p>
       </Reveal>

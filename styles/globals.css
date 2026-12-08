@@ -1,14 +1,15 @@
 @import 'tailwindcss';
+@import './theme-light.css';
 
 /* The accent can be replaced at runtime by the colour of the playing track (NowPlayingAccent);
    registering it lets the change fade instead of jumping. */
 @property --color-accent {
   syntax: '<color>';
   inherits: true;
-  initial-value: #ff9672;
+  initial-value: #82a1f6;
 }
 
-html {
+html[data-now-playing] {
   transition: --color-accent 1.6s ease;
 }
 
@@ -36,9 +37,9 @@ html {
   --color-line: color-mix(in oklab, var(--color-ink) 8%, var(--color-transparent));
   --color-line-2: color-mix(in oklab, var(--color-ink) 16%, var(--color-transparent));
 
-  --color-accent: #ff9672;
-  --color-accent-2: #9f9f9f;
-  --color-iris: #696969;
+  --color-accent: #82a1f6;
+  --color-accent-2: #5ad0e7;
+  --color-iris: #f2c36a;
   --color-mint: #818181;
 
   --color-danger: #e59a9a;
@@ -117,6 +118,12 @@ body {
 ::selection {
   background: var(--color-ink);
   color: var(--color-bg);
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  html {
+    scrollbar-color: var(--color-scrollbar) var(--color-scrollbar-track);
+  }
 }
 
 ::-webkit-scrollbar {
@@ -616,7 +623,7 @@ body {
   box-shadow: 0 0 0 3px color-mix(in oklab, var(--color-accent) 10%, var(--color-transparent));
 }
 
-select.input {
+button.input {
   cursor: pointer;
 }
 

@@ -1,46 +1,64 @@
 import { useMemo, useState } from 'react'
-import { useForm } from 'react-hook-form'
+import { useController, useForm } from 'react-hook-form'
 import { zodResolver } from '@hookform/resolvers/zod'
 import { AnimatePresence, motion } from 'framer-motion'
 import { ArrowRight, Check, Loader2, AlertTriangle, RotateCcw } from 'lucide-react'
 import { useTranslation } from 'next-i18next/pages'
 import { getConfig } from '@lib/config'
 import { createContactSchema, type ContactInput } from '@lib/validations'
+import { Select } from '@ui/Select/Select'
 
 type Status = 'idle' | 'submitting' | 'success' | 'error'
 
+// A <label> for native inputs; a <div> with an id for the custom select, which the label
+// element would otherwise toggle on every click inside its list.
 const Field = ({
   label,
   hint,
   error,
+  labelId,
   children,
 }: {
   label: string
   hint?: string
   error?: string
+  labelId?: string
   children: React.ReactNode
-}) => (
-  <label className="block">
-    <div className="mb-1.5 flex items-center justify-between">
-      <span className="mono text-[0.66rem] uppercase tracking-[0.16em] text-ink-3">{label}</span>
-      {hint && <span className="mono text-[0.6rem] text-ink-4">{hint}</span>}
-    </div>
-    {children}
-    <AnimatePresence>
-      {error && (
-        <motion.p
-          initial={{ opacity: 0, y: -4 }}
-          animate={{ opacity: 1, y: 0 }}
-          exit={{ opacity: 0 }}
-          role="alert"
-          className="mt-1.5 text-xs text-danger/90"
+}) => {
+  const Wrapper = labelId ? 'div' : 'label'
+  return (
+    <Wrapper className="block">
+      <div className="mb-1.5 flex items-center justify-between">
+        <span
+          id={labelId}
+          onClick={
+            labelId
+              ? () => document.querySelector<HTMLElement>(`[aria-labelledby="${labelId}"]`)?.focus()
+              : undefined
+          }
+          className="mono text-[0.66rem] uppercase tracking-[0.16em] text-ink-3"
         >
-          {error}
-        </motion.p>
-      )}
-    </AnimatePresence>
-  </label>
-)
+          {label}
+        </span>
+        {hint && <span className="mono text-[0.6rem] text-ink-4">{hint}</span>}
+      </div>
+      {children}
+      <AnimatePresence>
+        {error && (
+          <motion.p
+            initial={{ opacity: 0, y: -4 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0 }}
+            role="alert"
+            className="mt-1.5 text-xs text-danger/90"
+          >
+            {error}
+          </motion.p>
+        )}
+      </AnimatePresence>
+    </Wrapper>
+  )
+}
 
 export const ContactForm = () => {
   const { t } = useTranslation('common')
@@ -69,12 +87,15 @@ export const ContactForm = () => {
     register,
     handleSubmit,
     reset,
+    control,
     formState: { errors },
   } = useForm<ContactInput>({
     resolver: zodResolver(schema),
     defaultValues: { opportunity: 'contract', website: '' },
     mode: 'onBlur',
   })
+
+  const { field: opportunityField } = useController({ name: 'opportunity', control })
 
   const onSubmit = async (values: ContactInput) => {
     setStatus('submitting')
@@ -173,23 +194,20 @@ export const ContactForm = () => {
             className="input"
           />
         </Field>
-        <Field label={t('form.opportunity')} error={errors.opportunity?.message}>
-          <div className="relative">
-            <select
-              {...register('opportunity')}
-              aria-invalid={Boolean(errors.opportunity)}
-              className="input appearance-none pr-9"
-            >
-              {opportunityTypes.map((o) => (
-                <option key={o.value} value={o.value} className="bg-bg-2 text-ink">
-                  {o.label}
-                </option>
-              ))}
-            </select>
-            <span className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-ink-3">
-              ▾
-            </span>
-          </div>
+        <Field
+          label={t('form.opportunity')}
+          error={errors.opportunity?.message}
+          labelId="contact-opportunity-label"
+        >
+          <Select
+            name={opportunityField.name}
+            value={opportunityField.value}
+            options={opportunityTypes}
+            onChange={opportunityField.onChange}
+            onBlur={opportunityField.onBlur}
+            invalid={Boolean(errors.opportunity)}
+            ariaLabelledBy="contact-opportunity-label"
+          />
         </Field>
       </div>
 

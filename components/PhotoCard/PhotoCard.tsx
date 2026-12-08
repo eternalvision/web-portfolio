@@ -48,10 +48,10 @@ export const PhotoCard = () => {
           <div className="relative overflow-hidden rounded-[13px]">
             <div className="relative w-full">
               <Image
-                src="/alexander-portrait.webp"
+                src="/alexander-face-404.webp"
                 alt={`${config.name} - ${config.role}`}
-                width={576}
-                height={768}
+                width={768}
+                height={1024}
                 priority
                 sizes="(max-width: 768px) 90vw, 420px"
                 className="block h-auto w-full"
