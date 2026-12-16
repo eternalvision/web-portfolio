@@ -1,45 +1,45 @@
-import { GraduationCap, Languages as LangIcon, BadgeCheck } from 'lucide-react'
-import { useTranslation } from 'next-i18next/pages'
-import { EDUCATION, CERTIFICATIONS, LANGUAGE_FRACTIONS, PRINCIPLES_CODES } from '@constants/site'
-import { SectionHeading } from '@ui/SectionHeading/SectionHeading'
-import { Reveal } from '@ui/Reveal/Reveal'
-import { GlassCard } from '@ui/GlassCard/GlassCard'
+import { GraduationCap, Languages as LangIcon, BadgeCheck } from "lucide-react";
+import { useTranslation } from "next-i18next/pages";
+import { EDUCATION, CERTIFICATIONS, LANGUAGE_FRACTIONS, PRINCIPLES_CODES } from "@constants/site";
+import { SectionHeading } from "@ui/SectionHeading/SectionHeading";
+import { Reveal } from "@ui/Reveal/Reveal";
+import { GlassCard } from "@ui/GlassCard/GlassCard";
 
 const Header = ({ icon, title }: { icon: React.ReactNode; title: string }) => (
   <div className="flex items-center gap-2.5 text-ink-2">
     <span className="text-accent">{icon}</span>
     <span className="label !tracking-[0.18em] text-ink-2">{title}</span>
   </div>
-)
+);
 
 export const Approach = () => {
-  const { t } = useTranslation('common')
-  const paragraphs = t('approach.paragraphs', { returnObjects: true }) as string[]
-  const principles = t('approach.principles', { returnObjects: true }) as {
-    title: string
-    body: string
-  }[]
-  const eduItems = t('approach.educationItems', { returnObjects: true }) as {
-    degree: string
-    field: string
-  }[]
-  const certItems = t('approach.certItems', { returnObjects: true }) as { title: string }[]
-  const langNames = t('approach.languageNames', { returnObjects: true }) as string[]
-  const langLevels = t('approach.languageLevels', { returnObjects: true }) as string[]
-  const cred = t('approach.credentials', { returnObjects: true }) as {
-    education: string
-    languages: string
-    certifications: string
-  }
+  const { t } = useTranslation("common");
+  const paragraphs = t("approach.paragraphs", { returnObjects: true }) as string[];
+  const principles = t("approach.principles", { returnObjects: true }) as {
+    title: string;
+    body: string;
+  }[];
+  const eduItems = t("approach.educationItems", { returnObjects: true }) as {
+    degree: string;
+    field: string;
+  }[];
+  const certItems = t("approach.certItems", { returnObjects: true }) as { title: string }[];
+  const langNames = t("approach.languageNames", { returnObjects: true }) as string[];
+  const langLevels = t("approach.languageLevels", { returnObjects: true }) as string[];
+  const cred = t("approach.credentials", { returnObjects: true }) as {
+    education: string;
+    languages: string;
+    certifications: string;
+  };
 
   return (
     <section id="approach" className="section-pad scroll-mt-24">
       <div className="shell">
         <SectionHeading
           index="05"
-          eyebrow={t('approach.eyebrow')}
-          title={t('approach.title')}
-          titleAccent={t('approach.titleAccent')}
+          eyebrow={t("approach.eyebrow")}
+          title={t("approach.title")}
+          titleAccent={t("approach.titleAccent")}
         />
 
         <div className="mt-12 grid gap-10 lg:grid-cols-[1fr_1fr] lg:gap-16">
@@ -52,7 +52,7 @@ export const Approach = () => {
               ))}
               <blockquote className="mt-8 border-l-2 border-accent/40 pl-5">
                 <p className="font-editorial text-xl leading-snug text-ink">
-                  &ldquo;{t('approach.quote')}&rdquo;
+                  &ldquo;{t("approach.quote")}&rdquo;
                 </p>
               </blockquote>
             </div>
@@ -63,8 +63,7 @@ export const Approach = () => {
               {principles.map((p, i) => (
                 <div
                   key={i}
-                  className="group flex gap-5 rounded-xl p-5 transition-colors hover:bg-ink/[0.03]"
-                >
+                  className="group flex gap-5 rounded-xl p-5 transition-colors hover:bg-ink/[0.03]">
                   <span className="mono pt-0.5 text-xs text-accent/70">{PRINCIPLES_CODES[i]}</span>
                   <div>
                     <h3 className="text-base font-medium text-ink">{p.title}</h3>
@@ -125,7 +124,7 @@ export const Approach = () => {
                       {c.detail ? (
                         <div className="mono mt-1 text-[0.68rem] text-ink-4">
                           {c.detail}
-                          {c.date ? ` · ${c.date}` : ''}
+                          {c.date ? ` · ${c.date}` : ""}
                         </div>
                       ) : null}
                     </li>
@@ -137,6 +136,6 @@ export const Approach = () => {
         </Reveal>
       </div>
     </section>
-  )
-}
-Approach.displayName = 'Approach'
+  );
+};
+Approach.displayName = "Approach";

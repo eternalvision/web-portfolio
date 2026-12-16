@@ -1,10 +1,10 @@
-@import 'tailwindcss';
-@import './theme-light.css';
+@import "tailwindcss";
+@import "./theme-light.css";
 
 /* The accent can be replaced at runtime by the colour of the playing track (NowPlayingAccent);
    registering it lets the change fade instead of jumping. */
 @property --color-accent {
-  syntax: '<color>';
+  syntax: "<color>";
   inherits: true;
   initial-value: #82a1f6;
 }
@@ -90,7 +90,7 @@ html[data-now-playing] {
 }
 
 @property --angle {
-  syntax: '<angle>';
+  syntax: "<angle>";
   inherits: false;
   initial-value: 0deg;
 }
@@ -109,7 +109,7 @@ body {
   background: var(--color-bg);
   color: var(--color-ink);
   font-family: var(--font-sans);
-  font-feature-settings: 'ss01', 'cv01', 'cv03';
+  font-feature-settings: "ss01", "cv01", "cv03";
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
@@ -222,7 +222,7 @@ body {
 }
 
 .glass::before {
-  content: '';
+  content: "";
   position: absolute;
   inset: 0;
   border-radius: inherit;
@@ -274,7 +274,7 @@ body {
 }
 
 .spotlight::after {
-  content: '';
+  content: "";
   position: absolute;
   inset: 0;
   z-index: -1;
@@ -304,7 +304,7 @@ body {
 }
 
 .shimmer-ring::before {
-  content: '';
+  content: "";
   position: absolute;
   inset: -1px;
   border-radius: inherit;
@@ -446,7 +446,7 @@ body {
 }
 
 .live-dot::after {
-  content: '';
+  content: "";
   position: absolute;
   inset: -4px;
   border: 1px solid color-mix(in oklab, var(--color-mint) 58%, var(--color-transparent));

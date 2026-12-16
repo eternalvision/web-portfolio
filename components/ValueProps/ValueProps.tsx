@@ -1,31 +1,31 @@
-import { Layers, Wallet, ServerCog, Users, type LucideIcon } from 'lucide-react'
-import { useTranslation } from 'next-i18next/pages'
-import { VALUE_PROPS } from '@constants/site'
-import { SectionHeading } from '@ui/SectionHeading/SectionHeading'
-import { GlassCard } from '@ui/GlassCard/GlassCard'
-import { RevealGroup, RevealItem } from '@ui/Reveal/Reveal'
+import { Layers, Wallet, ServerCog, Users, type LucideIcon } from "lucide-react";
+import { useTranslation } from "next-i18next/pages";
+import { VALUE_PROPS } from "@constants/site";
+import { SectionHeading } from "@ui/SectionHeading/SectionHeading";
+import { GlassCard } from "@ui/GlassCard/GlassCard";
+import { RevealGroup, RevealItem } from "@ui/Reveal/Reveal";
 
-const icons: Record<string, LucideIcon> = { Layers, Wallet, ServerCog, Users }
+const icons: Record<string, LucideIcon> = { Layers, Wallet, ServerCog, Users };
 
 export const ValueProps = () => {
-  const { t } = useTranslation('common')
-  const items = t('work.items', { returnObjects: true }) as { title: string; body: string }[]
+  const { t } = useTranslation("common");
+  const items = t("work.items", { returnObjects: true }) as { title: string; body: string }[];
 
   return (
     <section id="work" className="section-pad scroll-mt-24">
       <div className="shell">
         <SectionHeading
           index="01"
-          eyebrow={t('work.eyebrow')}
-          title={t('work.title')}
-          titleAccent={t('work.titleAccent')}
-          description={t('work.description')}
+          eyebrow={t("work.eyebrow")}
+          title={t("work.title")}
+          titleAccent={t("work.titleAccent")}
+          description={t("work.description")}
         />
 
         <RevealGroup className="mt-14 grid gap-4 sm:grid-cols-2">
           {VALUE_PROPS.map((vp, i) => {
-            const Icon = icons[vp.icon] ?? Layers
-            const copy = items[i]
+            const Icon = icons[vp.icon] ?? Layers;
+            const copy = items[i];
             return (
               <RevealItem key={vp.icon}>
                 <GlassCard className="group h-full p-7 sm:p-8">
@@ -34,7 +34,7 @@ export const ValueProps = () => {
                       <Icon className="h-5 w-5" strokeWidth={1.6} />
                     </span>
                     <span className="mono text-xs text-ink-4">
-                      {String(i + 1).padStart(2, '0')} / 04
+                      {String(i + 1).padStart(2, "0")} / 04
                     </span>
                   </div>
                   <h3 className="mt-6 text-xl font-medium tracking-tight text-ink">
@@ -50,11 +50,11 @@ export const ValueProps = () => {
                   </div>
                 </GlassCard>
               </RevealItem>
-            )
+            );
           })}
         </RevealGroup>
       </div>
     </section>
-  )
-}
-ValueProps.displayName = 'ValueProps'
+  );
+};
+ValueProps.displayName = "ValueProps";

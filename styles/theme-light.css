@@ -1,6 +1,6 @@
 /* Light theme. Values are rgb() on purpose: scripts/generate-theme-colors.mjs reads only the
    dark hex tokens of globals.css, which also feed the OG image and the favicon. */
-[data-theme='light'] {
+[data-theme="light"] {
   color-scheme: light;
 
   --color-bg: rgb(247 247 246);

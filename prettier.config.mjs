@@ -1,12 +1,14 @@
 /** @satisfies {import('prettier').Config} */
 const config = {
-  semi: false,
-  singleQuote: true,
+  semi: true,
+  singleQuote: false,
   jsxSingleQuote: false,
   tabWidth: 2,
-  trailingComma: 'all',
+  useTabs: false,
+  trailingComma: "all",
   printWidth: 100,
-  endOfLine: 'lf',
-}
+  endOfLine: "lf",
+  bracketSameLine: true,
+};
 
-export default config
+export default config;
